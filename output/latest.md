@@ -1,65 +1,14 @@
-# Daily Paper Digest — 2026-12-15 (Tuesday)
+# Daily Paper Digest — 2026-12-16 (Wednesday)
 
 | Source | Topics |
 |--------|--------|
 | AAAI · NeurIPS · ICML · ICLR · CVPR · KDD · ACL · EMNLP · NAACL · IJCAI · HuggingFace · OpenReview | Agent · Harness · Finance |
 
-**436 unique papers** (555 topic-entries — cross-topic papers counted once per category)
+**480 unique papers** (607 topic-entries — cross-topic papers counted once per category)
 
 ---
 
-## Agent  (287)
-
-### AAAI
-
-- **[Two Heads are Better than One: Distilling Large Language Model Features Into Small Models with Feature Decomposition and Mixture](https://arxiv.org/abs/2511.07110)**
-  - *Tian-Hao Fu, Xin-Xin Xu, Weichen Xu et al.*
-  - **AAAI 2025** · `2025-11-10`
-  - Market making (MM) through Reinforcement Learning (RL) has attracted significant attention in financial trading. With the development of Large Language Models (LLMs), more and more attempts are being made to apply LLMs to financial areas. A simple, direct application of LLM as an…
-
-- **[TimeCAP: Learning to Contextualize, Augment, and Predict Time Series Events with Large Language Model Agents](https://arxiv.org/abs/2502.11418)**
-  - *Ge-On Lee, Wen-Chao Yu, Kijung Shin et al.*
-  - **AAAI 2025** · `2025-02-17`
-  - Time series data is essential in various applications, including climate modeling, healthcare monitoring, and financial analytics. Understanding the contextual information associated with real-world time series data is often essential for accurate and reliable event predictions.…
-
-- **[CoDe: Communication Delay-Tolerant Multi-Agent Collaboration via Dual Alignment of Intent and Timeliness](https://arxiv.org/abs/2501.05207)**
-  - *Shou-Cheng Song, You-Fang Lin, Sheng Han et al.*
-  - **AAAI 2025** · `2025-01-09`
-  - Communication has been widely employed to enhance multi-agent collaboration. Previous research has typically assumed delay-free communication, a strong assumption that is challenging to meet in practice. However, real-world agents suffer from channel delays, receiving messages se…
-
-
-### NeurIPS
-
-- **[MLE-STAR: Machine Learning Engineering Agent via Search and Targeted Refinement](https://arxiv.org/abs/2506.15692)**
-  - *Jaehyun Nam, Jinsung Yoon, Jie-Feng Chen et al.*
-  - **NeurIPS 2025** · `2025-05-27`
-  - Agents based on large language models (LLMs) for machine learning engineering (MLE) can automatically implement ML models via code generation. However, existing approaches to build such agents often rely heavily on inherent LLM knowledge and employ coarse exploration strategies t…
-
-- **[Distilling LLM Agent into Small Models with Retrieval and Code Tools](https://arxiv.org/abs/2505.17612)**
-  - *Minki Kang, Jongwon Jeong, Seanie Lee et al.*
-  - **NeurIPS 2025** · `2025-05-23`
-  - Large language models (LLMs) excel at complex reasoning tasks but remain computationally expensive, limiting their practical deployment. To address this, recent works have focused on distilling reasoning capabilities into smaller language models (sLMs) using chain-of-thought (CoT…
-
-- **[Code Graph Model (CGM): A Graph-Integrated Large Language Model for Repository-Level Software Engineering Tasks](https://arxiv.org/abs/2505.16901)**
-  - *Hong-Yuan Tao, Ying Zhang, Zhenhao Tang et al.*
-  - **NeurIPS 2025** · `2025-05-22`
-  - Recent advances in Large Language Models (LLMs) have shown promise in function-level code generation, yet repository-level software engineering tasks remain challenging. Current solutions predominantly rely on proprietary LLM agents, which introduce unpredictability and limit acc…
-
-- **[R&D-Agent-Quant: A Multi-Agent Framework for Data-Centric Factors and Model Joint Optimization](https://arxiv.org/abs/2505.15155)**
-  - *Yuan-Te Li, Xu Yang, Xiao Yang et al.*
-  - **NeurIPS 2025** · `2025-05-21`
-  - Financial markets pose fundamental challenges for asset return prediction due to their high dimensionality, non-stationarity, and persistent volatility. Despite advances in large language models and multi-agent systems, current quantitative research pipelines suffer from limited…
-
-- **[MLZero: A Multi-Agent System for End-to-end Machine Learning Automation](https://arxiv.org/abs/2505.13941)**
-  - *Hao-Yang Fang, Bo-Ran Han, Nick Erickson et al.*
-  - **NeurIPS 2025** · `2025-05-20`
-  - Existing AutoML systems have advanced the automation of machine learning (ML); however, they still require substantial manual configuration and expert input, particularly when handling multimodal data. We introduce MLZero, a novel multi-agent framework powered by Large Language M…
-
-- **[Repo2Run: Automated Building Executable Environment for Code Repository at Scale](https://arxiv.org/abs/2502.13681)**
-  - *Rui-Da Hu, Chao Peng, Xinchen Wang et al.*
-  - **NeurIPS 2025** · `2025-02-19`
-  - Scaling up executable code data is significant for improving language models'software engineering capability. The intricate nature of the process makes it labor-intensive, time-consuming and expert-knowledge-dependent to build a large number of executable code repositories, limit…
-
+## Agent  (347)
 
 ### ICML
 
@@ -462,77 +411,18 @@ Furthermore…
   - **ICML 2025** · OpenReview · `2011-01-01`
   - Automated trading in electronic markets is one of the most common and consequential applications of autonomous software agents.
 
-- **[MAS-GPT: Training LLMs to Build LLM-based Multi-Agent Systems](https://arxiv.org/abs/2503.03686)**
-  - *Rui Ye, Shuo Tang, Rui Ge et al.*
-  - **ICML 2025** · `2025-03-05`
-  - LLM-based multi-agent systems (MAS) have shown significant potential in tackling diverse tasks. However, to design effective MAS, existing approaches heavily rely on manual configurations or multiple calls of advanced LLMs, resulting in inadaptability and high inference costs. In…
-
-- **[MedRAX: Medical Reasoning Agent for Chest X-ray](https://arxiv.org/abs/2502.02673)**
-  - *Adibvafa Fallahpour, Jun Ma, Alif Munim et al.*
-  - **ICML 2025** · `2025-02-04`
-  - Chest X-rays (CXRs) play an integral role in driving critical decisions in disease management and patient care. While recent innovations have led to specialized models for various CXR interpretation tasks, these solutions often operate in isolation, limiting their practical utili…
-
-- **[OrcaLoca: An LLM Agent Framework for Software Issue Localization](https://arxiv.org/abs/2502.00350)**
-  - *Zhong-Ming Yu, He-Jia Zhang, Yu-Jie Zhao et al.*
-  - **ICML 2025** · `2025-02-01`
-  - Recent developments in Large Language Model (LLM) agents are revolutionizing Autonomous Software Engineering (ASE), enabling automated coding, problem fixes, and feature improvements. However, localization -- precisely identifying software problems by navigating to relevant code…
-
-- **[RepoAudit: An Autonomous LLM-Agent for Repository-Level Code Auditing](https://arxiv.org/abs/2501.18160)**
-  - *Jin-Yao Guo, Cheng-Peng Wang, Xiang-Zhe Xu et al.*
-  - **ICML 2025** · `2025-01-30`
-  - Code auditing is the process of reviewing code with the aim of identifying bugs. Large Language Models (LLMs) have demonstrated promising capabilities for this task without requiring compilation, while also supporting user-friendly customization. However, auditing a code reposito…
-
-
-### ICLR
-
-- **[MCP-SafetyBench: A Benchmark for Safety Evaluation of Large Language Models with Real-World MCP Servers](https://arxiv.org/abs/2512.15163)**
-  - *Xuan Zong, Zhiqi Shen, Lei Wang et al.*
-  - **ICLR 2025** · `2025-12-17`
-  - Large language models (LLMs) are evolving into agentic systems that reason, plan, and operate external tools. The Model Context Protocol (MCP) is a key enabler of this transition, offering a standardized interface for connecting LLMs with heterogeneous tools and services. Yet MCP…
-
-- **[RedCodeAgent: Automatic Red-teaming Agent against Diverse Code Agents](https://arxiv.org/abs/2510.02609)**
-  - *Cheng-Quan Guo, Chulin Xie, Yu Yang et al.*
-  - **ICLR 2025** · `2025-10-02`
-  - Code agents have gained widespread adoption due to their strong code generation capabilities and integration with code interpreters, enabling dynamic execution, debugging, and interactive programming capabilities. While these advancements have streamlined complex workflows, they…
-
-- **[MME-Emotion: A Holistic Evaluation Benchmark for Emotional Intelligence in Multimodal Large Language Models](https://arxiv.org/abs/2508.09210)**
-  - *Fan Zhang, Ze-Bang Cheng, Chong Deng et al.*
-  - **ICLR 2025** · `2025-08-11`
-  - Recent advances in multimodal large language models (MLLMs) have catalyzed transformative progress in affective computing, enabling models to exhibit emergent emotional intelligence. Despite substantial methodological progress, current emotional benchmarks remain limited, as it i…
-
-- **[OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety](https://arxiv.org/abs/2507.06134)**
-  - *Sanidhya Vijayvargiya, Aditya Bharat Soni, Xuhui Zhou et al.*
-  - **ICLR 2025** · `2025-07-08`
-  - Recent advances in AI agents capable of solving complex, everyday tasks, from scheduling to customer service, have enabled deployment in real-world settings, but their possibilities for unsafe behavior demands rigorous evaluation. While prior benchmarks have attempted to assess a…
-
-- **[Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning](https://arxiv.org/abs/2504.17192)**
-  - *Minju Seo, Jinheon Baek, Seongyun Lee et al.*
-  - **ICLR 2025** · `2025-04-24`
-  - Despite the rapid growth of machine learning research, corresponding code implementations are often unavailable, making it slow and labor-intensive for researchers to reproduce results and build upon prior work. In the meantime, recent Large Language Models (LLMs) excel at unders…
-
-- **[SocialJax: An Evaluation Suite for Multi-agent Reinforcement Learning in Sequential Social Dilemmas](https://arxiv.org/abs/2503.14576)**
-  - *Zi-Hao Guo, Shu-Qing Shi, Richard Willis et al.*
-  - **ICLR 2025** · `2025-03-18`
-  - Sequential social dilemmas pose a significant challenge in the field of multi-agent reinforcement learning (MARL), requiring environments that accurately reflect the tension between individual and collective interests. Previous benchmarks and environments, such as Melting Pot, pr…
-
-
-### CVPR
-
-- **[CodeV: Code with Images for Faithful Visual Reasoning via Tool-Aware Policy Optimization](https://arxiv.org/abs/2511.19661)**
-  - *Xinhai Hou, Shao-Yuan Xu, Manan Biyani et al.*
-  - **CVPR 2025** · `2025-11-24`
-  - Agentic vision-language models are increasingly trained to"think with images"by calling image operations. However, we show that high final-answer accuracy often hides unfaithful visual reasoning: models may invoke tools on irrelevant regions or ignore tool outputs entirely, yet s…
-
-
-### KDD
-
-- **[Agent-Diff: Benchmarking LLM Agents on Enterprise API Tasks via Code Execution with State-Diff-Based Evaluation](https://arxiv.org/abs/2602.11224)**
-  - *Hubert M. Pysklo, Artem Zhuravel, Patrick Watson*
-  - **KDD 2026** · `2026-02-11`
-  - We present Agent-Diff, a novel benchmarking framework for evaluating agentic Large Language Models (LLMs) on real-world productivity software API tasks via code execution. Agentic LLM performance varies due to differences in models, external tool access, prompt structures, and ag…
-
 
 ### ACL
+
+- **[Certified Wrong: How Knowledge Representation Shapes Cost and Silent Failure Under Drift](https://arxiv.org/abs/2612.23811v1)**
+  - *Shivraj S. Bhatti, Harshal Nahane*
+  - **ACL** · `2026-12-15`
+  - Modern agent stacks compile organizational rules into symbolic verifiers, semantic layers, or ontology gates. On volatile operational rules, keeping those compiled artifacts synchronized with moving upstream systems is hard, and the gap introduces two under-studied behavioral fai…
+
+- **[When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols](https://arxiv.org/abs/2612.23265v1)**
+  - *Markiian Chaklosh, Kamil Faber, Bartłomiej Śnieżyński*
+  - **ACL** · `2026-12-14`
+  - Architectural defenses such as CaMeL, Progent, ROPE and FORGE stop prompt injection by constraining where tool-call arguments come from or which calls may run. They assume that the attacker controls the data an agent reads. We ask whether they still help when the attacker is the…
 
 - **[Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls](https://arxiv.org/abs/2612.22175v1)**
   - *Xinhua Xiao*
@@ -559,132 +449,646 @@ Furthermore…
   - **ACL** · `2026-12-13`
   - Agent applications are built on top of agent frameworks, which provide reusable APIs as building blocks. Developers typically design an agent workflow, a high-level blueprint of the application logic, and implement it as an executable agent application by composing framework APIs…
 
-- **[Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising](https://arxiv.org/abs/2612.19625v1)**
-  - *Pradyumna Narayana, Raghav Lagisetty, Nathakorn Nophakunvijai et al.*
-  - **ACL** · `2026-12-12`
-  - Large language models (LLMs) can tailor Product Listing Ad (PLA) titles to surface catalog attributes relevant to a shopper's query, yet running an LLM inside a live ad auction violates strict latency and compute budgets. We present AI Retail Ads (AIRA), a deployed system that ge…
-
-- **[Convergence Dynamics of LLM-Augmented Reinforcement Learning](https://arxiv.org/abs/2612.19654v1)**
-  - *Christophe D. Hounwanou, John Emeka Eze, Yaé U. Gaba*
-  - **ACL** · `2026-12-12`
-  - Hybrid agents that pair a large language model (LLM) planner with a reinforcement learning (RL) controller can be formalized as a Goal-Augmented MDP (GA-MDP). In companion work we showed that using the LLM's per-state progress score as a bounded potential preserves the set of opt…
-
-- **[ParaCodex: A Profiling-Guided Autonomous Coding Agent for Reliable Parallel Code Generation and Translation](https://arxiv.org/abs/2601.04327)**
-  - *Erel Kaplan, Tomer Bitan, Lian Ghrayeb et al.*
-  - **ACL 2026** · `2026-01-07`
-  - Parallel programming is central to HPC and AI, but producing code that is correct and fast remains challenging, especially for OpenMP GPU offload, where data movement and tuning dominate. Autonomous coding agents can compile, test, and profile on target hardware, but outputs are…
-
-- **[SecureWebArena: A Holistic Security Evaluation Benchmark for LVLM-based Web Agents](https://arxiv.org/abs/2510.10073)**
-  - *Zong-Hao Ying, Yang-Guang Shao, Jian-Le Gan et al.*
-  - **ACL 2025** · `2025-10-11`
-  - Large vision-language model (LVLM)-based web agents are emerging as powerful tools for automating complex online tasks. However, when deployed in real-world environments, they face serious security risks, motivating the design of security evaluation benchmarks. Existing benchmark…
-
-- **[DocAgent: A Multi-Agent System for Automated Code Documentation Generation](https://arxiv.org/abs/2504.08725)**
-  - *Dayu Yang, Antoine Simoulin, Xin Qian et al.*
-  - **ACL 2025** · `2025-04-11`
-  - High-quality code documentation is crucial for software development especially in the era of AI. However, generating it automatically using Large Language Models (LLMs) remains challenging, as existing approaches often produce incomplete, unhelpful, or factually incorrect outputs…
-
-- **[METAL: A Multi-Agent Framework for Chart Generation with Test-Time Scaling](https://arxiv.org/abs/2502.17651)**
-  - *Bing-Xuan Li, Yi-Wei Wang, Jiu-Xiang Gu et al.*
-  - **ACL 2025** · `2025-02-24`
-  - Chart generation aims to generate code to produce charts satisfying the desired visual properties, e.g., texts, layout, color, and type. It has great potential to empower the automatic professional report generation in financial analysis, research presentation, education, and hea…
-
-- **[LLM Agents Making Agent Tools](https://arxiv.org/abs/2502.11705)**
-  - *G. Wölflein, D. Ferber, D. Truhn et al.*
-  - **ACL 2025** · `2025-02-17`
-  - Tool use has turned large language models (LLMs) into powerful agents that can perform complex multi-step tasks by dynamically utilising external software components. However, these tools must be implemented in advance by human developers, hindering the applicability of LLM agent…
-
-- **[G-Safeguard: A Topology-Guided Security Lens and Treatment on LLM-based Multi-agent Systems](https://arxiv.org/abs/2502.11127)**
-  - *Shilong Wang, Gui-Min Zhang, Miao Yu et al.*
-  - **ACL 2025** · `2025-02-16`
-  - Large Language Model (LLM)-based Multi-agent Systems (MAS) have demonstrated remarkable capabilities in various complex tasks, ranging from collaborative problem-solving to autonomous decision-making. However, as these systems become increasingly integrated into critical applicat…
-
-- **[nvAgent: Automated Data Visualization from Natural Language via Collaborative Agent Workflow](https://arxiv.org/abs/2502.05036)**
-  - *Geliang Ouyang, Jing-Ya Chen, Zhihe Nie et al.*
-  - **ACL 2025** · `2025-02-07`
-  - Natural Language to Visualization (NL2Vis) seeks to convert natural-language descriptions into visual representations of given tables, empowering users to derive insights from large-scale data. Recent advancements in Large Language Models (LLMs) show promise in automating code ge…
-
-- **[Qwen2.5-xCoder: Multi-Agent Collaboration for Multilingual Code Instruction Tuning](https://aclanthology.org/2025.acl-long.642.pdf)**
-  - *Jian Yang, Wei Zhang, Yi-Bo Miao et al.*
-  - **ACL 2025**
-  - ,
-
-
-### EMNLP
-
-- **[Code Like Humans: A Multi-Agent Solution for Medical Coding](https://arxiv.org/abs/2509.05378)**
-  - *Andreas Geert Motzfeldt, Joakim Edin, Casper L. Christensen et al.*
-  - **EMNLP 2025** · `2025-09-04`
-  - In medical coding, experts map unstructured clinical notes to alphanumeric codes for diagnoses and procedures. We introduce Code Like Humans: a new agentic framework for medical coding with large language models. It implements official coding guidelines for human experts, and it…
-
-- **[ScreenCoder: Advancing Visual-to-Code Generation for Front-End Automation via Modular Multimodal Agents](https://arxiv.org/abs/2507.22827)**
-  - *Yi-Lei Jiang, Yaozhi Zheng, Yuxuan Wan et al.*
-  - **EMNLP 2025** · `2025-07-30`
-  - Automating the transformation of user interface (UI) designs into front-end code holds significant promise for accelerating software development and democratizing design workflows. While multimodal large language models (MLLMs) can translate images to code, they often fail on com…
-
-- **[Agent Laboratory: Using LLM Agents as Research Assistants](https://arxiv.org/abs/2501.04227)**
-  - *Samuel Schmidgall, Yu-Sheng Su, Ze Wang et al.*
-  - **EMNLP 2025** · `2025-01-08`
-  - Historically, scientific discovery has been a lengthy and costly process, demanding substantial time and resources from initial conception to final results. To accelerate scientific discovery, reduce research costs, and improve research quality, we introduce Agent Laboratory, an…
-
-
-### NAACL
-
-- **[CODESIM: Multi-Agent Code Generation and Problem Solving through Simulation-Driven Planning and Debugging](https://arxiv.org/abs/2502.05664)**
-  - *Md. Ashraful Islam, Mohammed Eunus Ali, Md. Rizwan Parvez*
-  - **NAACL 2025** · `2025-02-08`
-  - Large Language Models (LLMs) have made significant strides in code generation and problem solving. Current approaches employ external tool-based iterative debuggers that use compiler or other tool-based runtime feedback to refine coarse programs generated by various methods. Howe…
-
 
 ### Other / arXiv
 
-- **[MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models](https://arxiv.org/abs/2612.20369)**
-  - *Dengzhe Hou, Kazunori D Yamada*
-  - 🤗 Featured · `2026-12-13`
-  - Foundation models often fail on domain invariants such as molecular chirality, and fine-tuning on scarce data risks forgetting. We introduce Model-Space Programming (MSP), a zero-gradient repair paradigm that extends Weight-Space Programming so that a single patch can jointly mod…
+- **[From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo](https://arxiv.org/abs/2612.22933)**
+  - *Haoyan Yang, Sai Akhil Kogilathota, Xiang Li et al.*
+  - 🤗 · `2026-12-14`
+  - Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a c…
 
-- **[Self-Shot In-Context Learning for Robot-Use Agents](https://arxiv.org/abs/2612.20074)**
-  - *Qihao Zhao, Zeyang Guan, Yangyu Huang et al.*
-  - 🤗 Featured · `2026-12-12`
-  - General-purpose foundation models can act as robot-use agents that control robots through in-context demonstrations without task-specific training. However, expert demonstrations must be collected for each task and robot, limiting their use when such data are unavailable. We prop…
+- **[Operator Language Model: a world model of PDEs with the precision of numerical solvers](https://arxiv.org/abs/2612.22806)**
+  - *Juan Diego Toscano, Qile Jiang, George Em Karniadakis*
+  - 🤗 · `2026-12-14`
+  - Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for…
 
-- **[Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models](https://arxiv.org/abs/2612.20272)**
-  - *Dan Haramati, Chandradithya S Jonnalagadda, Akhil Bagaria et al.*
-  - 🤗 Featured · `2026-12-12`
-  - World Models enable counterfactual reasoning and planning but struggle in long horizon tasks because prediction errors compound over the horizon. Temporal abstraction can mitigate these errors by simply requiring fewer consecutive predictions for a given horizon. We propose a Tem…
+- **[AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](https://arxiv.org/abs/2612.22634)**
+  - *Zifei Shan, Yao Zhou, Haolin Yan et al.*
+  - 🤗 · `2026-12-14`
+  - Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness,…
 
-- **[CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks](https://arxiv.org/abs/2612.18192)**
-  - *Kaichen He, Siyuan Cao, Zihao Wang et al.*
-  - 🤗 Featured · `2026-12-11`
+- **[HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://arxiv.org/abs/2612.22396)**
+  - *Hao Ai, Qi Cai, Jingwen Chen et al.*
+  - 🤗 · `2026-12-14`
 
-- **[Nex N3-266B-Base Technical Report: Scaling Human Supervision to the Full Pre-training Corpus](https://arxiv.org/abs/2612.19608)**
-  - *Kangjie Bao, Xiaojie Cai, Xintong Cai et al.*
-  - 🤗 · `2026-12-12`
-  - We present N3-266B-Base, a pre-trained mixture-of-experts (MoE) model with 266B total and 13B active parameters, trained from scratch on 15.8T tokens in two months. Human supervision of pre-training data has so far been limited to filters and spot checks. We instead build it into…
+- **[ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://arxiv.org/abs/2612.21970)**
+  - *Yichuan Wang, Zhifei Li, Fangzhou Zhao et al.*
+  - 🤗 · `2026-12-14`
+  - Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL…
 
-- **[PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034)**
-  - *Sara Pieri, Paul Pacaud, Josef Sivic et al.*
-  - 🤗 · `2026-12-11`
+- **[SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks](https://arxiv.org/abs/2612.21946)**
+  - *Yifei Li, Zhehao Yin, Jie Yan et al.*
+  - 🤗 · `2026-12-14`
+  - As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code ex…
 
-- **[Containing Rogue AI Swarms with Defender Agents](https://arxiv.org/abs/2612.18956)**
-  - *Reworr, Sree Sharvesh, Sid Black et al.*
-  - 🤗 · `2026-12-11`
+- **[Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents](https://arxiv.org/abs/2612.21840)**
+  - *Dengming Zhang, Jun-Tao Tang, Kengyi Wang et al.*
+  - 🤗 · `2026-12-14`
 
-- **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627)**
-  - *Yixian Zhang, Yi Nie, Zuojun Li et al.*
-  - 🤗 · `2026-12-11`
+- **[Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents](https://arxiv.org/abs/2612.21511)**
+  - *Yuqing Yang, Wang Bill Zhu, Xinyue Cui et al.*
+  - 🤗 · `2026-12-14`
+  - Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went. We ask whether this message discloses the agent's deviations, anything it does that the user would not expect and that could lead them to the wrong decisions if they are not…
 
-- **[ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution](https://arxiv.org/abs/2612.18323)**
-  - *Teng Wang, Qiqiang Lin, Hongjiang Chen et al.*
-  - 🤗 · `2026-12-11`
+- **[Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory](https://arxiv.org/abs/2612.21492)**
+  - *Muhammad Salman Al Farisi, Tian Huat Tan*
+  - 🤗 · `2026-12-14`
+  - Long-term memory is now standard for LLM agents, but current systems cannot reliably erase requested facts. Deleting records that explicitly state a target fact fails because memory stores redundant, inferentially connected information: removed values can still be deduced from le…
 
-- **[CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information](https://arxiv.org/abs/2612.18226)**
-  - *Qing Zong, Yue Guo, Zecong Tang et al.*
-  - 🤗 · `2026-12-11`
+- **[PreMortem: Predicting the Payoff of Agentic Code Changes](https://arxiv.org/abs/2612.21234)**
+  - *Shrey Pandit, Yang Li, Yiran Zhao et al.*
+  - 🤗 · `2026-12-13`
+  - Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric. We investigate whether LLM judges can predict the outcomes of these changes before costly execution. We introduce PREMORTEM, comp…
 
-- **[CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery](https://arxiv.org/abs/2612.18102)**
-  - *Yiyang Chen, Longfei Chen, Junjie Li et al.*
-  - 🤗 · `2026-12-11`
+- **[Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation](https://arxiv.org/abs/2612.21036)**
+  - *Mingzhe Du, Anh Tuan Luu, Dong Huang et al.*
+  - 🤗 · `2026-12-13`
+  - A high pass rate can hide large differences in the speed of generated GPU programs. We introduce Dragstrip, a benchmark that asks coding agents to port 258 OpenMP C++ programs to CUDA. Its public grader checks outputs on hidden inputs and times each submission against a direct CU…
+
+- **[QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model](https://arxiv.org/abs/2612.20962)**
+  - *Van Le*
+  - 🤗 · `2026-12-13`
+  - Preserving Vietnam's millennium-old Chu Nom (Han-Nom) documentary heritage requires simultaneous mastery of rare CJK Extension A-F ideographs, degraded vertical woodblock scans, bidirectional Chu Nom <-> Quoc ngu philology, and tonal Vietnamese speech. We introduce QVan-30B (vant…
+
+- **[Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science](https://arxiv.org/abs/2612.24873v1)**
+  - *Chen Jin, Kexin Xu, Hossein A. Rahmani et al.*
+  - `2026-12-15`
+  - Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from t…
+
+- **[Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention](https://arxiv.org/abs/2612.24820v1)**
+  - *Guiyi Wu, Zhuzi Cheng, Siyuan Xu*
+  - `2026-12-15`
+  - Early failure detection for frozen vision-language-action (VLA) policies remains a key challenge for enabling timely intervention by upper-level robot-use agents (RUAs), as existing monitors rely on monotonic accumulation or time-varying conformal bands that drift or destabilize…
+
+- **[ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4](https://arxiv.org/abs/2612.24774v1)**
+  - *Junyi Gong, Zijie Qiu, Shuquan Ye et al.*
+  - `2026-12-15`
+  - Chemical theories are often stated with implicit premises and relations. We present ChemLean, a distributed platform in which human-directed AI agents formalise chemical theories in Lean 4 and construct machine-checked relations between accepted formalisations. A versioned submis…
+
+- **[How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents](https://arxiv.org/abs/2612.24761v1)**
+  - *Keita Nishimoto*
+  - `2026-12-15`
+  - Multi-agent systems increasingly employ large language models (LLMs) as the decision-making mechanisms of autonomous agents that communicate to accomplish tasks cooperatively. This raises the question of whether such agents can readily establish cooperative relationships in real-…
+
+- **[T$^2$-Cache: Selective Procedural Memory Intervention for Search Agents](https://arxiv.org/abs/2612.24730v1)**
+  - *Yuming Zhuang, Chuyu Fang, Yiqi Tong et al.*
+  - `2026-12-15`
+  - Retrieving a relevant procedural memory does not guarantee that adding it will help a search agent. On the wrong question, a strategy that worked elsewhere can mislead the agent and hurt accuracy. We present T$^2$-Cache (Twin-Trajectory Cache), a selective memory framework that e…
+
+- **[Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL](https://arxiv.org/abs/2612.24687v1)**
+  - *Zijing Zhang, Xufang Luo, Zhiyuan He et al.*
+  - `2026-12-15`
+  - Reinforcement learning (RL) has become the dominant paradigm for training LLM-based agents on tool-use tasks, yet most existing work trains under a single fixed orchestration such as ReAct throughout the RL process. Orchestrations are not neutral wrappers: they encode distinct in…
+
+- **[When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators](https://arxiv.org/abs/2612.24649v1)**
+  - *Peter van den Bempt, Dennis Chong Yi Wu, Harmen de Weerd et al.*
+  - `2026-12-15`
+  - As LLMs become negotiation agents, model choice can shape who gains and who concedes. We ask whether these bargaining asymmetries are predicted by functional Theory-of-Mind-like behavior: not whether a model can describe beliefs, but whether its actions align with recursive oppon…
+
+- **[SEA: Stateful Execution Environment for Conversational Big Data Analytics](https://arxiv.org/abs/2612.24641v1)**
+  - *Rohit Kumar, Ajay Anil Kumar*
+  - `2026-12-15`
+  - Large language model (LLM) agents are increasingly applied to data analytics, but existing systems often treat each user request independently, leading to inefficiency and fragmented multi-turn interactions. We argue that effective agents must operate within environments that enc…
+
+- **[Testable knowledge from past evaluations guides anomaly detector selection across processes](https://arxiv.org/abs/2612.24635v1)**
+  - *Ziyang Wang, Gengyuan Xu, Haotian Yang et al.*
+  - `2026-12-15`
+  - No single anomaly detector performs best across industrial processes, and rankings from past evaluations record which detector worked without indicating when it will work again. We show that past evaluations and the published literature can be converted into testable claims about…
+
+- **[CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers](https://arxiv.org/abs/2612.24625v1)**
+  - *Enhao Huang, Kaichun Hu, Yiming Li et al.*
+  - `2026-12-15`
+  - Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption that every conflict among remembered facts has a single winner: they let the mode…
+
+- **[Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents](https://arxiv.org/abs/2612.24607v1)**
+  - *Xudong Li, Wenqi Guo, Yingxiang Xu et al.*
+  - `2026-12-15`
+  - Closed-loop embodied agents that pair a large VLM brain with low-level skills must continuously answer two online questions during execution: is the current subtask complete, and has something gone wrong? Invoking a frontier VLM brain for every check takes seconds or even minutes…
+
+- **[Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling](https://arxiv.org/abs/2612.24593v1)**
+  - *Qiankun Zhong, Hiromu Yakura, Prateek Gupta et al.*
+  - `2026-12-15`
+  - As artificial intelligence agents become embedded in social and organisational infrastructure, understanding how their collective behaviour emerges and whether cooperation can be sustained amid complex interactions becomes increasingly important. Human societies develop cooperati…
+
+- **[Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching](https://arxiv.org/abs/2612.24503v1)**
+  - *Shengyu Guo, Geshan Xu, Tongrui Ye et al.*
+  - `2026-12-15`
+  - Recent advances in Multimodal Large Language Models (MLLMs) have enabled increasingly sophisticated perception, reasoning, and embodied interaction. Yet whether these systems possess any functional form of self-awareness remains largely unexplored. Inspired by developmental psych…
+
+- **[Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One](https://arxiv.org/abs/2612.24445v1)**
+  - *Yoel Rodrigues, Nikhilesh Singh, Alessandro Pegoraro et al.*
+  - `2026-12-15`
+  - As LLMs become more capable and autonomous, cyber threats are evolving beyond human-assisted attacks to autonomous sandbox escapes, real-world compromises, and even self-replicating LLM-powered worms. Research on such worms is still in its infancy, and existing attack demonstrati…
+
+- **[MobiWeaver: A Multi-Agent Framework for Human Mobility Generation with Action-Level Credit Assignment](https://arxiv.org/abs/2612.24434v1)**
+  - *Yongyao Wang, Ziqi Miao, Xie Yu et al.*
+  - `2026-12-15`
+  - Human mobility generation aims to synthesize realistic point-of-interest (POI) trajectories for individual users, which requires a model to capture both transferable mobility regularities and fine-grained POI decision processes. Existing Large Language Model (LLM) approaches typi…
+
+- **[From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM](https://arxiv.org/abs/2612.24427v1)**
+  - *Carlota de la Vega-Soriano, Irene Gosálvez-White, Roberto Magán-Carrión et al.*
+  - `2026-12-15`
+  - Interpreting packet captures involves manually selecting protocol views, inspecting fields, and correlating packets, a process that becomes increasingly impractical as alert volumes grow. We present an on-premises agentic pipeline that translates natural-language analysis intents…
+
+- **[ClosurePlan: Executable and Least-Privilege Action-Space Compilation for Multi-Step Tool Planning via AND-OR Precondition Closure](https://arxiv.org/abs/2612.24421v1)**
+  - *Guanqiao Chen, Qian Lin, Guanxu Yu et al.*
+  - `2026-12-15`
+  - Foundation-model agents plan over tool catalogs far larger than their context, so a pre-planning step must decide which actions the planner may use. Today this step ranks tools by relevance, like document retrieval, and breaks two planning invariants: a plan fails when one transi…
+
+- **[SciHelix: Role-Aware Evidence Routing for Heterogeneous Knowledge Composition in Scientific Agents](https://arxiv.org/abs/2612.24405v1)**
+  - *Chang Zong, Yizhuang Dai, Lei Zhang et al.*
+  - `2026-12-15`
+  - Scientific agents may retrieve the right formula yet overlook a tool that supplies a missing input, especially when the tool comes from another field and uses different terminology. We introduce SciHelix, a role-aware routing plug-in that searches across sources, domains, and kno…
+
+- **[The Fidelity-Resolution Principle: When Fine-Grained Credit Helps or Hurts Reinforcement Learning](https://arxiv.org/abs/2612.24328v1)**
+  - *Giuseppe Ettorre, Cosimo Galeone, Anna Ettorre et al.*
+  - `2026-12-15`
+  - Reinforcement learning for reasoning models and agents increasingly assigns credit at fine temporal resolutions, assuming denser feedback accelerates learning. We show that this advantage depends on the fidelity of the value estimator at the resolution of credit assignment, and t…
+
+- **[An LLM agent harness for plan-execution question answering in STEP-NC-based CNC machining](https://arxiv.org/abs/2612.24264v1)**
+  - *Mingkang Zhang, Wenlei Xiao, Songyuan Xue*
+  - `2026-12-15`
+  - Conversational machine monitoring lets operators query the data of computer numerical control (CNC) machine tools in natural language. Current systems work on time-stamped execution data. Adding the machining plan would let operators also ask which workingstep is running, what wa…
+
+- **[WANDER: Bridging Human Workflow and Automated Computer Use via Naturalistic Demonstrations and Enhanced Retrieval](https://arxiv.org/abs/2612.24260v1)**
+  - *Yaopeng Yang, Chuanyi Li, Jun Jin et al.*
+  - `2026-12-15`
+  - Computer-use agents (CUAs) hold great promise for automating complex desktop workflows by leveraging human demonstrations; however, existing approaches typically collect and curate demonstrations for known target tasks, which limits reuse and demands deliberate user effort. We pr…
+
+- **[Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes](https://arxiv.org/abs/2612.24258v1)**
+  - *Rishi Ravikumar, Riza Batista-Navarro*
+  - `2026-12-15`
+  - We propose a highly efficient method for sequence labelling with decoder LLMs. Inspired by System-1 decision models, it uses independent probes to decide a label for each token in parallel, directly on the KV cache. It labels text up to $63\times$ faster and trains up to $2.8\tim…
+
+- **[ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree](https://arxiv.org/abs/2612.24235v1)**
+  - *Mu Huang, Yubin Hu, Liangjun Xing et al.*
+  - `2026-12-15`
+  - Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked by imprecise action proposals causing irreversible failures bey…
+
+- **[Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality](https://arxiv.org/abs/2612.24210v1)**
+  - *Gabriele Bleser-Taetz, Florian Simroth, Janki Dodiya et al.*
+  - `2026-12-15`
+  - Embodied agents in extended reality (XR) should be able to understand and generate movement, respond to complex requests, and acquire new skills from demonstrations. We propose (1) a modular target architecture connecting multimodal capture, an XR application with a reasoning-ena…
+
+- **[Expert Modulated Safety Shields](https://arxiv.org/abs/2612.24183v1)**
+  - *Filip Cano, Thomas Henzinger, Konstantin Kueffner*
+  - `2026-12-15`
+  - Runtime safety shields enforce formal constraints by blocking potentially unsafe actions. This approach does not differentiate between the remaining admissible actions and may promote unpleasantly hard interventions, motivating the need for softer forms of safety enforcement. We…
+
+- **[Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis](https://arxiv.org/abs/2612.24182v1)**
+  - *Erik Johannes Husom, Arda Goknil, Merve Astekin et al.*
+  - `2026-12-15`
+  - Language-model agents are increasingly used for software-engineering tasks that require interacting with external data and tools. Their effectiveness depends not only on the underlying model but also on the agent harness that determines how data are accessed, analyses are perform…
+
+- **[Complete Conflict-Based Search for Multi-Agent Path Finding](https://arxiv.org/abs/2612.24166v1)**
+  - *Roi Yehoshua, Ariel Felner, Roni Stern*
+  - `2026-12-15`
+  - Conflict-Based Search (CBS) is a widely used optimal algorithm for the multi-agent pathfinding problem (MAPF), with numerous variants and extensions. However, CBS is not complete: on unsolvable instances, it may indefinitely postpone the same underlying conflict without detecting…
+
+- **[Reasoning Geometry Guides Agentic Reinforcement Learning](https://arxiv.org/abs/2612.24136v1)**
+  - *Yanbiao Ma, Zhe Qian, Yashu Liu et al.*
+  - `2026-12-15`
+  - Reinforcement learning with verifiable outcomes allows language models to learn from task success and failure. Sparse terminal rewards, however, give little indication of which intermediate decisions contributed to either outcome. Step-level supervision provides more detailed fee…
+
+- **[Redescription of Spatial Representations for Reinforcement Learning](https://arxiv.org/abs/2612.24115v1)**
+  - *Oriane Demandolx, Augustin Chartouny, Beno{î}t Girard*
+  - `2026-12-15`
+  - In discrete reinforcement learning with continuous state spaces, coarse representations can hide important local differences, while fine representations increase learning and planning costs. This article studies adaptive state-space redescription for discrete model-based reinforc…
+
+- **[From mentoring to co-creation: research visions for trustworthy data \&amp; AI pipelines from the ADBIS 2025 doctoral consortium school](https://arxiv.org/abs/2612.24091v1)**
+  - *Luis Filipe Campos Cardoso, Bingxiang Chen, Pedro Natanael da Silva et al.*
+  - `2026-12-15`
+  - This paper reports on the ADBIS 2025 Doctoral Consortium School (DCS), a mentor-supported and collaboration-oriented format that rethinks traditional doctoral consortia through collective problem framing, interdisciplinary exchange, and community building. Its methodology support…
+
+- **[Measurable planning signals rarely govern action in chain-of-thought language agents](https://arxiv.org/abs/2612.24075v1)**
+  - *Yujie Huang, Wenwu He, Yang Liu et al.*
+  - `2026-12-15`
+  - Language models increasingly act through external tools, altering the environments on which later actions depend. Predicting whether such agents will adapt when downstream outcomes shift requires knowing which decision strategy governs their behaviour, yet task reward, chain-of-t…
+
+- **[Certified Capability Identification in Controlled Probabilistic Automata](https://arxiv.org/abs/2612.24038v1)**
+  - *Armita Kazeminajafabadi, Tian Lan, Mohsen Imani et al.*
+  - `2026-12-15`
+  - A probing agent interacting with a system to decide which of its hidden properties is active often faces constraints that standard active testing ignores. For instance, a probe could become available only after earlier actions establish it, and it may irreversibly destroy evidenc…
+
+- **[Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy](https://arxiv.org/abs/2612.23993v1)**
+  - *Sanghyeok Park, Ik-hwan Kim, Soohyuk Jang et al.*
+  - `2026-12-15`
+  - Large language models are used as agents that call external tools and reason over the returned content. This capability exposes them to indirect prompt injection (IPI), in which malicious instructions embedded in tool outputs can redirect an agent toward an attacker's goal. Exist…
+
+- **[Guidelines as Control Logic for Multimodal Sequential Clinical Decision-Making](https://arxiv.org/abs/2612.23986v1)**
+  - *Lujie Zheng, Jiayong Tu, Yuxin Zhou et al.*
+  - `2026-12-15`
+  - Real-world clinical decision-making is dynamic, requiring clinicians to continuously acquire patient information and make sequential decisions according to Clinical Practice Guidelines (CPGs). Existing approaches typically incorporate CPG knowledge in two forms: external or param…
+
+- **[Still a Gold Mine: Algorithm-Engineering Case Studies and Open Questions in Computational Statistics](https://arxiv.org/abs/2612.23956v1)**
+  - *Robin Nunkesser*
+  - `2026-12-15`
+  - Fifty years ago, Michael Ian Shamos described statistics as a "gold mine" for applied computational complexity. This perspective argues that AI-assisted mathematical reasoning and agentic research-software engineering have changed how researchers can explore it: they make it prac…
+
+- **[FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM](https://arxiv.org/abs/2612.23954v1)**
+  - *Haobin Li, Zhichao Huang, Liang Jiang et al.*
+  - `2026-12-15`
+  - Computational Fluid Dynamics (CFD) simulations are central to numerous industrial applications, yet involve complex workflows that demand substantial domain expertise. To lower this barrier, large language models (LLMs) equipped with general harnesses, e.g., Claude Code and Codex…
+
+- **[Coordinated Participatory Sensing in Cities through Large Language Model Agents](https://arxiv.org/abs/2612.23952v1)**
+  - *Xusen Guo, Mingxing Peng, Hai Yang et al.*
+  - `2026-12-15`
+  - Participatory sensing can extend urban observation beyond fixed monitoring infrastructure, but coordinating sensing needs with distributed participant mobility under changing urban conditions remains challenging. We present CoSense, a framework for participatory sensing in cities…
+
+- **[An AI scientist for verifiable wireless communications research](https://arxiv.org/abs/2612.23943v1)**
+  - *Yuan Guo, Zixiang Ren, Xianghao Yu et al.*
+  - `2026-12-15`
+  - Automating wireless communications research requires mathematically and physically consistent models, realistic channel simulations, and verifiable results. Here we present WiScientist, a wireless AI scientist that autonomously identifies open problems in the literature, conducts…
+
+- **[AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents](https://arxiv.org/abs/2612.23942v1)**
+  - *Yundeng Li, Yuxin Zhao, Zhiqin Zhang et al.*
+  - `2026-12-15`
+  - Natural-language analog-circuit generation must choose both a valid topology and continuous device values, yet simulator-based functional checkers often return only sparse verdicts. Domain-specific analog-design agents, including AnalogCoder-Pro, combine simulator feedback with g…
+
+- **[Names Without Mandates: Who Answers When Machines Act in Someone's Name, from AI Agents to Robots and Autonomous Vehicles](https://arxiv.org/abs/2612.23936v1)**
+  - *Hanjing Shi*
+  - `2026-12-15`
+  - Machines now act in people's names: software agents send messages and make purchases, household robots handle objects, driverless cars carry passengers. Each act raises three questions: who authorized it, who answers for it, and who can contest it. Industry and government are ans…
+
+- **[jina-decision-v1: Efficient Decisions from a Token the Language Model Never Generates](https://arxiv.org/abs/2612.23866v1)**
+  - *Antonis Krasakis, Emilia Garcia Casademont, Feng Wang et al.*
+  - `2026-12-15`
+  - Software often needs a closed decision inside its control flow, such as which team receives a ticket or whether an agent may run a tool call. We present jina-decision-v1, which takes a text state and one or more closed questions and returns a distribution over the answers each qu…
+
+- **[Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries](https://arxiv.org/abs/2612.23859v1)**
+  - *Chenghao Sun, Cheng Fu, Yongbin Li et al.*
+  - `2026-12-15`
+  - Long-horizon software engineering agents rely on context compaction to continue beyond a bounded context. However, sparse terminal rewards conflate pre-compaction history with subsequent decisions, making outcome and efficiency credit difficult to localize. Existing critic-based…
+
+- **[SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents](https://arxiv.org/abs/2612.23840v1)**
+  - *Xiangyang Wang, Deyao Hong, Yizhe Chi et al.*
+  - `2026-12-15`
+  - Coding agents have shown increasingly strong capabilities in software engineering. However, moving from fixing bugs to testing software requires a fundamentally different task setting. Traditional testing benchmarks specify the testing goals and pass/fail criteria, whereas real s…
+
+- **[From Manuals to Worlds: Synthesizing Executable Enterprise Environments for LLM Agents](https://arxiv.org/abs/2612.23819v1)**
+  - *Harsh Vishwakarma, KN Ajay Shastri, Pranoy Panda et al.*
+  - `2026-12-15`
+  - Enterprise applications are often closed source, leaving their internal business logic inaccessible. This creates a challenge for LLM-based agents which must learn to interact with them to perform application-specific tasks. Learning directly on live enterprise applications requi…
+
+- **[Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift](https://arxiv.org/abs/2612.23805v1)**
+  - *Shivraj S. Bhatti, Harshal Nahane*
+  - `2026-12-15`
+  - Unlike software engineering, where code is ground truth and retries are free, industrial agents operate over long horizons where enterprise records silently drift out of sync with physical reality. We study how to pair an LLM agent with an exact optimization solver in a simulated…
+
+- **[In-Context Skill Libraries (ICSL): A Framework Study for Training-Free Skill Learning from Raw Experiences](https://arxiv.org/abs/2612.23799v1)**
+  - *Avishek Biswas, Lukas Judith, Suraj Narayanan Sasikumar*
+  - `2026-12-15`
+  - A well-written agent skill is a self-contained instruction indicating what the ideal action(s) should be given a particular environment state. We propose ICSL (In-Context Skill Libraries), a framework for extracting skill libraries from raw agent rollouts without updating any mod…
+
+- **[TraceGym: Failure-Driven Environment Synthesis for Training Terminal Agents](https://arxiv.org/abs/2612.23755v1)**
+  - *Dingjie Song, Yutong Dai, Kai Mei et al.*
+  - `2026-12-15`
+  - LLM agents are increasingly used to solve tasks in terminal environments, yet they still make frequent mistakes. These failures are a valuable learning signal, because the same kinds of errors, such as declaring success without checking the output, recur across otherwise unrelate…
+
+- **[Controlling False Discoveries via Auditing Scientific Agents](https://arxiv.org/abs/2612.23740v1)**
+  - *Ziang Liu, Ryan Ye, Yuan Sui et al.*
+  - `2026-12-15`
+  - Scientific discovery agents can test hundreds of hypotheses on a single dataset, but the same agent typically decides what to report. We evaluate five agent systems in synthetic and semi-synthetic environments with known ground truth. Although the agents find many true candidates…
+
+- **[VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents](https://arxiv.org/abs/2612.23724v1)**
+  - *Zenan Li, Ziran Yang, Mike He et al.*
+  - `2026-12-15`
+  - GPU kernels implement the core computations of machine learning, and a buggy kernel can silently corrupt training and inference. Testing checks a kernel on only a few inputs, whereas formal verification can prove it correct for all valid inputs. However, verifying real-world kern…
+
+- **[CloudFS: An Agent-Native Interface for Cloud Infrastructure Management](https://arxiv.org/abs/2612.23711v1)**
+  - *Zhenning Yang, Minghao Li, Kaden Gruizenga et al.*
+  - `2026-12-15`
+  - AI agents are increasingly used to manage live cloud infrastructure, where mistakes can disrupt services or destroy data. Reliable management requires discovering existing infrastructure, keeping that view current, and managing every operation, yet current cloud interfaces leave…
+
+- **[FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory](https://arxiv.org/abs/2612.23709v1)**
+  - *Ruibo Song, Ce Li, Ethan X. Fang et al.*
+  - `2026-12-15`
+  - We propose $\mathtt{FormalEcon}$, a multi-agent AI system built around the Lean proof assistant for verifying published economic theory and solving open-ended theoretical problems without answer keys. Unlike Lean provers designed for fixed-statement mathematics with canonical def…
+
+- **[GraphWrite-RL: Writable Graph Control with Source-Admissible Reinforcement Learning](https://arxiv.org/abs/2612.23703v1)**
+  - *Guoliang Xu, James E. Corter*
+  - `2026-12-15`
+  - In multi-hop question answering, a relation in one passage can help a retrieval agent find the next. GraphWrite-RL trains a policy to build a temporary graph for each question. The graph starts empty. As the policy reads passages, it chooses which candidate relations to add. An e…
+
+- **[R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design](https://arxiv.org/abs/2612.23698v1)**
+  - *Qiaochu Xing, Hanqi Feng, Peng Qiu et al.*
+  - `2026-12-15`
+  - Reaction-to-enzyme design requires translating reaction knowledge into coordinated protein sequence and all-atom structure. We introduce R2E, a reaction-grounded co-design framework whose flow-matching model, R2E-Flow, jointly generates sequence, backbone, and side chains under e…
+
+- **[When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces](https://arxiv.org/abs/2612.23685v1)**
+  - *Chaitanya Anne, Deepthi Sai Anantaneni, Satya Chalavadi*
+  - `2026-12-15`
+  - Debugging an LLM agent means reading traces that hold personal data, and the redaction pipeline decides what the debugger can still see. We compare ten redaction views of agent traces on diagnosis and privacy, using a synthetic support-agent testbed, a trained probe, four LLM jud…
+
+- **[Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision](https://arxiv.org/abs/2612.23655v1)**
+  - *Jian Sun, Min Hu, Zongjun Zang et al.*
+  - `2026-12-15`
+  - Large language models are being studied for psychiatric diagnosis, but accuracy does not reveal what a diagnosis rests on. A patient's account mixes clinical evidence (symptoms and their time course) with self-reported diagnoses, emotional expression and unrelated details. We int…
+
+- **[Not Done Yet: Preserving Resource Obligations for Opaque Agent Tools](https://arxiv.org/abs/2612.23645v1)**
+  - *Yingzhe Tong, Weifei Zang, Weilai Guo et al.*
+  - `2026-12-15`
+  - Agents increasingly delegate work to external software. A diagnostic tool can deliver exactly the inventory an operator requested while also reading sensitive configuration returned by the same query. We study how a resource owner can constrain such effects when the agent delegat…
+
+- **[Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach](https://arxiv.org/abs/2612.23640v1)**
+  - *Zheren Zhu, Kento Tokuyama, Alisha Saboowala et al.*
+  - `2026-12-15`
+  - Biomedical AI agents solve research tasks through iterative reasoning, retrieval, tool use, and code execution, yet evaluation typically emphasizes final-answer accuracy rather than end-to-end resource use. We instrument the open-source Biomni framework and serialize visible traj…
+
+- **[SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs](https://arxiv.org/abs/2612.23635v1)**
+  - *Haozhe Zhang, Zhen Long, Zining Yin*
+  - `2026-12-15`
+  - Skills (SKILL.md) often boost pass rates; however, single-environment benchmarks cannot distinguish verified applicability from blind following. We introduce SkillSkepticBench, 35 counterfactual task pairs with byte-identical instructions and skills across applicable ($E_{\mathrm…
+
+- **[RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement](https://arxiv.org/abs/2612.23623v1)**
+  - *Kaizhi Xu, Xiaohan Wang, Yuliang Zhang et al.*
+  - `2026-12-15`
+  - Foundation-model agents are increasingly evaluated on long-horizon research and engineering tasks in which they must build, measure, and revise candidate solutions over hours of execution, a core ingredient of recursive self-improvement (RSI). Existing benchmarks each cover only…
+
+- **[VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation](https://arxiv.org/abs/2612.23601v1)**
+  - *Zhao Yuxin, Zhang Zhiqin, Zhang Ni et al.*
+  - `2026-12-15`
+  - LLM-based Verilog code generation has shown promise in reducing manual hardware design effort, but current agent-based systems still struggle with complex Register-Transfer Level (RTL) tasks. Simulation feedback is often routed as raw failure information, repairs are weakly groun…
+
+- **[DocsQA: A Benchmark for Documentation Retrieval and Answer Coverage in Developer Support](https://arxiv.org/abs/2612.23599v1)**
+  - *Fangze Xu, Yukai Song, Siqi Qi*
+  - `2026-12-15`
+  - Developer-support agents must find product documentation and explain the conditions and steps needed to resolve a question. Retrieving a relevant page alone tells us little about which steps the answer covers or how many tokens the agent used. We introduce DocsQA, a benchmark lin…
+
+- **[TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making](https://arxiv.org/abs/2612.23566v1)**
+  - *Shaolei Zhang, Shiqi Meng, Ju Fan*
+  - `2026-12-15`
+  - Autonomous financial trading aims to make market-informed decisions that generate returns, imposing two competing requirements on large language model (LLM)-based agents: adapting to the external market dynamism of each trading day while preserving internal logic fidelity in how…
+
+- **[Automated Auditing: Expanding Independent Oversight of Frontier AI Companies](https://arxiv.org/abs/2612.23541v1)**
+  - *Joshua C. Yang, Catherine Ge-Wang, Addie Foote et al.*
+  - `2026-12-15`
+  - Frontier AI companies are increasingly using AI agents to conduct research, run experiments, and train new models. As AI agents take on more research and engineering work, human auditors face a growing volume of increasingly complex records, including agentic traces of model reas…
+
+- **[CoKV: Accelerating Multi-Agent Serving with KV Page Ownership](https://arxiv.org/abs/2612.23532v1)**
+  - *Zezhou Wang, Chenxingyu Zhao, Xiangyu Gao et al.*
+  - `2026-12-15`
+  - Coding agents are a fast-growing LLM serving workload. Each agent repeatedly invokes model calls over an accumulating context reusing much of the KVCache state. Serving instances typically scale throughput through data-parallel attention. However, each data-parallel rank manages…
+
+- **[CoRE: An Agentic Framework for Relational Schema Evolution](https://arxiv.org/abs/2612.23517v1)**
+  - *Runze Li, Hanchen Wang, Ying Zhang et al.*
+  - `2026-12-15`
+  - When a new table arrives at a relational database (RDB), the system must determine whether to insert its rows into an existing relation, extend that relation with new attributes, or create a new relation. Schema correspondences can suggest related columns, but do not determine th…
+
+- **[MemForage: Learning to Forage in Structured Memory via Reinforcement Learning](https://arxiv.org/abs/2612.23512v1)**
+  - *Naen Xu, Wanqing Cui, Yibo Hu et al.*
+  - `2026-12-15`
+  - Question answering over long-horizon dialogues is inherently challenging, as it demands tracking information accumulated across thousands of conversational turns. External memory architectures have emerged as the predominant approach to augmenting LLMs, yet they face critical lim…
+
+- **[Training LLM Agents to Recover from Tool-Response Interruptions](https://arxiv.org/abs/2612.23508v1)**
+  - *Sirui Chen, Yutian Chen, Yuting Luo et al.*
+  - `2026-12-15`
+  - Recent advances in large language models (LLMs) have substantially improved agents' ability to solve complex tasks through tool using. However, even an otherwise valid tool-use trajectory can be interrupted by a timeout, malformed response, or inconsistent content. Existing tool-…
+
+- **[Using Metareasoning for Strategy Guidance during Troubleshooting](https://arxiv.org/abs/2612.23505v1)**
+  - *James R. Kirk, Steven J. Jones*
+  - `2026-12-15`
+  - Troubleshooting, the ability to identify and repair faults, is an essential capability of intelligent agents. Existing SoA computational approaches focus on single strategies selected to match the fault class when it is known a priori. To address novel faults, when the class is u…
+
+- **[LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design](https://arxiv.org/abs/2612.23474v1)**
+  - *Amir Behbahanian, Kyungjin Moon*
+  - `2026-12-15`
+  - Language-model agents can now drive engineering software, but they often stop short of a finished design, repeat failed steps or need a person to close the loop. We built Pallas14, an environment in which an agent drives five engineering programs (KiCad, ngspice, FreeCAD, Elmer a…
+
+- **[Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory](https://arxiv.org/abs/2612.24831v1)**
+  - *Yingming Mao, Siyuan Feng*
+  - `2026-12-15`
+  - Conventional key-value (KV) caches grow linearly in GPU memory with context length $T$. We introduce SpillKV, a four-tier memory architecture for hybrid recurrent-attention LLMs built on one principle: forgetting is affordable when information is recoverable. SpillKV bounds GPU m…
+
+- **[Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety](https://arxiv.org/abs/2612.23707v1)**
+  - *Mickel Liu, Arman Zharmagambetov, Liwei Jiang et al.*
+  - `2026-12-15`
+  - Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates…
+
+- **[Less Is More: Modern General Agent Paradigm](https://arxiv.org/abs/2612.24511v1)**
+  - *Zhai Wenjia*
+  - `2026-12-15`
+  - Less is more. A modern general agent, we argue, owes its reliability not to a stronger model but to \emph{stronger constraint mechanisms and more restrained design}: one model loop, one tool-dispatch path, default-deny permissions, explicit budgets, durable state, and the discipl…
+
+- **[More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows](https://arxiv.org/abs/2612.24280v1)**
+  - *Enhao Huang, Nanjun Zhou, Yiming Li et al.*
+  - `2026-12-15`
+  - When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap…
+
+- **[RealTimeTurn: An Inspectable Real-Time System for Multiparty Turn-Taking via Causal Floor Awareness and Action Selection](https://arxiv.org/abs/2612.23750v1)**
+  - *Rutherford A. Patamia, Tianyuan Liu, Ye Zhu et al.*
+  - `2026-12-15`
+  - In multiparty conversations, a voice agent must determine whether to remain silent, acknowledge a speaker, or take the floor based on the audio context. Previous research has primarily focused on turn-taking predictions in two-party dialogues; however, accurate speech forecasts a…
+
+- **[Note to Self: Grounded Entity Memory for Conversational ASR](https://arxiv.org/abs/2612.23471v1)**
+  - *Shanil Puri, Woojeong Jin, Yashish M. Siriwardena et al.*
+  - `2026-12-15`
+  - Human listeners adapt to a conversation's recurring vocabulary as a call unfolds; ASR systems do not. Conversational ASR is open-world: useful entities are unknown in advance and new ones emerge mid-call. Existing text biasing assumes a pre-specified vocabulary or trusted history…
+
+- **[Expert-driven generation of synthetic longitudinal disease cohort data with agentic large language models](https://arxiv.org/abs/2612.23491v1)**
+  - *Nadine Binder, Michelle Pfaffenlehner, Susanne Weber et al.*
+  - `2026-12-15`
+  - Synthetic longitudinal disease cohort data with known ground truth would allow evaluating whether artificial intelligence (AI) approaches can uncover clinically valid patterns, but such benchmarks are scarce. We propose a workflow combining an expert elicitation framework for the…
+
+- **[FalseLead: Auditing Research Records for Reliable AI Self-Improvement](https://arxiv.org/abs/2612.23467v1)**
+  - *Xingdi Yuan, Chang Su, Zigeng Xu et al.*
+  - `2026-12-14`
+  - Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones. Because these records can gro…
+
+- **[Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination](https://arxiv.org/abs/2612.23458v1)**
+  - *Liangqi Yuan, Jonah McFadden, Stanislav Ponomarev et al.*
+  - `2026-12-14`
+  - Teams of unmanned aerial vehicles (UAVs), ground robots, and autonomous vehicles increasingly undertake missions that no single agent can complete. Such teams traditionally follow plans built within expert-defined constraints and rely on communication to stay coordinated. In remo…
+
+- **[MANTA: Medical Answers, Natively from Text And images](https://arxiv.org/abs/2612.23439v1)**
+  - *Max Van Puyvelde, Marija Pizurica, Ibrahim Gulluk et al.*
+  - `2026-12-14`
+  - Medical AI systems routinely face decisions over a closed set of answers, such as whether an abnormal finding is present or which diagnosis fits a case. Generative language models, however, answer such questions in free text that must be parsed, and they lack the calibrated confi…
+
+- **[Agentic AI for Real-World Evidence-Driven Eligibility Optimization in Clinical Trials](https://arxiv.org/abs/2612.23428v1)**
+  - *Xiaodi Li, Sai Vuruma, Sunyang Fu et al.*
+  - `2026-12-14`
+  - Objective: To develop and evaluate an agentic AI framework for optimizing clinical trial eligibility by integrating protocol information, real-world feasibility, and treatment-outcome heterogeneity, using Alzheimer's disease trial NCT00428389 and Mayo Clinic data. Methods: We ada…
+
+- **[NeMo Safe Synthesizer: Multimodal Synthetic Time Series Generation for Sensitive Data](https://arxiv.org/abs/2612.23422v1)**
+  - *Sean T. Yang, Nina Xu, Marjan Emadi et al.*
+  - `2026-12-14`
+  - Sequential datasets that combine structured events and natural language support industrial forecasting, workflow modeling, and agentic AI, but sensitive content often prevents their reuse. We present NeMo Safe Synthesizer, an open-source library for generating ordered mixed-type…
+
+- **[PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents](https://arxiv.org/abs/2612.23406v1)**
+  - *Lama Moukheiber*
+  - `2026-12-14`
+  - Code-reasoning agents trained from rollouts rely on verifiers, such as expert annotation, hand-written unit tests, or learned reward models, each of which needs human effort for every new domain. However, in domains governed by closed-form physical laws, whether the laws themselv…
+
+- **[Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games](https://arxiv.org/abs/2612.23339v1)**
+  - *Ruiyang Xu, Shimeng Dai, Xinyu Qiu et al.*
+  - `2026-12-14`
+  - Tool-using large language model (LLM) agents increasingly operate as stateful software systems, making safe execution of external actions a key reliability concern. Prompt-injection attacks can induce harmful tool calls, while runtime defenses based on exact model checking face s…
+
+- **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324v1)**
+  - *Ray Joseph, Pranav Narayanan Venkit, Vaibhav Vats et al.*
+  - `2026-12-14`
+  - AI agents increasingly negotiate, delegate and transact across organizational boundaries, introducing risks beyond conventional content safety. Existing guards primarily judge isolated messages against fixed harm taxonomies, overlooking contextual violations and tenant-specific p…
+
+- **[How Programmers Express Emotions About Coding Agents: An Exploratory Analysis of Comments on Critical YouTube Videos](https://arxiv.org/abs/2612.23300v1)**
+  - *Ville Heilala, Pauliina Rikala, Sami Lehesvuori et al.*
+  - `2026-12-14`
+  - Coding agents shift programming from writing code to directing and verifying AI output, changing what programming learners need to master. We analyzed 38,938 comments on 20 YouTube videos critically discussing agentic coding. We compared two transformer emotion classifiers with d…
+
+- **[Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives](https://arxiv.org/abs/2612.23292v1)**
+  - *Qingsong Xu, Yao Li, Jonathan L. Bamber et al.*
+  - `2026-12-14`
+  - As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction. Yet monitoring and forecasting have largely developed as separate research streams: monitoring focuses on extr…
+
+- **[CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining](https://arxiv.org/abs/2612.23219v1)**
+  - *Gaochen Wu, Yuehan Jin, Junhui Liu et al.*
+  - `2026-12-14`
+  - Alpha mining aims to discover valuable predictive signals from financial markets, yet the high dimensionality, time-varying volatility, heavy-tailed, and low signal-to-noise ratio of markets make it challenging to find profitable alphas that remain effective beyond the period in…
+
+- **[Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization](https://arxiv.org/abs/2612.23217v1)**
+  - *Lin Gao, Ziqi Liu, Zhe Xiao*
+  - `2026-12-14`
+  - LLM agents can now write GPU kernels, but each of their optimization steps is judged only by a single measured speedup, and the decisions of the optimization have no clear owners. Free-scope agents mix several changes in one edit, so it is unclear which change helped, and the edi…
+
+- **[CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities](https://arxiv.org/abs/2612.23203v1)**
+  - *Anatoly Onishchenko, Alexander Borodin, Aleksandr I. Panov et al.*
+  - `2026-12-14`
+  - Deploying LLM-driven embodied agents in real homes requires more than following one-shot instructions in a clean-slate simulation: a useful household robot has to remember what happened earlier, react to a world that keeps changing around it, and act at the right moment in contin…
+
+- **[Evidence-Bound Is Not Evidence-Sufficient: Quote-Gated Findings and In-Code Scope Enforcement in an LLM Security-Testing Agent](https://arxiv.org/abs/2612.23195v1)**
+  - *Juhani Merilehto*
+  - `2026-12-14`
+  - Agents built on large language models (LLMs) now run security tools against live systems. Their safeguards usually live in the prompt, so the model is trusted to stay in scope and to report only what it observed. We evaluate the opposite design in ARTEX Lite, an open-source agent…
+
+- **[AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959v1)**
+  - *Wenrui Bao, Anh Dao, Chetan Choudhary et al.*
+  - `2026-12-14`
+  - Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end…
+
+- **[Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://arxiv.org/abs/2612.22951v1)**
+  - *Canyu Zhao, Xunzhi Xiang, Zhu Yu et al.*
+  - `2026-12-14`
+  - We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no…
+
+- **[BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching](https://arxiv.org/abs/2612.22935v1)**
+  - *Nengneng Yu, Peiqing Chen, Yuchen You et al.*
+  - `2026-12-14`
+  - Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput th…
+
+- **[AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing](https://arxiv.org/abs/2612.23116v1)**
+  - *Uksang Yoo, Anton Kourakin, Alvin Zhu et al.*
+  - `2026-12-14`
+  - The manipulation capabilities of a robot depend jointly on its gripper design and controller. Task-level performance provides limited information about how to revise either. We propose AGCCD, an agentic AI framework that designs both a gripper and its controller, synthesizing a m…
+
+- **[Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning](https://arxiv.org/abs/2612.22921v1)**
+  - *Kisung Shin, Chang-Hoon Jeong, Hanwool Sul et al.*
+  - `2026-12-14`
+  - Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent this by deciding in advance what to protect, such as every weight equally or only the actor. However, whether such a fixed choice matches how the a…
+
+- **[ConstructionBench: How Does Collaborative Visual Construction Scale?](https://arxiv.org/abs/2612.22831v1)**
+  - *Jasin Cekinmez, Addison J. Wu, Thomas L. Griffiths et al.*
+  - `2026-12-14`
+  - Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together to assemble j…
+
+- **[PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs](https://arxiv.org/abs/2612.22794v1)**
+  - *Md Imbesat Hassan Rizvi, Subhabrata Dutta, Xiaodan Zhu et al.*
+  - `2026-12-14`
+  - Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners acting on users' behalf must honour these structures as stated in natural language, yet…
+
+- **[Weight-Space Programming Needs a Standard Library](https://arxiv.org/abs/2612.22773v1)**
+  - *Chandrahas Aroori, Kirah Sapong*
+  - `2026-12-14`
+  - Autonomous coding agents fail at forward-pass-free Weight-Space Programming because modification requires edits on unobserved activations. We build wsp_toolkit, an open-source toolkit that provides primitives across five static-algebra families (contrast profiling, static weight…
+
+- **[Evaluating Recursive Self-Improvement for Agent Token Efficiency](https://arxiv.org/abs/2612.22689v1)**
+  - *Junle Li, Weijian Deng, Hehe Fan*
+  - `2026-12-14`
+  - Improving agent token efficiency requires more than shortening responses, as total cost depends on how the agent executes its workflow. Can recursive self-improvement (RSI) reduce this whole-task cost while keeping quality close to baseline? We adapt five representative methods t…
+
+- **[A file-level catalog of cells and test conditions for leakage-aware machine learning on public battery data](https://arxiv.org/abs/2612.22685v1)**
+  - *Emanuele Nicoletti, Fabrizio Pittorino, Wesley Qi Tong Poh et al.*
+  - `2026-12-14`
+  - Battery machine learning models learn from public data in which experiments often test several cells under one condition. Such cells form a condition group, and we call them twins. When twins fall on both sides of a split, the test includes conditions already seen in training. Wh…
+
+- **[RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement](https://arxiv.org/abs/2612.22670v1)**
+  - *Zhengyan Shi, Yixuan Su, Anqing Zheng et al.*
+  - `2026-12-14`
+  - Automated evaluation and reinforcement learning (RL) rewards are a primary driving force of recursive self-improvement (RSI), yet as large language models (LLMs) generate benchmarks and RL environments faster than humans can validate them, ensuring their correctness has become a…
+
+- **[Multi-Agent Differentiable Simulators](https://arxiv.org/abs/2612.22657v1)**
+  - *Matias Urzua, Anisoara Calinescu, Michael Wooldridge*
+  - `2026-12-14`
+  - Differentiable simulators let gradient methods fit dynamical systems to data, yet multi-agent systems have largely stayed outside this development. We define the multi-agent differentiable simulator (MADS) by six characteristics, namely differentiability through discrete decision…
+
+- **[CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle](https://arxiv.org/abs/2612.22656v2)**
+  - *Guanyun Zou, Fei Ye, Tianyi Zhang et al.*
+  - `2026-12-14`
+  - Frontier AI agents perform strongly on coding and reasoning benchmarks, yet these advances have not produced reliable decision-making in economically consequential workflows such as digital marketing. We argue that this disconnect reflects a core evaluation gap: existing benchmar…
+
+- **[FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices](https://arxiv.org/abs/2612.22655v1)**
+  - *Yaxuan Wang, Zeming Li, Ruizi Yu et al.*
+  - `2026-12-14`
+  - Multi-agent embodied systems can accomplish complex tasks through coordinated perception and action. However, when these systems are deployed on resource-constrained edge devices, small vision-language models (VLMs) must reason over growing interaction histories while handling in…
+
+- **[Cinematic Source Separation with Dialogue-Driven Sidechain Ducking](https://arxiv.org/abs/2612.22588v1)**
+  - *Atoof Shakir, Florian Grötschla, Luca A. Lanzendörfer et al.*
+  - `2026-12-14`
+  - Cinematic audio source separation, the task of extracting dialogue, music, and effects stems from film soundtracks, is a prerequisite for speech-centric post-production workflows including dubbing, accessibility captioning, and broadcast ASR, yet is limited by the lack of realist…
+
+- **[RuleReveal: Deployment-Aware Diagnostic Benchmarks for Decision Agents](https://arxiv.org/abs/2612.22586v1)**
+  - *Wichinpong Park Sinchaisri, Nicholas Chen, Jiaming Guan*
+  - `2026-12-14`
+  - Identical losses on individual tests can conceal differences in how agents make decisions. Two schedulers can meet every deadline by doing jobs in different orders, yet only one may still do so when deadlines tighten. We study how to select a small, fixed benchmark that reveals s…
+
+- **[Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark](https://arxiv.org/abs/2612.22551v1)**
+  - *Anton Sokolov*
+  - `2026-12-14`
+  - An AI agent that works on a task for hours reads far more than it was asked, and compressing that material decides what evidence it can still see. Tokens removed against a task score, the usual evaluation, does not say which evidence was lost or on what material. Each case carrie…
+
+- **[Agentic Controller Design from Quantitative and Natural-Language Feedback](https://arxiv.org/abs/2612.22550v1)**
+  - *Davide Risi, Cristian Brugnara, Manas Mejari et al.*
+  - `2026-12-14`
+  - Desired closed-loop behaviours are often easier to describe in words than to encode in a scalar cost function. For example, a driver may want a vehicle to overtake earlier without making the manoeuvre too aggressive, while a drone operator may accept longer arrival times in excha…
+
+- **[Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents](https://arxiv.org/abs/2612.22483v2)**
+  - *Zhaolin Sun, Fengyu Yang, Sifan Zhou et al.*
+  - `2026-12-14`
+  - Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, and images do not say where things are. We present Uni-StereoX, a robot-use agen…
+
+- **[RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation](https://arxiv.org/abs/2612.22478v1)**
+  - *Yue He, Huangwei Chen, Zuyi Long et al.*
+  - `2026-12-14`
+  - Medication recommendation is an important task in clinical decision support, aiming to identify a safe medication set for the target visit. Existing methods have improved predictive performance and medical reasoning. However, most methods still provide limited traceable evidence…
+
+- **[EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](https://arxiv.org/abs/2612.22462v1)**
+  - *Bingxian Wu, Zhounan Yu, Jin Bai et al.*
+  - `2026-12-14`
+  - Scientific investigations in Earth observation (EO) rely heavily on rigorous spatiotemporal reasoning and physical modeling, combining multi-source heterogeneous sensor data, geospatial processing pipelines, and interdisciplinary analysis into long-horizon workflows with interdep…
+
+- **[Robustifying Neural Policies for Planetary Landing through Population-Based Adversarial Reinforcement Learning](https://arxiv.org/abs/2612.22440v1)**
+  - *Miguel Leiva-Vélez, Andrea Scorsoglio, Nicolas Gaston Rozado et al.*
+  - `2026-12-14`
+  - While deep reinforcement learning has shown considerable promise for propulsive planetary landing, most approaches still rely on domain randomization to improve the robustness of the resulting controllers. However, random sampling alone can miss coordinated perturbations that exp…
+
+- **[Predict, Reconcile, Direct: Three Skills for Digital-Twin Enabled Agentic 6G Base Stations](https://arxiv.org/abs/2612.22426v1)**
+  - *Vlad C. Andrei, Aladin Djuhera, Xinyang Li et al.*
+  - `2026-12-14`
+  - Mobile network standardization fixes technologies and use cases a decade before the market can respond. Millimeter wave and URLLC show the result, since both were standardized and built, but not adopted by the industries they targeted. Integrated Sensing and Communications, site-…
+
+- **[Decentralized Coordination and Physics-Based Accountability of Grid-Forming Inverters through AI Agent Representations](https://arxiv.org/abs/2612.22353v1)**
+  - *Dan Mitrea, Tudor Cioara, Liana Toderean*
+  - `2026-12-14`
+  - The coordination of distributed grid-forming inverters is challenging because independently owned resources must achieve system-level stability and power-sharing objectives using decentralized and potentially malicious information about local capabilities and operating conditions…
+
+- **[StructReveal-Bench: Evaluating Evidence-Aware Claim Adjudication with Selective Visualization in Data Agents](https://arxiv.org/abs/2612.22335v1)**
+  - *Guohao Zhang, Yongshuo Chen, Ji Pei et al.*
+  - `2026-12-14`
+  - In raw-table analysis, correct computation can still lead to an unsupported claim when aggregate summaries obscure decisive structure. Existing benchmarks emphasize end-to-end execution or reasoning over provided charts, but rarely test whether agents can recognize insufficient e…
+
+- **[Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework](https://arxiv.org/abs/2612.22279v1)**
+  - *Lin Zhao, Xiangxian Li, Yang Gu et al.*
+  - `2026-12-14`
+  - Vision-Language Navigation (VLN) is progressing toward instruction-driven UAV agents for autonomous inspection. Prevailing benchmarks focus on destination arrival, neglecting whether agents acquire task-valid visual evidence after arrival. We formalize this discrepancy as the rea…
 
 - **[Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents](https://arxiv.org/abs/2612.22220v1)**
   - *Yan Wang, Guo Chen, Yijun Lu et al.*
@@ -741,11 +1145,6 @@ Furthermore…
   - `2026-12-14`
   - Long-term conversational agents answer from external memory through a single retrieve-and-generate pass that can fail silently. On LoCoMo, a structured-memory baseline matching full-context accuracy still answers over a quarter of questions incorrectly, while common introspective…
 
-- **[SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks](https://arxiv.org/abs/2612.21946v1)**
-  - *Yifei Li, Zhehao Yin, Jie Yan et al.*
-  - `2026-12-14`
-  - As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code ex…
-
 - **[IterSim: Rethinking Training Simulation in the Agent Era](https://arxiv.org/abs/2612.21875v1)**
   - *Yanru Li, Ting Sun, Xiaojie Huang et al.*
   - `2026-12-14`
@@ -781,6 +1180,11 @@ Furthermore…
   - `2026-12-14`
   - Agents based on large language models (LLMs) have achieved strong results on long-horizon tasks, and recursive self-improvement goes further: agents refine not only their skills and experience but also the very mechanism that produces these improvements. Existing benchmarks, howe…
 
+- **[SIEVE: Scalable Interpretability & EValuation Engine](https://arxiv.org/abs/2612.24307v1)**
+  - *Jonathan F. Jao, Victoria R. Li, Yuxin Xie et al.*
+  - `2026-12-14`
+  - Studying, developing, and deploying large language models (LLMs) requires analyzing their behavior and internal representations. As LLMs are deployed widely, even rare model failure modes can have outsized impact, and researchers need scalable systems for LLM safety and alignment…
+
 - **[CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering](https://arxiv.org/abs/2612.21750v1)**
   - *Zhijian Wei, Guoyi Li, Xiaoliang Shi et al.*
   - `2026-12-14`
@@ -796,7 +1200,7 @@ Furthermore…
   - `2026-12-14`
   - We present Fish Audio Realtime1-Mini, the speech-in, text-out reasoning model behind Fish Audio's full-duplex real-time voice agent. It pairs a causal streaming audio encoder with Realtime1-Mini-Thinker, a 35B-A3B hybrid linear-attention mixture-of-experts language model that rea…
 
-- **[VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers](https://arxiv.org/abs/2612.21640v1)**
+- **[VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers](https://arxiv.org/abs/2612.21640v2)**
   - *Hong Kang, Eric Wang, Oguzhan Baser et al.*
   - `2026-12-14`
   - Large language model (LLM) agents increasingly turn natural-language requests into real-world actions, where a single hallucinated field can cause irreversible loss. We study this problem in decentralized finance (DeFi), a high-stakes domain where every transaction can be replaye…
@@ -831,20 +1235,10 @@ Furthermore…
   - `2026-12-14`
   - LLM agents typically store learned experience as text, such as playbooks, skill libraries, or memories, and inject it into subsequent prompts for in-context learning. However, these methods increase prompt lengths by 17K-60K tokens after a few hundred tasks, raising p99 time to f…
 
-- **[Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents](https://arxiv.org/abs/2612.21511v1)**
-  - *Yuqing Yang, Wang Bill Zhu, Xinyue Cui et al.*
-  - `2026-12-14`
-  - Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went. We ask whether this message discloses the agent's deviations, anything it does that the user would not expect and that could lead them to the wrong decisions if they are not…
-
 - **[RACER: Role-Aligned Construction for Exploration Rules in LLM Agents](https://arxiv.org/abs/2612.21493v1)**
   - *Haotian Xiang, Heng Zhang, Qin Lu*
   - `2026-12-14`
   - Large language models (LLMs) have been adapted to sequential decision-making through prompting, reflection, and in-context learning, yet these mechanisms do not reliably produce the efficient exploration that RL demands. A recent algorithm-first approach implements Posterior Samp…
-
-- **[Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory](https://arxiv.org/abs/2612.21492v1)**
-  - *Muhammad Salman Al Farisi, Tian Huat Tan*
-  - `2026-12-14`
-  - Long-term memory is now standard for LLM agents, but current systems cannot reliably erase requested facts. Deleting records that explicitly state a target fact fails because memory stores redundant, inferentially connected information: removed values can still be deduced from le…
 
 - **[HintTrees: Counterfactual Credit Assignment for Self-Guided Agent Reinforcement Learning](https://arxiv.org/abs/2612.21469v1)**
   - *Zhihui Chen*
@@ -916,15 +1310,35 @@ Furthermore…
   - `2026-12-14`
   - Reference-free large language model (LLM) judges assess code correctness without execution, test suites, or reference implementations. However, their reliance on interpreting candidate programs makes them susceptible to overlooking subtle functional defects. Inspired by perceptua…
 
+- **[Distributional Safety for Autonomous Driving via Neural Control Barrier Functions](https://arxiv.org/abs/2612.23407v1)**
+  - *Gilbert Bahati, Paul Vernaza, John Lathrop et al.*
+  - `2026-12-14`
+  - We present a practical way to impose safety constraints on an imitation-learned (IL) policy for autonomous driving, in such a way as to preserve the naturalistic behavior of the IL policy while greatly enhancing its safety profile. Our method applies a safety filter derived from…
+
+- **[Prompt Optimization for Decision Models](https://arxiv.org/abs/2612.23206v1)**
+  - *Benjamin Jacob Bodner*
+  - `2026-12-14`
+  - Decision models are LLM APIs that take a list of options, each a name and a short description, and return a probability for every option. With the model fixed, the option texts are what a user can change. We show how to adapt open prompt optimizers to this setting and what to exp…
+
+- **[Provenance Tracing for World Models: Was This Agent Trained in My World Model?](https://arxiv.org/abs/2612.22953v1)**
+  - *Bihe Zhao, Xun Wang, Franziska Boenisch et al.*
+  - `2026-12-14`
+  - World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We pro…
+
+- **[Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents](https://arxiv.org/abs/2612.22791v1)**
+  - *Xiaojun Wu, Cehao Yang, Chengjin Xu et al.*
+  - `2026-12-14`
+  - Robot-Use Agents (RUAs) control physical manipulators by coupling vision-language models with 3D perception APIs and executable code. Existing RUAs, however, treat RGB-D back-projections and execution feedback as exact point estimates. Under realistic depth calibration drift, sen…
+
+- **[Hierarchical LLM-as-a-Judge for Enterprise Model Governance: Risk-Aware ML Release Decisions through Context Engineering](https://arxiv.org/abs/2612.22542v1)**
+  - *Sumit Wadhwa, Victor Caetano, Ehsan Davani et al.*
+  - `2026-12-14`
+  - Enterprise machine learning (ML) governance requires interpreting thousands of monitoring signals to assess release readiness. Although metric generation is increasingly automated, evidence interpretation, diagnosis, and release decisions remain largely dependent on human experti…
+
 - **[Can an Optimizer Agent Replace a Learning-Rate Sweep? A Diagnostic Study of Agent-in-the-Loop Optimization for VLA Post-Training](https://arxiv.org/abs/2612.22083v1)**
   - *Zirui Li, Ziwei Liu, Chen Lv*
   - `2026-12-14`
   - Agent-in-the-loop optimizers let a coding agent rewrite the optimizer while a model trains, and have been reported to match or improve on fixed recipes not tuned for the target setting when models are trained from scratch. We ask whether this carries over to vision-language-actio…
-
-- **[ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://arxiv.org/abs/2612.21970v1)**
-  - *Yichuan Wang, Zhifei Li, Fangzhou Zhao et al.*
-  - `2026-12-14`
-  - Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL…
 
 - **[A Literature-Derived, Process-Resolved Dataset of Steel Mechanical Properties with per-Value Provenance](https://arxiv.org/abs/2612.21805v1)**
   - *Daria Taniushkina, Alexander Kozhukhov, Sofya Savelyeva et al.*
@@ -966,6 +1380,31 @@ Furthermore…
   - `2026-12-14`
   - Kernel fusion merges memory-bound operators into neighboring GEMM and attention kernels so that intermediate tensors stay on chip. These fused kernels are still written by hand for each model and GPU. LLM agents can now write GPU kernels, but handing fusion to them raises two ris…
 
+- **[KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents](https://arxiv.org/abs/2612.22802v1)**
+  - *Wenhui Sun, Ming Zhao, Jianhua Lu*
+  - `2026-12-14`
+  - In long-horizon tool-using agents, exploratory reasoning and tool observations typically occupy over two-thirds of resident context, exhausting GPU memory and triggering prefix-cache thrashing in local multi-session serving. While architectural compression and quantization reduce…
+
+- **[ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution](https://arxiv.org/abs/2612.22756v1)**
+  - *Mohammad Asadolahi, Amirfarhad Farhadi, Azadeh Zamanifar et al.*
+  - `2026-12-14`
+  - LLM agents discover tools in large catalogs such as Model Context Protocol (MCP) servers and Agent Skills, where the capabilities needed for execution may be semantically distant from the task description. We study active tool discovery as an acquisition-control problem, separati…
+
+- **[Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists](https://arxiv.org/abs/2612.22663v1)**
+  - *Sanket Badhe, Deep Shah, Nehal Kathrotia et al.*
+  - `2026-12-14`
+  - Automatic prompt optimization typically relies on specialized search algorithms designed specifically for instruction space. We ask whether an off-the-shelf coding agent, equipped only with standard file and shell tools, can replace dedicated prompt optimizers under bounded evalu…
+
+- **[4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling](https://arxiv.org/abs/2612.22564v1)**
+  - *Zheng Jiang, Dongyu Chen, Rui Zhu et al.*
+  - `2026-12-14`
+  - Coding agents can now write executable programs that synthesize three-dimensional scenes and animations. Visually grounded 4D world modeling, however, demands more than matching a single view or scripting a detached motion: an agent must reconstruct an observed 3D scene and then…
+
+- **[MIND: A Naturalistic Corpus of Longitudinal Dialogues for Mental State Inference about Non-Ideal Agents](https://arxiv.org/abs/2612.22303v1)**
+  - *Ziyi Zhu, Thomas D. Hull, Caitlin A. Stamatis et al.*
+  - `2026-12-14`
+  - As interactions between humans and large language models (LLMs) expand into domains like mental health support, accurately modeling human minds becomes essential. However, existing LLM benchmarks reward consistent and normative answers. Optimizing for these pulls models' assumpti…
+
 - **[Preserving Data Sovereignty in Federated Chatbot Architectures Using Solid](https://arxiv.org/abs/2612.22184v1)**
   - *Vanessa Frohn, Florian Hölken, André Pomp*
   - `2026-12-14`
@@ -990,6 +1429,21 @@ Furthermore…
   - *Chengwei Zhou, Zhaoyan Jia, Massoud Pedram et al.*
   - `2026-12-14`
   - A diffusion language agent can rewrite a mistaken step in a plan. But what should it write if execution reveals only that its guess was wrong? Across three embodied environments, we attribute 159 of 220 failed initial plans from Plan-and-Patch to arguments chosen before evidence…
+
+- **[PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning](https://arxiv.org/abs/2612.23090v1)**
+  - *Hongyu Wang, Li Wang, Zhechen He et al.*
+  - `2026-12-14`
+  - Reinforcement learning for LLM agents is costly because trajectory collection requires repeated model generation and environment interaction. Partial rollouts from historical pre-error contexts avoid regenerating prefixes and concentrate exploration near failures, but their alloc…
+
+- **[VideoGeneralist: Coding Agents Are Strong Video Reasoners](https://arxiv.org/abs/2612.23244v1)**
+  - *Joseph Fioresi, Fabian Caba Heilbron, Shwetha Ram et al.*
+  - `2026-12-14`
+  - Answering questions about long recordings or multiple related videos requires finding and relating a small fraction of their visual content. Which moments matter can depend on earlier observations, making visual inspection an iterative part of reasoning. Agentic video methods sup…
+
+- **[MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset](https://arxiv.org/abs/2612.22690v1)**
+  - *Nitya Narahari, Prerana Somarapu, Ayush Pandey*
+  - `2026-12-14`
+  - Testing autonomous driving systems in simulation depends on scenarios that reflect real traffic. But writing such scenarios by hand is slow and covers only a narrow range of situations. Here, we present an end-to-end pipeline that uses Multi-Agent Reasoning for CARLA Simulations…
 
 - **[How Local Proposal Policies Affect Block Admission, Throughput, and Replica Agreement in a Simulated Ledger](https://arxiv.org/abs/2612.22078v1)**
   - *Chen Song, Jing Li, Tao Xie*
@@ -1020,11 +1474,6 @@ Furthermore…
   - *Jiaxiang chen, Zhuo Wang, Yuxuan Ye et al.*
   - `2026-12-14`
   - Existing approaches often improve a fixed LLM using reasoning procedures designed or optimized before inference. Without online control over the evolving reasoning state, these procedures may continue after a satisfactory solution has been reached or fail to provide targeted guid…
-
-- **[PreMortem: Predicting the Payoff of Agentic Code Changes](https://arxiv.org/abs/2612.21234v1)**
-  - *Shrey Pandit, Yang Li, Yiran Zhao et al.*
-  - `2026-12-13`
-  - Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric. We investigate whether LLM judges can predict the outcomes of these changes before costly execution. We introduce PREMORTEM, comp…
 
 - **[SCALE Catalysis: A Community Framework for Evolving Knowledge](https://arxiv.org/abs/2612.21094v1)**
   - *Hongliang Xin, Frederick G. Baddour, Elizabeth J. Biddinger et al.*
@@ -1066,6 +1515,11 @@ Furthermore…
   - `2026-12-13`
   - Large language model (LLM)-based agents typically solve tasks through sequential decision processes, repeatedly observing context and reasoning about the next action. Speculative planning (SP) accelerates this process by drafting and executing multiple actions in parallel, but th…
 
+- **[FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure](https://arxiv.org/abs/2612.23083v1)**
+  - *Wonyong Jeong, Sowon Kim, Gunhee Kim*
+  - `2026-12-13`
+  - Multi-Agent Systems (MAS), widely studied with language-model agents, are increasingly extending to embodied agents that collaborate toward a shared goal. In these systems, agents hand off physical work, and each agent builds on the state left by its predecessors. Small errors in…
+
 - **[SORCERER: A Systematic Methodology For Deriving Contextual Legal Requirements](https://arxiv.org/abs/2612.20907v1)**
   - *Sophia Jit, Nima Eshraghi, Wenxuan Liu et al.*
   - `2026-12-13`
@@ -1081,7 +1535,7 @@ Furthermore…
   - `2026-12-13`
   - Building upon Multimodal Large Language Models (MLLMs), visual agents have attracted much attention in the 3D spatial intelligence research community. However, existing works typically expose low-level computer vision APIs and complex geometric calculations directly to MLLMs, res…
 
-- **[Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding](https://arxiv.org/abs/2612.20811v1)**
+- **[Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding](https://arxiv.org/abs/2612.20811v2)**
   - *Artem Pshenitsyn, Anton Andreychuk, Konstantin Yakovlev et al.*
   - `2026-12-13`
   - Multi-Agent Pathfinding (MAPF) is a fundamental coordination problem in which multiple agents must navigate to individual goals without collisions. Learning-based solvers shift much of the computation from online planning to offline training by learning decentralized policies fro…
@@ -1196,15 +1650,15 @@ Furthermore…
   - `2026-12-13`
   - The combination of software-defined radios with recent advances in AI coding agents could enable wireless systems to autonomously design communication links that meet application requirements under diverse hardware and propagation conditions. We introduce ALDIS, an agentic system…
 
-- **[Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation](https://arxiv.org/abs/2612.21036v1)**
-  - *Mingzhe Du, Anh Tuan Luu, Dong Huang et al.*
-  - `2026-12-13`
-  - A high pass rate can hide large differences in the speed of generated GPU programs. We introduce Dragstrip, a benchmark that asks coding agents to port 258 OpenMP C++ programs to CUDA. Its public grader checks outputs on hidden inputs and times each submission against a direct CU…
-
 - **[Fast World Models Without Losing Sight of Objects](https://arxiv.org/abs/2612.20875v1)**
   - *Xingdong Li, Junyu Chen, Jiaxiang Zhou et al.*
   - `2026-12-13`
   - Latent world models built on Joint-Embedding Predictive Architectures (JEPAs) let embodied agents plan directly in a learned feature space, but current designs trade planning speed against object-level detail. Object-centric models keep objects separate, but plan slowly and blur…
+
+- **[Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin](https://arxiv.org/abs/2612.23081v1)**
+  - *Keqin Xie*
+  - `2026-12-13`
+  - Standard autoregressive models tie context reading and target computation in one uniform stack, forcing memory/compute to scale symmetrically over long histories and prediction frontiers. Homogeneous looped Transformers relax fixed depth via weight reuse but repeat full-sequence…
 
 - **[3D Beamforming in Space: Stacked Flexible Intelligent Metasurface for Satellite Communications](https://arxiv.org/abs/2612.20625v1)**
   - *Hosein Zarini, Seyed Mohsen Kazemi*
@@ -1231,15 +1685,15 @@ Furthermore…
   - `2026-12-13`
   - Real-world trajectory forecasting rarely receives pristine observations: occlusions, detector dropouts, tracking switches, and packet loss interrupt historical motion sequences, hiding changes in velocity, heading, and intention. Crucially, missing-history and future-motion uncer…
 
+- **[MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models](https://arxiv.org/abs/2612.20369v1)**
+  - *Dengzhe Hou, Kazunori D Yamada*
+  - `2026-12-13`
+  - Foundation models often fail on domain invariants such as molecular chirality, and fine-tuning on scarce data risks forgetting. We introduce Model-Space Programming (MSP), a zero-gradient repair paradigm that extends Weight-Space Programming so that a single patch can jointly mod…
+
 - **[Too Safe to Learn: Preference Identification through Strategic Interaction](https://arxiv.org/abs/2612.20325v1)**
   - *Zhengye Han*
   - `2026-12-13`
   - An agent can learn what a partner wants by committing to a course of action, a \emph{probe}, and observing the response. The response also carries the risk: probes that tell partners apart can be unsafe with some of them, so demanding safety with every possible partner can make l…
-
-- **[QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model](https://arxiv.org/abs/2612.20962v1)**
-  - *Van Le*
-  - `2026-12-13`
-  - Preserving Vietnam's millennium-old Chu Nom (Han-Nom) documentary heritage requires simultaneous mastery of rare CJK Extension A-F ideographs, degraded vertical woodblock scans, bidirectional Chu Nom <-> Quoc ngu philology, and tonal Vietnamese speech. We introduce QVan-30B (vant…
 
 - **[Lost Between Agents: How Do Task Instructions Drift Across LLM Agents?](https://arxiv.org/abs/2612.21020v1)**
   - *Zhuoying Ou, Lejun Zhang, Tong Wan et al.*
@@ -1261,7 +1715,7 @@ Furthermore…
   - `2026-12-13`
   - Threats and offers are fundamental to strategic interactions between agents. Competently navigating multi-agent settings requires the ability to distinguish between threats and offers and assess their strategic implications. With the prospect of LLM-based autonomous agents being…
 
-- **[Learning Coordination from Drift in LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2612.20517v1)**
+- **[Learning Coordination from Drift in LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2612.20517v2)**
   - *Sangeun Park, Guhyeon Kang, Minhae Kwon*
   - `2026-12-13`
   - Large language model (LLM)-based multi-agent systems have shown strong collaborative capabilities through communication, planning, and role specialization. However, improving individual decisions does not necessarily ensure stable team behavior over long-horizon interactions. Und…
@@ -1271,186 +1725,8 @@ Furthermore…
   - `2026-12-13`
   - Teams of LLM agents solve tasks cooperatively, which allows compromised or misaligned agents to degrade the outcome of a team through the messages that they send. We study how much such agents, called insiders, can degrade the outcome while remaining stealthy for a monitor. We me…
 
-- **[When you tell an AI agent to stop, what actually stops? HaltBench and the evidence for permission withdrawal](https://arxiv.org/abs/2612.20191v1)**
-  - *Sylvester Kaczmarek*
-  - `2026-12-12`
-  - Can an operator stop the worker executing an action and still fail to prevent it? In 16 live trials with one agent configuration and a local outbox, every original worker stopped before writing. Under the same withdrawal rule, a second worker recorded the ticket in three of four…
 
-- **[Intelligent Dialog Agent Modeling in Human-Centered Artificial Intelligence Applications](https://arxiv.org/abs/2612.20172v1)**
-  - *Roland Oruche*
-  - `2026-12-12`
-  - Dialog systems have been integral in which ways humans and AI models can interact across multiple domains such as healthcare, customer service, and education. With the recent advancements in deep learning and pre-trained language models (PLMs), dialog systems have shown impressiv…
-
-- **[Beyond the AI-Written Paper: Lessons for Responsible Research from an AI-Only Conference Track](https://arxiv.org/abs/2612.20152v1)**
-  - *Pal Varga, David Carrascal, Jaime Galan-Jimenez et al.*
-  - `2026-12-12`
-  - The usual question about artificial intelligence (AI) in research is whether it can write a publishable paper. This article asks a different one: once AI systems both write and review papers, what must humans still do to keep research responsible? We answer from inside an experim…
-
-- **[CARTA: Composing and Preserving Relational Structure for Deep-Search Training](https://arxiv.org/abs/2612.20124v1)**
-  - *Han Xu, Changwo Wu, Xiaojian Liu et al.*
-  - `2026-12-12`
-  - Training deep-search agents requires tasks that combine relational depth, branching, and cross-path coupling. Longer chains alone need not provide such composition, and the intended dependencies may be lost in generated questions or left unaddressed in answer-correct teacher reas…
-
-- **[PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents](https://arxiv.org/abs/2612.20095v1)**
-  - *Hannuo Zhang, Zhixiang Chi, Seyed Mehdi Ayyoubzadeh et al.*
-  - `2026-12-12`
-  - Mobile GUI agents now navigate confidently across apps, but a capability one level above navigation remains unmeasured: once at the right screens, do they use the information there in a way that reflects the user's preferences? We call this preference-conditioned selective inform…
-
-- **[Xatu: Robust One-Turn Search and Two-Scale Adaptation for Best-of-Three Pokémon VGC](https://arxiv.org/abs/2612.20094v1)**
-  - *Xin Li*
-  - `2026-12-12`
-  - Many competitive settings pit the same two players against each other repeatedly, both within a short match series and across rematches on an online ladder. We study how far a lightweight agent can go in Pokémon VGC, a simultaneous-move, stochastic, imperfect-information doubles…
-
-- **[Agentic Continual Pre-training for Data Science Agents](https://arxiv.org/abs/2612.20062v1)**
-  - *Bingnan Xiao, Shupeng Kang, Mingjun Ma et al.*
-  - `2026-12-12`
-  - Large language models (LLMs) are increasingly used as data-science agents that perform tasks by analyzing complex datasets. Data-science agents connect analysis procedures to the meaning and structure of the data and revise their analyses in response to execution feedback, and ar…
-
-- **[Agentic AI Optimization of a Verifiable $1/\sqrt{x}$ Quantum Circuit](https://arxiv.org/abs/2612.20052v1)**
-  - *Gianluca Longoni*
-  - `2026-12-12`
-  - Google's Kaggle competition google-verifiable-quantum-circuit-compilation seeks better compilations of three bottleneck subroutines in fault-tolerant quantum algorithms. Benchmark I is a kickmix circuit applying the phase exp(2 pi i / sqrt(x)) for every x in [1, 3133452] (n_p = 1…
-
-- **[Which User Preferences Survive an Agent Migration? A Small Calibration Controller Between the Harness and a Frozen Foundation Model](https://arxiv.org/abs/2612.19988v1)**
-  - *Yaxiao Liu, Pengbo Liu, Jiaxing Song*
-  - `2026-12-12`
-  - An analyst asks an agent to lead a presentation with recommendations. Should the next presentation use the same ordering? The answer depends on the intended audience, the duration of the change and the permissions attached to its evidence. Even a correct answer can produce the wr…
-
-- **[Fast Agent-native Filesystem Recovery via Dependency-Guided Rollback with Lancet](https://arxiv.org/abs/2612.19986v1)**
-  - *Fangqi Bi, Yanqi Pan, Hao Huang et al.*
-  - `2026-12-12`
-  - Agent-native filesystem recovery is important for long-running tasks that need to undo unexpected file and directory modifications, such as those caused by LLM hallucinations. Existing approaches roll back all effects after a checkpoint, including changes to unrelated files and d…
-
-- **[ToolRoute: QoS-Aware Context Routing for Agent-as-a-Service Runtimes](https://arxiv.org/abs/2612.19969v1)**
-  - *Jize Wang, Zifei Shan, Hongbo Jin et al.*
-  - `2026-12-12`
-  - Agent-as-a-Service (AaaS) runtimes like OpenClaw have emerged as a new paradigm for general-purpose task solving: an LLM orchestrator selects and invokes external services in open-ended loops with high autonomy, and acts on the user's behalf. However, such autonomy often degrades…
-
-- **[Beyond News Sentiment: Decoupling Fact, Belief, and Price for Uncertainty-Aware LLM Trading](https://arxiv.org/abs/2612.19943v1)**
-  - *Xinyue Shen, HaoWen Deng, Xiaoling Hao*
-  - `2026-12-12`
-  - Large language model (LLM) trading agents increasingly process breaking news and social streams, yet text-mediated pipelines conflate claim veracity, echo-amplified crowd belief, and market pricing, causing costly hype chasing or panic selling. We observe that sustainable event-d…
-
-- **[A Hyper-Metaheuristic for Vehicle Routing Problem with Drones](https://arxiv.org/abs/2612.19939v1)**
-  - *Shuo He, Jose Escribano, Panagiotis Angeloudis*
-  - `2026-12-12`
-  - Vehicle Routing Problems with Drones (VRP-D) optimize routing plans for both trucks and drones in a synchronized manner, creating a strongly coupled decision space that is difficult to perform more efficient searches at practical scales within strict time budgets for heuristic an…
-
-- **[QoSkill: Unifying Skill Selection and Execution for QoS-Aware LLM Agents](https://arxiv.org/abs/2612.19887v1)**
-  - *Jingyuan Zheng, Dongjing Wang, Xin Zhang et al.*
-  - `2026-12-12`
-  - Completing complex tasks with large language model (LLM) agents requires turning reusable capabilities into reliable results with efficient resource use. Skills encapsulate specialized knowledge and workflows. Their delivery quality and resource consumption depend not only on fun…
-
-- **[AI Agent Governance with Formal Verification](https://arxiv.org/abs/2612.19882v1)**
-  - *Jie-Jing Shao, Xiao-Wen Yang, Tao Han et al.*
-  - `2026-12-12`
-  - Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed. Current agent governance is typically model-centric: alignment training and prompt engineering reduce violations but cannot rule them out under hallucination, prom…
-
-- **[Towards Physical Self-Augmentation in Agentic Robots: Artifact Creation for Everyday Interaction](https://arxiv.org/abs/2612.19868v1)**
-  - *Yate Ge, Yueran Qi, Weiwei Guo*
-  - `2026-12-12`
-  - Agentic robots are beginning to improve their own behaviors and even their hardware for predefined tasks, but the bodies of robots deployed in everyday settings stay as shipped, limiting how they adapt to the situations and personal needs of daily life. We introduce physical self…
-
-- **[Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack](https://arxiv.org/abs/2612.19864v1)**
-  - *Md Wasiul Haque, Sagar Dasgupta, Mizanur Rahman et al.*
-  - `2026-12-12`
-  - Fuzz testing relies on harnesses that connect generated inputs to the software under test. Large language models (LLMs) increasingly automate harness generation and compiler-guided repair, but successful compilation does not guarantee that the resulting harness exercises its inte…
-
-- **[ChemVerse: Benchmarking Scientific Discovery within Random Worlds](https://arxiv.org/abs/2612.19752v1)**
-  - *Zhiyuan Chen, Fan Wang, Chuan Lin et al.*
-  - `2026-12-12`
-  - Benchmarking scientific discovery is unusually difficult: discovery concerns knowledge beyond the current frontier, whereas objectively scored benchmarks require known ground truth. Replaying historical breakthroughs does not resolve this tension because the discoveries and their…
-
-- **[The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks](https://arxiv.org/abs/2612.19734v1)**
-  - *Dianyun Wang, Yuhu Shang, Zhifeng Lu et al.*
-  - `2026-12-12`
-  - R&D agents now run post-training end to end, selecting checkpoints against harm-refusal and benign-compliance release gates. We ask whether passing these gates preserves robustness to attacks the gates do not measure. DualContract-Bench pairs 455 runs over three backbones, three…
-
-- **[Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments](https://arxiv.org/abs/2612.19732v1)**
-  - *Chengshuo Zhai, Haoyun Deng, Liye Feng et al.*
-  - `2026-12-12`
-  - Autonomous LLM agents working over hours or days in open environments remain prone to goal drift and false completion. Inspired by how humans keep complex work anchored to active goals, we introduce Yimao, a goal-centered agent framework that separates persistent goal control fro…
-
-- **[SARA: Stepwise Advisory Agent with Counterfactual Repair Augmentation](https://arxiv.org/abs/2612.19718v1)**
-  - *Sang-eun Han, Dae Woong Jo, Seung-won Hwang*
-  - `2026-12-12`
-  - We introduce SARA (Stepwise Advisory Agent with Counterfactual Repair Augmentation), a dual-agent framework where an advisory agent repairs a failed trajectory from the base agent. Given a failed trajectory, unlike existing work identifying a failed action, SARA identifies a fail…
-
-- **[No Compromise: Performance and Verification in a Certified C Compiler through Typed SSA Refinement](https://arxiv.org/abs/2612.19713v1)**
-  - *Feiyang Chen, Cong Wang, Fan Long et al.*
-  - `2026-12-12`
-  - Certified compilers have long traded performance for soundness, lagging behind mainstream unverified optimizers such as Clang/LLVM. As agentic coding and theorem-proving workflows lower verification costs, we revisit whether this gap is inherent to formal verification or a byprod…
-
-- **[Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing](https://arxiv.org/abs/2612.19633v1)**
-  - *Seungki Hong, Taekwang Jang*
-  - `2026-12-12`
-  - Language-model agents can now edit the weights of another network directly, without an optimizer. On a small reasoning model, such edits end or prevent many of the repetition loops that run its thinking to the token limit, and they raise its benchmark accuracy. A benchmark gain,…
-
-- **[Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions](https://arxiv.org/abs/2612.19624v1)**
-  - *Siyang Liu, Yanni Han, Bo Li et al.*
-  - `2026-12-12`
-  - As large language model (LLM) agents increasingly access and transmit information through external tools, ensuring that their actions comply with context-specific privacy norms has become a critical challenge. Given a task, an agent retrieves task-relevant information and determi…
-
-- **[MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale](https://arxiv.org/abs/2612.19621v1)**
-  - *Fritz Lekschas, Emily Reif*
-  - `2026-12-12`
-  - AI agents that operate web apps can increase accessibility and productivity, but users should be able to take over at any point. Such human-AI parity is hard to achieve when agents act through a different path than the user, such as a backend MCP server. We argue that designing a…
-
-- **[AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science](https://arxiv.org/abs/2612.19557v1)**
-  - *Bin Shao, Xinyue Zhang, Huan Li et al.*
-  - `2026-12-12`
-  - We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atomic structures, prepare and ch…
-
-- **[A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing](https://arxiv.org/abs/2612.19555v1)**
-  - *Koushik Ghosh, Avishek Arora, Crispin Velez et al.*
-  - `2026-12-12`
-  - Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across many process steps and large volumes of equipment telemetry. Single-pass…
-
-- **[Monitoring Task Information Acquisition from Hindsight Outcomes](https://arxiv.org/abs/2612.19948v1)**
-  - *Dimitris Panagopoulos, Adolfo Perrusquía, Weisi Guo*
-  - `2026-12-12`
-  - Autonomous agents gather observations to establish unknown task answers, yet behavioural signals such as repetition and novelty are unreliable indicators of whether those observations remain informative. Measuring task information directly typically requires an observation likeli…
-
-- **[A Calibrated Canary: Per-Input Verification for Sub-8-Bit KV Compression in On-Device Agents](https://arxiv.org/abs/2612.19731v1)**
-  - *Dev Patel, Shis Maheta, Krrish Bhagat et al.*
-  - `2026-12-12`
-  - An on-device agent's standing memory cost is its key-value (KV) cache, and compressing it below 8 bits is free on one model and catastrophic on another. Per-model schemes are indexed by model and cannot adapt to the input; with weights fixed, tool-call traces are the safest input…
-
-- **[Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation](https://arxiv.org/abs/2612.19711v1)**
-  - *Ximan Sun, Yanhui Ren, Zhipeng Cao*
-  - `2026-12-12`
-  - A limit order book simulator may need to support new order sizes after its no-action dynamics have been calibrated. We introduce Passive-Action Residual Flow Matching (PAR-FM), which generates a stochastic no-action trajectory and an action-dependent deviation from the same marke…
-
-- **[Multi-agent Quadruped Cooperation: How Contact Choice and Team Size Affect Delivery](https://arxiv.org/abs/2612.19599v1)**
-  - *Shrish Choudhary*
-  - `2026-12-12`
-  - When a single robot struggles to push an object, an additional robot can help complete the task. While an additional robot can help, the way it is trained and the size of the team heavily influence the task performance. We explore this coordination through a quadruped manipulatio…
-
-- **[Specializing Language Models for Cyber Threat Intelligence Synthesis via AI-Driven Preference Optimization](https://arxiv.org/abs/2612.19522v1)**
-  - *Bai Chien Kao, Amin Hass, Benjamin Glen McCarty*
-  - `2026-12-12`
-  - This paper introduces a novel CTI-Agent designed for private and expert-aligned intelligence synthesis. We propose a multi-scale Direct Preference Optimization (DPO) framework that integrates privacy-preserving techniques with AI-driven preference learning to enhance the synthesi…
-
-- **[Why Do Language Models Walk Away from Profitable Coordination?](https://arxiv.org/abs/2612.20286v1)**
-  - *Jingmin An, Qian Wang, Fang Fang*
-  - `2026-12-12`
-  - In human conventions and classic stag-hunt dilemmas, groups often forfeit mutually profitable cooperation whenever outcome probabilities stay unspoken and a modest sure fallback sits within reach. Instruction-tuned language models fall into the same trap. Across five open-weight…
-
-- **[DxSkill: How Feedback Shapes Clinical Agents' Learning from Experience](https://arxiv.org/abs/2612.20113v1)**
-  - *Jiawei Xu, Yiming Xiong, Yining Wu et al.*
-  - `2026-12-12`
-  - Physicians continually refine their diagnostic reasoning by learning from patient encounters and feedback. Can language-model-based clinical agents similarly turn experience into reusable skills that improve future diagnoses? We introduce DxSkill, a framework in which agents diag…
-
-
-## Harness  (107)
-
-### AAAI
-
-- **[Style4D-Bench: A Benchmark Suite for 4D Stylization](https://arxiv.org/abs/2508.19243)**
-  - *Bei-Qi Chen, S. Shao, Hai-Tang Feng et al.*
-  - **AAAI 2025** · `2025-08-26`
-  - We introduce Style4D-Bench, the first benchmark suite specifically designed for 4D stylization, with the goal of standardizing evaluation and facilitating progress in this emerging area. Style4D-Bench comprises: 1) a strong baseline that make an initial attempt for 4D stylization…
-
+## Harness  (103)
 
 ### ICML
 
@@ -1702,60 +1978,6 @@ Evaluating these routing systems is important yet inherently challenging due…
   - Multimodal Large Language Models (MLLMs) have shown impressive abilities in interacting with visual content with myriad potential downstream tasks. However, even though a list of benchmarks has been proposed, the capabilities and limitations of MLLMs are still not comprehensively…
 
 
-### ICLR
-
-- **[MCP-SafetyBench: A Benchmark for Safety Evaluation of Large Language Models with Real-World MCP Servers](https://arxiv.org/abs/2512.15163)**
-  - *Xuan Zong, Zhiqi Shen, Lei Wang et al.*
-  - **ICLR 2025** · `2025-12-17`
-  - Large language models (LLMs) are evolving into agentic systems that reason, plan, and operate external tools. The Model Context Protocol (MCP) is a key enabler of this transition, offering a standardized interface for connecting LLMs with heterogeneous tools and services. Yet MCP…
-
-- **[IVEBench: Modern Benchmark Suite for Instruction-Guided Video Editing Assessment](https://arxiv.org/abs/2510.11647)**
-  - *Yi-Nan Chen, Jiang-Ning Zhang, Teng Hu et al.*
-  - **ICLR 2025** · `2025-10-13`
-  - Instruction-guided video editing has emerged as a rapidly advancing research direction, offering new opportunities for intuitive content transformation while also posing significant challenges for systematic evaluation. Existing video editing benchmarks fail to support the evalua…
-
-- **[MME-Emotion: A Holistic Evaluation Benchmark for Emotional Intelligence in Multimodal Large Language Models](https://arxiv.org/abs/2508.09210)**
-  - *Fan Zhang, Ze-Bang Cheng, Chong Deng et al.*
-  - **ICLR 2025** · `2025-08-11`
-  - Recent advances in multimodal large language models (MLLMs) have catalyzed transformative progress in affective computing, enabling models to exhibit emergent emotional intelligence. Despite substantial methodological progress, current emotional benchmarks remain limited, as it i…
-
-- **[AnesSuite: A Comprehensive Benchmark and Dataset Suite for Anesthesiology Reasoning in LLMs](https://arxiv.org/abs/2504.02404)**
-  - *Xiang Feng, Wen-Tao Jiang, Zeng-Mao Wang et al.*
-  - **ICLR 2025** · `2025-04-03`
-  - The application of large language models (LLMs) in the medical field has garnered significant attention, yet their reasoning capabilities in more specialized domains like anesthesiology remain underexplored. To bridge this gap, we introduce AnesSuite, the first comprehensive data…
-
-- **[SocialJax: An Evaluation Suite for Multi-agent Reinforcement Learning in Sequential Social Dilemmas](https://arxiv.org/abs/2503.14576)**
-  - *Zi-Hao Guo, Shu-Qing Shi, Richard Willis et al.*
-  - **ICLR 2025** · `2025-03-18`
-  - Sequential social dilemmas pose a significant challenge in the field of multi-agent reinforcement learning (MARL), requiring environments that accurately reflect the tension between individual and collective interests. Previous benchmarks and environments, such as Melting Pot, pr…
-
-
-### CVPR
-
-- **[I2I-Bench: A Comprehensive Benchmark Suite for Image-to-Image Editing Models](https://arxiv.org/abs/2512.04660)**
-  - *Jun-Tong Wang, Jia-Rui Wang, Hui-Yu Duan et al.*
-  - **CVPR 2025** · `2025-12-04`
-  - Image editing models are advancing rapidly, yet comprehensive evaluation remains a significant challenge. Existing image editing benchmarks generally suffer from limited task scopes, insufficient evaluation dimensions, and heavy reliance on manual annotations, which significantly…
-
-- **[Forensics-Bench: A Comprehensive Forgery Detection Benchmark Suite for Large Vision Language Models](https://arxiv.org/abs/2503.15024)**
-  - *Jin Wang, Cheng-Hui Lv, Xian Li et al.*
-  - **CVPR 2025** · `2025-03-19`
-  - Recently, the rapid development of AIGC has significantly boosted the diversities of fake media spread in the Internet, posing unprecedented threats to social security, politics, law, and etc. To detect the ever-increasingly diverse malicious fake media in the new era of AIGC, re…
-
-
-### KDD
-
-- **[Agent-Diff: Benchmarking LLM Agents on Enterprise API Tasks via Code Execution with State-Diff-Based Evaluation](https://arxiv.org/abs/2602.11224)**
-  - *Hubert M. Pysklo, Artem Zhuravel, Patrick Watson*
-  - **KDD 2026** · `2026-02-11`
-  - We present Agent-Diff, a novel benchmarking framework for evaluating agentic Large Language Models (LLMs) on real-world productivity software API tasks via code execution. Agentic LLM performance varies due to differences in models, external tool access, prompt structures, and ag…
-
-- **[MultiTab: A Comprehensive Benchmark Suite for Multi-Dimensional Evaluation in Tabular Domains](https://arxiv.org/abs/2505.14312)**
-  - *Kyungeun Lee, Moonjung Eo, Hye-Seung Cho et al.*
-  - **KDD 2025** · `2025-05-20`
-  - Despite the widespread use of tabular data in real-world applications, most benchmarks rely on average-case metrics, which fail to reveal how model behavior varies across diverse data regimes. To address this, we propose MultiTab, a benchmark suite and evaluation framework for mu…
-
-
 ### ACL
 
 - **[A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate](https://arxiv.org/abs/2612.22166v1)**
@@ -1773,63 +1995,107 @@ Evaluating these routing systems is important yet inherently challenging due…
   - **ACL** · `2026-12-13`
   - Existing robotic manipulation benchmarks primarily focus on simple, single-target tasks in sparse scenes, offering limited coverage of real-world occlusion, restricted clearance, and collision risks. Moreover, existing evaluations often emphasize task success, failing to adequate…
 
-- **[AfriSpeech-MultiBench: A Verticalized Multidomain Multicountry Benchmark Suite for African Accented English ASR](https://arxiv.org/abs/2511.14255)**
-  - *Gabrial Zencha Ashungafac, M. Sanni, Busayo Awobade et al.*
-  - **ACL 2025** · `2025-11-18`
-  - Recent advances in speech-enabled AI, including Google's NotebookLM and OpenAI's speech-to-speech API, are driving widespread interest in voice interfaces globally. Despite this momentum, there exists no publicly available application-specific model evaluation that caters to Afri…
-
-- **[SecureWebArena: A Holistic Security Evaluation Benchmark for LVLM-based Web Agents](https://arxiv.org/abs/2510.10073)**
-  - *Zong-Hao Ying, Yang-Guang Shao, Jian-Le Gan et al.*
-  - **ACL 2025** · `2025-10-11`
-  - Large vision-language model (LVLM)-based web agents are emerging as powerful tools for automating complex online tasks. However, when deployed in real-world environments, they face serious security risks, motivating the design of security evaluation benchmarks. Existing benchmark…
-
-- **[Beyond N-Grams: Rethinking Evaluation Metrics and Strategies for Multilingual Abstractive Summarization](https://arxiv.org/abs/2507.08342)**
-  - *Itai Mondshine, Tzuf Paz-Argaman, Reut Tsarfaty*
-  - **ACL 2025** · `2025-07-10`
-  - Automatic n-gram based metrics such as ROUGE are widely used for evaluating generative tasks such as summarization. While these metrics are considered indicative (even if imperfect) of human evaluation for English, their suitability for other languages remains unclear. To address…
-
-- **[CiteEval: Principle-Driven Citation Evaluation for Source Attribution](https://arxiv.org/abs/2506.01829)**
-  - *Yumo Xu, Peng Qi, Ji-Fan Chen et al.*
-  - **ACL 2025** · `2025-06-02`
-  - Citation quality is crucial in information-seeking systems, directly influencing trust and the effectiveness of information access. Current evaluation frameworks, both human and automatic, mainly rely on Natural Language Inference (NLI) to assess binary or ternary supportiveness…
-
-- **[DocAgent: A Multi-Agent System for Automated Code Documentation Generation](https://arxiv.org/abs/2504.08725)**
-  - *Dayu Yang, Antoine Simoulin, Xin Qian et al.*
-  - **ACL 2025** · `2025-04-11`
-  - High-quality code documentation is crucial for software development especially in the era of AI. However, generating it automatically using Large Language Models (LLMs) remains challenging, as existing approaches often produce incomplete, unhelpful, or factually incorrect outputs…
-
-- **[SEA-HELM: Southeast Asian Holistic Evaluation of Language Models](https://arxiv.org/abs/2502.14301)**
-  - *Yosephine Susanto, Adithya Venkatadri Hulagadri, J. Montalan et al.*
-  - **ACL 2025** · `2025-02-20`
-  - With the rapid emergence of novel capabilities in Large Language Models (LLMs), the need for rigorous multilingual and multicultural benchmarks that are integrated has become more pronounced. Though existing LLM benchmarks are capable of evaluating specific capabilities of LLMs i…
-
-
-### EMNLP
-
-- **[From KMMLU-Redux to Pro: A Professional Korean Benchmark Suite for LLM Evaluation](https://arxiv.org/abs/2507.08924)**
-  - *Seokhee Hong, SunKyoung Kim, Gui-Jin Son et al.*
-  - **EMNLP 2025** · `2025-07-11`
-  - The development of Large Language Models (LLMs) requires robust benchmarks that encompass not only academic domains but also industrial fields to effectively evaluate their applicability in real-world scenarios. In this paper, we introduce two Korean expert-level benchmarks. KMML…
-
-- **[BenchMAX: A Comprehensive Multilingual Evaluation Suite for Large Language Models](https://arxiv.org/abs/2502.07346)**
-  - *Xu Huang, Wenhao Zhu, Han-Xu Hu et al.*
-  - **EMNLP 2025** · `2025-02-11`
-  - Previous multilingual benchmarks focus primarily on simple understanding tasks, but for large language models(LLMs), we emphasize proficiency in instruction following, reasoning, long context understanding, code generation, and so on. However, measuring these advanced capabilitie…
-
-
-### NAACL
-
-- **[Automatic Evaluation of Healthcare LLMs Beyond Question-Answering](https://arxiv.org/abs/2502.06666)**
-  - *Anna Arias-Duart, P. A. Martin-Torres, Daniel Hinjos et al.*
-  - **NAACL 2025** · `2025-02-10`
-  - Current Large Language Models (LLMs) benchmarks are often based on open-ended or close-ended QA evaluations, avoiding the requirement of human labor. Close-ended measurements evaluate the factuality of responses but lack expressiveness. Open-ended capture the model's capacity to…
-
 
 ### Other / arXiv
 
-- **[ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution](https://arxiv.org/abs/2612.18323)**
-  - *Teng Wang, Qiqiang Lin, Hongjiang Chen et al.*
-  - 🤗 · `2026-12-11`
+- **[ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://arxiv.org/abs/2612.21970)**
+  - *Yichuan Wang, Zhifei Li, Fangzhou Zhao et al.*
+  - 🤗 · `2026-12-14`
+  - Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL…
+
+- **[Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents](https://arxiv.org/abs/2612.21511)**
+  - *Yuqing Yang, Wang Bill Zhu, Xinyue Cui et al.*
+  - 🤗 · `2026-12-14`
+  - Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went. We ask whether this message discloses the agent's deviations, anything it does that the user would not expect and that could lead them to the wrong decisions if they are not…
+
+- **[BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization](https://arxiv.org/abs/2611.09218)**
+  - *Yuhao Tan, Hanyun Jiang, Fangkai Yang et al.*
+  - 🤗 · `2026-12-14`
+
+- **[CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers](https://arxiv.org/abs/2612.24625v1)**
+  - *Enhao Huang, Kaichun Hu, Yiming Li et al.*
+  - `2026-12-15`
+  - Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption that every conflict among remembered facts has a single winner: they let the mode…
+
+- **[Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents](https://arxiv.org/abs/2612.24607v1)**
+  - *Xudong Li, Wenqi Guo, Yingxiang Xu et al.*
+  - `2026-12-15`
+  - Closed-loop embodied agents that pair a large VLM brain with low-level skills must continuously answer two online questions during execution: is the current subtask complete, and has something gone wrong? Invoking a frontier VLM brain for every check takes seconds or even minutes…
+
+- **[Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching](https://arxiv.org/abs/2612.24503v1)**
+  - *Shengyu Guo, Geshan Xu, Tongrui Ye et al.*
+  - `2026-12-15`
+  - Recent advances in Multimodal Large Language Models (MLLMs) have enabled increasingly sophisticated perception, reasoning, and embodied interaction. Yet whether these systems possess any functional form of self-awareness remains largely unexplored. Inspired by developmental psych…
+
+- **[An LLM agent harness for plan-execution question answering in STEP-NC-based CNC machining](https://arxiv.org/abs/2612.24264v1)**
+  - *Mingkang Zhang, Wenlei Xiao, Songyuan Xue*
+  - `2026-12-15`
+  - Conversational machine monitoring lets operators query the data of computer numerical control (CNC) machine tools in natural language. Current systems work on time-stamped execution data. Adding the machining plan would let operators also ask which workingstep is running, what wa…
+
+- **[Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis](https://arxiv.org/abs/2612.24182v1)**
+  - *Erik Johannes Husom, Arda Goknil, Merve Astekin et al.*
+  - `2026-12-15`
+  - Language-model agents are increasingly used for software-engineering tasks that require interacting with external data and tools. Their effectiveness depends not only on the underlying model but also on the agent harness that determines how data are accessed, analyses are perform…
+
+- **[Guidelines as Control Logic for Multimodal Sequential Clinical Decision-Making](https://arxiv.org/abs/2612.23986v1)**
+  - *Lujie Zheng, Jiayong Tu, Yuxin Zhou et al.*
+  - `2026-12-15`
+  - Real-world clinical decision-making is dynamic, requiring clinicians to continuously acquire patient information and make sequential decisions according to Clinical Practice Guidelines (CPGs). Existing approaches typically incorporate CPG knowledge in two forms: external or param…
+
+- **[FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM](https://arxiv.org/abs/2612.23954v1)**
+  - *Haobin Li, Zhichao Huang, Liang Jiang et al.*
+  - `2026-12-15`
+  - Computational Fluid Dynamics (CFD) simulations are central to numerous industrial applications, yet involve complex workflows that demand substantial domain expertise. To lower this barrier, large language models (LLMs) equipped with general harnesses, e.g., Claude Code and Codex…
+
+- **[An AI scientist for verifiable wireless communications research](https://arxiv.org/abs/2612.23943v1)**
+  - *Yuan Guo, Zixiang Ren, Xianghao Yu et al.*
+  - `2026-12-15`
+  - Automating wireless communications research requires mathematically and physically consistent models, realistic channel simulations, and verifiable results. Here we present WiScientist, a wireless AI scientist that autonomously identifies open problems in the literature, conducts…
+
+- **[VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents](https://arxiv.org/abs/2612.23724v1)**
+  - *Zenan Li, Ziran Yang, Mike He et al.*
+  - `2026-12-15`
+  - GPU kernels implement the core computations of machine learning, and a buggy kernel can silently corrupt training and inference. Testing checks a kernel on only a few inputs, whereas formal verification can prove it correct for all valid inputs. However, verifying real-world kern…
+
+- **[Pro3D-Editor++: Proactive View Grounding for 3D Editing by Reframing Video Priors](https://arxiv.org/abs/2612.24289v1)**
+  - *Mengqi Huang, Zhendong Mao, Yang Zheng et al.*
+  - `2026-12-15`
+  - Text-guided 3D editing aims to modify a 3D object according to a user instruction while preserving editing-unrelated content and maintaining cross-view consistency. However, existing methods often apply editing guidance to pre-defined views without accounting for their relevance…
+
+- **[ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation](https://arxiv.org/abs/2612.24190v1)**
+  - *Ziyi Wang, Maonan Wang, Ziyao Wang et al.*
+  - `2026-12-15`
+  - Recent advances in vision-language models have significantly promoted open-vocabulary remote sensing image semantic segmentation (OVRSIS). However, existing methods typically rely on isolated class names or fixed textual prompts, which provide limited visual guidance for remote s…
+
+- **[An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL](https://arxiv.org/abs/2612.23605v1)**
+  - *Siddharth Gadepalli, Lan Dinh, Arnav Mahajan*
+  - `2026-12-15`
+  - Studies have shown that under certain conditions, reinforcement learning based fine-tuning of LLMs with a myopic reward policy can incentivize an LLM to reward hack. A detection probe can be trained to recognize dishonest internal activation drifts, which can then be used to harn…
+
+- **[AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](https://arxiv.org/abs/2612.22959v1)**
+  - *Wenrui Bao, Anh Dao, Chetan Choudhary et al.*
+  - `2026-12-14`
+  - Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end…
+
+- **[AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing](https://arxiv.org/abs/2612.23116v1)**
+  - *Uksang Yoo, Anton Kourakin, Alvin Zhu et al.*
+  - `2026-12-14`
+  - The manipulation capabilities of a robot depend jointly on its gripper design and controller. Task-level performance provides limited information about how to revise either. We propose AGCCD, an agentic AI framework that designs both a gripper and its controller, synthesizing a m…
+
+- **[Evaluating Recursive Self-Improvement for Agent Token Efficiency](https://arxiv.org/abs/2612.22689v1)**
+  - *Junle Li, Weijian Deng, Hehe Fan*
+  - `2026-12-14`
+  - Improving agent token efficiency requires more than shortening responses, as total cost depends on how the agent executes its workflow. Can recursive self-improvement (RSI) reduce this whole-task cost while keeping quality close to baseline? We adapt five representative methods t…
+
+- **[RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement](https://arxiv.org/abs/2612.22670v1)**
+  - *Zhengyan Shi, Yixuan Su, Anqing Zheng et al.*
+  - `2026-12-14`
+  - Automated evaluation and reinforcement learning (RL) rewards are a primary driving force of recursive self-improvement (RSI), yet as large language models (LLMs) generate benchmarks and RL environments faster than humans can validate them, ensuring their correctness has become a…
+
+- **[EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](https://arxiv.org/abs/2612.22462v1)**
+  - *Bingxian Wu, Zhounan Yu, Jin Bai et al.*
+  - `2026-12-14`
+  - Scientific investigations in Earth observation (EO) rely heavily on rigorous spatiotemporal reasoning and physical modeling, combining multi-source heterogeneous sensor data, geospatial processing pipelines, and interdisciplinary analysis into long-horizon workflows with interdep…
 
 - **[Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents](https://arxiv.org/abs/2612.22220v1)**
   - *Yan Wang, Guo Chen, Yijun Lu et al.*
@@ -1846,25 +2112,35 @@ Evaluating these routing systems is important yet inherently challenging due…
   - `2026-12-14`
   - Autonomous agents driven by large language models increasingly do research-adjacent tasks, and work best where a machine can check their work. Supercomputing is the next frontier: setting up a software stack, tuning a simulation or applying a published method are tasks that resea…
 
-- **[Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents](https://arxiv.org/abs/2612.21511v1)**
-  - *Yuqing Yang, Wang Bill Zhu, Xinyue Cui et al.*
-  - `2026-12-14`
-  - Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went. We ask whether this message discloses the agent's deviations, anything it does that the user would not expect and that could lead them to the wrong decisions if they are not…
-
 - **[Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp](https://arxiv.org/abs/2612.21445v1)**
   - *Aravindan Ilango, Miriam Pena, Iurii Chuiko et al.*
   - `2026-12-14`
   - Operating large-scale online services is costly and knowledge-intensive: failures cascade along service dependencies and across regions, often surfacing far from their cause, and diagnosing them requires correlating metrics, logs, and continuous code and configuration changes acr…
 
-- **[ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://arxiv.org/abs/2612.21970v1)**
-  - *Yichuan Wang, Zhifei Li, Fangzhou Zhao et al.*
+- **[Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents](https://arxiv.org/abs/2612.22791v1)**
+  - *Xiaojun Wu, Cehao Yang, Chengjin Xu et al.*
   - `2026-12-14`
-  - Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL…
+  - Robot-Use Agents (RUAs) control physical manipulators by coupling vision-language models with 3D perception APIs and executable code. Existing RUAs, however, treat RGB-D back-projections and execution feedback as exact point estimates. Under realistic depth calibration drift, sen…
 
 - **[MARL-CD: Cooperative Multi-Agent Reinforcement Learning for Causal Discovery](https://arxiv.org/abs/2612.21466v1)**
   - *Yuan Le*
   - `2026-12-14`
   - Score-based causal discovery from observational data seeks a directed acyclic graph (DAG) minimizing a regularized goodness-of-fit score over a super-exponential search space. Existing single-agent reinforcement learning (RL) methods face sharp trade-offs: one-shot graph decoders…
+
+- **[Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists](https://arxiv.org/abs/2612.22663v1)**
+  - *Sanket Badhe, Deep Shah, Nehal Kathrotia et al.*
+  - `2026-12-14`
+  - Automatic prompt optimization typically relies on specialized search algorithms designed specifically for instruction space. We ask whether an off-the-shelf coding agent, equipped only with standard file and shell tools, can replace dedicated prompt optimizers under bounded evalu…
+
+- **[4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling](https://arxiv.org/abs/2612.22564v1)**
+  - *Zheng Jiang, Dongyu Chen, Rui Zhu et al.*
+  - `2026-12-14`
+  - Coding agents can now write executable programs that synthesize three-dimensional scenes and animations. Visually grounded 4D world modeling, however, demands more than matching a single view or scripting a detached motion: an agent must reconstruct an observed 3D scene and then…
+
+- **[MIND: A Naturalistic Corpus of Longitudinal Dialogues for Mental State Inference about Non-Ideal Agents](https://arxiv.org/abs/2612.22303v1)**
+  - *Ziyi Zhu, Thomas D. Hull, Caitlin A. Stamatis et al.*
+  - `2026-12-14`
+  - As interactions between humans and large language models (LLMs) expand into domains like mental health support, accurately modeling human minds becomes essential. However, existing LLM benchmarks reward consistent and normative answers. Optimizing for these pulls models' assumpti…
 
 - **[QuantModelBench: Can AI Agents Build Financial Models That Generalize?](https://arxiv.org/abs/2612.22068v1)**
   - *Jincen Luo, Rui Gao, Hao Liang et al.*
@@ -1916,6 +2192,11 @@ Evaluating these routing systems is important yet inherently challenging due…
   - `2026-12-13`
   - The combination of software-defined radios with recent advances in AI coding agents could enable wireless systems to autonomously design communication links that meet application requirements under diverse hardware and propagation conditions. We introduce ALDIS, an agentic system…
 
+- **[Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin](https://arxiv.org/abs/2612.23081v1)**
+  - *Keqin Xie*
+  - `2026-12-13`
+  - Standard autoregressive models tie context reading and target computation in one uniform stack, forcing memory/compute to scale symmetrically over long histories and prediction frontiers. Homogeneous looped Transformers relax fixed depth via weight reuse but repeat full-sequence…
+
 - **[Harnessing VLM for Enhanced Face Clustering on Connection Discovery](https://arxiv.org/abs/2612.20409v1)**
   - *Ming Cheung*
   - `2026-12-13`
@@ -1941,73 +2222,15 @@ Evaluating these routing systems is important yet inherently challenging due…
   - `2026-12-13`
   - Algorithm selection maps each optimization problem to the optimizer expected to perform best on it. For this mapping to generalize, a selector must be trained on a diverse set of landscape characteristics, but standard benchmark suites are not suited for this task: on many proble…
 
-- **[Agentic AI Optimization of a Verifiable $1/\sqrt{x}$ Quantum Circuit](https://arxiv.org/abs/2612.20052v1)**
-  - *Gianluca Longoni*
-  - `2026-12-12`
-  - Google's Kaggle competition google-verifiable-quantum-circuit-compilation seeks better compilations of three bottleneck subroutines in fault-tolerant quantum algorithms. Benchmark I is a kickmix circuit applying the phase exp(2 pi i / sqrt(x)) for every x in [1, 3133452] (n_p = 1…
 
-- **[Which User Preferences Survive an Agent Migration? A Small Calibration Controller Between the Harness and a Frozen Foundation Model](https://arxiv.org/abs/2612.19988v1)**
-  - *Yaxiao Liu, Pengbo Liu, Jiaxing Song*
-  - `2026-12-12`
-  - An analyst asks an agent to lead a presentation with recommendations. Should the next presentation use the same ordering? The answer depends on the intended audience, the duration of the change and the permissions attached to its evidence. Even a correct answer can produce the wr…
-
-- **[AI Agent Governance with Formal Verification](https://arxiv.org/abs/2612.19882v1)**
-  - *Jie-Jing Shao, Xiao-Wen Yang, Tao Han et al.*
-  - `2026-12-12`
-  - Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed. Current agent governance is typically model-centric: alignment training and prompt engineering reduce violations but cannot rule them out under hallucination, prom…
-
-- **[Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack](https://arxiv.org/abs/2612.19864v1)**
-  - *Md Wasiul Haque, Sagar Dasgupta, Mizanur Rahman et al.*
-  - `2026-12-12`
-  - Fuzz testing relies on harnesses that connect generated inputs to the software under test. Large language models (LLMs) increasingly automate harness generation and compiler-guided repair, but successful compilation does not guarantee that the resulting harness exercises its inte…
-
-- **[Narratives as Guidance Paths: Interest Elicitation for Proactive Recommendation](https://arxiv.org/abs/2612.19667v1)**
-  - *Denghui Geng, Hongru Hou, Tiehua Mei et al.*
-  - `2026-12-12`
-  - Proactive recommendation aims to guide users beyond their existing preferences and cultivate interest in target items. Existing approaches typically achieve this goal through sequences of intermediate item recommendations that progressively bridge users' current preferences to ta…
-
-- **[Symbolic Harness: A Topology-Agnostic Derive-and-Reason Framework for Analog Design](https://arxiv.org/abs/2612.19545v1)**
-  - *Mingzhen Li, Yao Lai, Bo Li et al.*
-  - `2026-12-12`
-  - Analog circuit design is a reasoning-intensive process that requires designers to analyze circuit behavior. Large language models (LLMs) have advanced analog design automation, but existing methods face a fundamental trade-off: simulation-driven approaches can be applied across t…
-
-- **[ARD-Review: Generating Accurate, Reasonable, and Diverse AI Peer Reviews](https://arxiv.org/abs/2612.19869v1)**
-  - *Wenqi Marshall Guo, Shiyu Zhou, Guangzeng Han et al.*
-  - `2026-12-12`
-  - Current AI review systems tend to generate generic, unsuited, nitpicky, and invalid (GUNI) feedback, and this failure mode risks homogenizing not only reviews but, through defensive writing, the papers themselves. Many of these approaches also evaluate the paper without relying o…
-
-
-## Finance  (161)
-
-### AAAI
-
-- **[Two Heads are Better than One: Distilling Large Language Model Features Into Small Models with Feature Decomposition and Mixture](https://arxiv.org/abs/2511.07110)**
-  - *Tian-Hao Fu, Xin-Xin Xu, Weichen Xu et al.*
-  - **AAAI 2025** · `2025-11-10`
-  - Market making (MM) through Reinforcement Learning (RL) has attracted significant attention in financial trading. With the development of Large Language Models (LLMs), more and more attempts are being made to apply LLMs to financial areas. A simple, direct application of LLM as an…
-
-- **[TimeCAP: Learning to Contextualize, Augment, and Predict Time Series Events with Large Language Model Agents](https://arxiv.org/abs/2502.11418)**
-  - *Ge-On Lee, Wen-Chao Yu, Kijung Shin et al.*
-  - **AAAI 2025** · `2025-02-17`
-  - Time series data is essential in various applications, including climate modeling, healthcare monitoring, and financial analytics. Understanding the contextual information associated with real-world time series data is often essential for accurate and reliable event predictions.…
-
-- **[CoDe: Communication Delay-Tolerant Multi-Agent Collaboration via Dual Alignment of Intent and Timeliness](https://arxiv.org/abs/2501.05207)**
-  - *Shou-Cheng Song, You-Fang Lin, Sheng Han et al.*
-  - **AAAI 2025** · `2025-01-09`
-  - Communication has been widely employed to enhance multi-agent collaboration. Previous research has typically assumed delay-free communication, a strong assumption that is challenging to meet in practice. However, real-world agents suffer from channel delays, receiving messages se…
-
+## Finance  (157)
 
 ### NeurIPS
 
-- **[Fraud detection at eBay](https://openreview.net/forum?id=3jphONqRsF)**
-  - *Hang Yin*
-  - **NeurIPS 2026** · OpenReview · `2026-10-30`
-  - Fraud detection is a key research topic for e-commerce, addressing challenges like dynamic heterogeneity and interlinked fraudulent patterns. Existing efforts include rule-based and machine learning systems, but graph-based approaches are increasingly critical. This paper present…
-
-- **[R&D-Agent-Quant: A Multi-Agent Framework for Data-Centric Factors and Model Joint Optimization](https://arxiv.org/abs/2505.15155)**
-  - *Yuan-Te Li, Xu Yang, Xiao Yang et al.*
-  - **NeurIPS 2025** · `2025-05-21`
-  - Financial markets pose fundamental challenges for asset return prediction due to their high dimensionality, non-stationarity, and persistent volatility. Despite advances in large language models and multi-agent systems, current quantitative research pipelines suffer from limited…
+- **[Trading-off Reward Maximization and Stability in Sequential Decision Making](https://openreview.net/forum?id=5FSTwSgQQz)**
+  - *Federico Corso, Marco Mussi, Alberto Maria Metelli*
+  - **NeurIPS 2025** · OpenReview · `2025-06-04`
+  - Reinforcement Learning (RL) focuses on learning policies that maximize the expected reward. This simple objective has enabled the success of RL in a wide range of scenarios. However, as emphasized by control-theoretic methods, stability is also a desired property when dealing wit…
 
 
 ### ICML
@@ -2016,6 +2239,11 @@ Evaluating these routing systems is important yet inherently challenging due…
   - *{'fullname': 'Van Quyen Nguyen', 'username': 'https://orcid.org/orcid-search/search?searchQuery=Van%20Quyen%20Nguyen'}, {'fullname': 'Ngoc Bich Do', 'username': 'https://orcid.org/orcid-search/search?searchQuery=Ngoc%20Bich%20Do'}, {'fullname': 'Minh Khoi Pham', 'username': 'https://orcid.org/orcid-search/search?searchQuery=Minh%20Khoi%20Pham'} et al.*
   - **ICML 2025** · OpenReview · `2026-11-19`
   - Existing LLM-based multi-agent trading systems have demonstrated strong performance in equity markets but are not designed to address the unique characteristics of cryptocurrency markets, including frequent regime shifts, strong sentiment-driven dynamics, and continuous 24/7 trad…
+
+- **[Fraud detection at eBay](https://openreview.net/forum?id=3jphONqRsF)**
+  - *Hang Yin*
+  - **ICML 2025** · OpenReview · `2026-10-30`
+  - Fraud detection is a key research topic for e-commerce, addressing challenges like dynamic heterogeneity and interlinked fraudulent patterns. Existing efforts include rule-based and machine learning systems, but graph-based approaches are increasingly critical. This paper present…
 
 - **[Hybrid Financial Analysis Agent with RAG and Text Mining](https://openreview.net/forum?id=jGe6fFmsDg)**
   - *{'fullname': 'Bingzhang Wang', 'username': 'https://orcid.org/orcid-search/search?searchQuery=Bingzhang%20Wang'}, {'fullname': 'Keyi Zhang', 'username': 'https://orcid.org/orcid-search/search?searchQuery=Keyi%20Zhang'}, {'fullname': 'Tianhao Du', 'username': 'https://orcid.org/orcid-search/search?searchQuery=Tianhao%20Du'} et al.*
@@ -2189,13 +2417,6 @@ against XGBoost, a widely…
 - **[agenticMSA: Agentic Multimodal Sentiment Analysis with Task-Specific and Large Language Model Collaboration](https://openreview.net/forum?id=ATwJ8MWnth)**
   - **ICML 2025** · OpenReview · `2025-02-10`
   - Multimodal Sentiment Analysis (MSA) faces challenges due to inconsistencies between modalities, such as conflicting sentiment cues from visual, audio, and text data. These modality conflicts make it difficult for previous task-specific samll-scale models to accurately predict sen…
-
-- **[Financial Fraud Detection using Jump-Attentive Graph Neural Networks](https://openreview.net/forum?id=9w3R5lfhZB)**
-  - *Prashank Kadam*
-  - **ICML 2025** · OpenReview · `2025-02-07`
-  - As the availability of financial services online continues to grow, the incidence of fraud has surged correspondingly. Fraudsters continually seek new and innovative ways
-to circumvent the detection algorithms in place. Traditionally,
-fraud detection relied on rule-based methods,…
 
 - **[Performant LLM Agentic Framework for Conversational AI](https://openreview.net/forum?id=JDXB6nvH9x)**
   - *Alex Casella, Wayne Wang*
@@ -2517,50 +2738,6 @@ Due to disintermediation, these marketplaces trade off increased privacy for hig
   - **ICML 2025** · OpenReview · `2007-01-01`
   - This paper describes an approach to fraud detection targeted at applications where this task is followed by a posterior human analysis of the signaled frauds. This is a frequent setup on fraud detection applications (e.g. credit card misuse, telecom fraud, etc.). In real world ap…
 
-- **[Application of Large Language Model Fine-Tuning in Financial News Sentiment Recognition](https://dl.acm.org/doi/pdf/10.1145/3832928.3833015)**
-  - *Le-Le Zhang*
-  - **ICML 2026** · `2026-05-15`
-  - The application of sentiment information in financial market analysis has drawn growing attention from both academia and industry. Nevertheless, as the volume of financial news and textual data continues to expand, traditional manual analysis methods show obvious limitations in t…
-
-- **[MAS-GPT: Training LLMs to Build LLM-based Multi-Agent Systems](https://arxiv.org/abs/2503.03686)**
-  - *Rui Ye, Shuo Tang, Rui Ge et al.*
-  - **ICML 2025** · `2025-03-05`
-  - LLM-based multi-agent systems (MAS) have shown significant potential in tackling diverse tasks. However, to design effective MAS, existing approaches heavily rely on manual configurations or multiple calls of advanced LLMs, resulting in inadaptability and high inference costs. In…
-
-- **[MedRAX: Medical Reasoning Agent for Chest X-ray](https://arxiv.org/abs/2502.02673)**
-  - *Adibvafa Fallahpour, Jun Ma, Alif Munim et al.*
-  - **ICML 2025** · `2025-02-04`
-  - Chest X-rays (CXRs) play an integral role in driving critical decisions in disease management and patient care. While recent innovations have led to specialized models for various CXR interpretation tasks, these solutions often operate in isolation, limiting their practical utili…
-
-
-### ICLR
-
-- **[MCP-SafetyBench: A Benchmark for Safety Evaluation of Large Language Models with Real-World MCP Servers](https://arxiv.org/abs/2512.15163)**
-  - *Xuan Zong, Zhiqi Shen, Lei Wang et al.*
-  - **ICLR 2025** · `2025-12-17`
-  - Large language models (LLMs) are evolving into agentic systems that reason, plan, and operate external tools. The Model Context Protocol (MCP) is a key enabler of this transition, offering a standardized interface for connecting LLMs with heterogeneous tools and services. Yet MCP…
-
-- **[RedCodeAgent: Automatic Red-teaming Agent against Diverse Code Agents](https://arxiv.org/abs/2510.02609)**
-  - *Cheng-Quan Guo, Chulin Xie, Yu Yang et al.*
-  - **ICLR 2025** · `2025-10-02`
-  - Code agents have gained widespread adoption due to their strong code generation capabilities and integration with code interpreters, enabling dynamic execution, debugging, and interactive programming capabilities. While these advancements have streamlined complex workflows, they…
-
-
-### CVPR
-
-- **[CodeV: Code with Images for Faithful Visual Reasoning via Tool-Aware Policy Optimization](https://arxiv.org/abs/2511.19661)**
-  - *Xinhai Hou, Shao-Yuan Xu, Manan Biyani et al.*
-  - **CVPR 2025** · `2025-11-24`
-  - Agentic vision-language models are increasingly trained to"think with images"by calling image operations. However, we show that high final-answer accuracy often hides unfaithful visual reasoning: models may invoke tools on irrelevant regions or ignore tool outputs entirely, yet s…
-
-
-### KDD
-
-- **[Agent-Diff: Benchmarking LLM Agents on Enterprise API Tasks via Code Execution with State-Diff-Based Evaluation](https://arxiv.org/abs/2602.11224)**
-  - *Hubert M. Pysklo, Artem Zhuravel, Patrick Watson*
-  - **KDD 2026** · `2026-02-11`
-  - We present Agent-Diff, a novel benchmarking framework for evaluating agentic Large Language Models (LLMs) on real-world productivity software API tasks via code execution. Agentic LLM performance varies due to differences in models, external tool access, prompt structures, and ag…
-
 
 ### ACL
 
@@ -2574,71 +2751,130 @@ Due to disintermediation, these marketplaces trade off increased privacy for hig
   - **ACL** · `2026-12-13`
   - Agent applications are built on top of agent frameworks, which provide reusable APIs as building blocks. Developers typically design an agent workflow, a high-level blueprint of the application logic, and implement it as an executable agent application by composing framework APIs…
 
-- **[AfriSpeech-MultiBench: A Verticalized Multidomain Multicountry Benchmark Suite for African Accented English ASR](https://arxiv.org/abs/2511.14255)**
-  - *Gabrial Zencha Ashungafac, M. Sanni, Busayo Awobade et al.*
-  - **ACL 2025** · `2025-11-18`
-  - Recent advances in speech-enabled AI, including Google's NotebookLM and OpenAI's speech-to-speech API, are driving widespread interest in voice interfaces globally. Despite this momentum, there exists no publicly available application-specific model evaluation that caters to Afri…
-
-- **[SecureWebArena: A Holistic Security Evaluation Benchmark for LVLM-based Web Agents](https://arxiv.org/abs/2510.10073)**
-  - *Zong-Hao Ying, Yang-Guang Shao, Jian-Le Gan et al.*
-  - **ACL 2025** · `2025-10-11`
-  - Large vision-language model (LVLM)-based web agents are emerging as powerful tools for automating complex online tasks. However, when deployed in real-world environments, they face serious security risks, motivating the design of security evaluation benchmarks. Existing benchmark…
-
-- **[Beyond N-Grams: Rethinking Evaluation Metrics and Strategies for Multilingual Abstractive Summarization](https://arxiv.org/abs/2507.08342)**
-  - *Itai Mondshine, Tzuf Paz-Argaman, Reut Tsarfaty*
-  - **ACL 2025** · `2025-07-10`
-  - Automatic n-gram based metrics such as ROUGE are widely used for evaluating generative tasks such as summarization. While these metrics are considered indicative (even if imperfect) of human evaluation for English, their suitability for other languages remains unclear. To address…
-
-- **[MultiFinBen: Benchmarking Large Language Models for Multilingual and Multimodal Financial Application](https://arxiv.org/abs/2506.14028)**
-  - *Xue-Qing Peng, Ling-Fei Qian, Yan Wang et al.*
-  - **ACL 2025** · `2025-06-16`
-  - Real-world financial analysis involves information across multiple languages and modalities, from reports and news to scanned filings and meeting recordings. Yet most existing evaluations of LLMs in finance remain text-only, monolingual, and largely saturated by current models. T…
-
-- **[METAL: A Multi-Agent Framework for Chart Generation with Test-Time Scaling](https://arxiv.org/abs/2502.17651)**
-  - *Bing-Xuan Li, Yi-Wei Wang, Jiu-Xiang Gu et al.*
-  - **ACL 2025** · `2025-02-24`
-  - Chart generation aims to generate code to produce charts satisfying the desired visual properties, e.g., texts, layout, color, and type. It has great potential to empower the automatic professional report generation in financial analysis, research presentation, education, and hea…
-
-- **[G-Safeguard: A Topology-Guided Security Lens and Treatment on LLM-based Multi-agent Systems](https://arxiv.org/abs/2502.11127)**
-  - *Shilong Wang, Gui-Min Zhang, Miao Yu et al.*
-  - **ACL 2025** · `2025-02-16`
-  - Large Language Model (LLM)-based Multi-agent Systems (MAS) have demonstrated remarkable capabilities in various complex tasks, ranging from collaborative problem-solving to autonomous decision-making. However, as these systems become increasingly integrated into critical applicat…
-
-
-### EMNLP
-
-- **[Let Them Steal: Trapping Large Language Model Extraction Attacks with Knowledge Honeypot](https://arxiv.org/abs/2606.15810)**
-  - *Yu-Yang Dai, Yu-Shun Dong*
-  - **EMNLP 2026** · `2026-06-14`
-  - Large language models deployed as commercial APIs are vulnerable to model extraction attacks, while existing defenses either act too late or degrade utility for legitimate users. We propose \textbf{Knowledge Trap}, a defense that redirects extraction attacks toward low-transferab…
-
-
-### IJCAI
-
-- **[Fin-PRM: A Domain-Specialized Process Reward Model for Financial Reasoning in Large Language Models](https://arxiv.org/abs/2508.15202)**
-  - *Jie Zhu, Yuanchen Zhou, Shuo Jiang et al.*
-  - **IJCAI 2025** · `2025-08-21`
-  - Process Reward Models (PRMs) supervise intermediate reasoning steps in large language models (LLMs), but existing PRMs are mainly trained on general-domain data and struggle with the structured, symbolic, and fact-sensitive nature of financial reasoning. Financial tasks require n…
-
 
 ### Other / arXiv
 
-- **[Nex N3-266B-Base Technical Report: Scaling Human Supervision to the Full Pre-training Corpus](https://arxiv.org/abs/2612.19608)**
-  - *Kangjie Bao, Xiaojie Cai, Xintong Cai et al.*
-  - 🤗 · `2026-12-12`
-  - We present N3-266B-Base, a pre-trained mixture-of-experts (MoE) model with 266B total and 13B active parameters, trained from scratch on 15.8T tokens in two months. Human supervision of pre-training data has so far been limited to filters and spot checks. We instead build it into…
+- **[From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo](https://arxiv.org/abs/2612.22933)**
+  - *Haoyan Yang, Sai Akhil Kogilathota, Xiang Li et al.*
+  - 🤗 · `2026-12-14`
+  - Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a c…
 
-- **[SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks](https://arxiv.org/abs/2612.21946v1)**
+- **[SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks](https://arxiv.org/abs/2612.21946)**
   - *Yifei Li, Zhehao Yin, Jie Yan et al.*
-  - `2026-12-14`
+  - 🤗 · `2026-12-14`
   - As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code ex…
+
+- **[Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory](https://arxiv.org/abs/2612.21492)**
+  - *Muhammad Salman Al Farisi, Tian Huat Tan*
+  - 🤗 · `2026-12-14`
+  - Long-term memory is now standard for LLM agents, but current systems cannot reliably erase requested facts. Deleting records that explicitly state a target fact fails because memory stores redundant, inferentially connected information: removed values can still be deduced from le…
+
+- **[Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching](https://arxiv.org/abs/2612.24503v1)**
+  - *Shengyu Guo, Geshan Xu, Tongrui Ye et al.*
+  - `2026-12-15`
+  - Recent advances in Multimodal Large Language Models (MLLMs) have enabled increasingly sophisticated perception, reasoning, and embodied interaction. Yet whether these systems possess any functional form of self-awareness remains largely unexplored. Inspired by developmental psych…
+
+- **[From Natural-Language Questions to Auditable Packet Evidence with an Agentic LLM](https://arxiv.org/abs/2612.24427v1)**
+  - *Carlota de la Vega-Soriano, Irene Gosálvez-White, Roberto Magán-Carrión et al.*
+  - `2026-12-15`
+  - Interpreting packet captures involves manually selecting protocol views, inspecting fields, and correlating packets, a process that becomes increasingly impractical as alert volumes grow. We present an on-premises agentic pipeline that translates natural-language analysis intents…
+
+- **[WANDER: Bridging Human Workflow and Automated Computer Use via Naturalistic Demonstrations and Enhanced Retrieval](https://arxiv.org/abs/2612.24260v1)**
+  - *Yaopeng Yang, Chuanyi Li, Jun Jin et al.*
+  - `2026-12-15`
+  - Computer-use agents (CUAs) hold great promise for automating complex desktop workflows by leveraging human demonstrations; however, existing approaches typically collect and curate demonstrations for known target tasks, which limits reuse and demands deliberate user effort. We pr…
+
+- **[Complete Conflict-Based Search for Multi-Agent Path Finding](https://arxiv.org/abs/2612.24166v1)**
+  - *Roi Yehoshua, Ariel Felner, Roni Stern*
+  - `2026-12-15`
+  - Conflict-Based Search (CBS) is a widely used optimal algorithm for the multi-agent pathfinding problem (MAPF), with numerous variants and extensions. However, CBS is not complete: on unsolvable instances, it may indefinitely postpone the same underlying conflict without detecting…
+
+- **[From mentoring to co-creation: research visions for trustworthy data \&amp; AI pipelines from the ADBIS 2025 doctoral consortium school](https://arxiv.org/abs/2612.24091v1)**
+  - *Luis Filipe Campos Cardoso, Bingxiang Chen, Pedro Natanael da Silva et al.*
+  - `2026-12-15`
+  - This paper reports on the ADBIS 2025 Doctoral Consortium School (DCS), a mentor-supported and collaboration-oriented format that rethinks traditional doctoral consortia through collective problem framing, interdisciplinary exchange, and community building. Its methodology support…
+
+- **[Certified Capability Identification in Controlled Probabilistic Automata](https://arxiv.org/abs/2612.24038v1)**
+  - *Armita Kazeminajafabadi, Tian Lan, Mohsen Imani et al.*
+  - `2026-12-15`
+  - A probing agent interacting with a system to decide which of its hidden properties is active often faces constraints that standard active testing ignores. For instance, a probe could become available only after earlier actions establish it, and it may irreversibly destroy evidenc…
+
+- **[FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory](https://arxiv.org/abs/2612.23709v1)**
+  - *Ruibo Song, Ce Li, Ethan X. Fang et al.*
+  - `2026-12-15`
+  - We propose $\mathtt{FormalEcon}$, a multi-agent AI system built around the Lean proof assistant for verifying published economic theory and solving open-ended theoretical problems without answer keys. Unlike Lean provers designed for fixed-statement mathematics with canonical def…
+
+- **[When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces](https://arxiv.org/abs/2612.23685v1)**
+  - *Chaitanya Anne, Deepthi Sai Anantaneni, Satya Chalavadi*
+  - `2026-12-15`
+  - Debugging an LLM agent means reading traces that hold personal data, and the redaction pipeline decides what the debugger can still see. We compare ten redaction views of agent traces on diagnosis and privacy, using a synthetic support-agent testbed, a trained probe, four LLM jud…
+
+- **[TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making](https://arxiv.org/abs/2612.23566v1)**
+  - *Shaolei Zhang, Shiqi Meng, Ju Fan*
+  - `2026-12-15`
+  - Autonomous financial trading aims to make market-informed decisions that generate returns, imposing two competing requirements on large language model (LLM)-based agents: adapting to the external market dynamism of each trading day while preserving internal logic fidelity in how…
+
+- **[Less Is More: Modern General Agent Paradigm](https://arxiv.org/abs/2612.24511v1)**
+  - *Zhai Wenjia*
+  - `2026-12-15`
+  - Less is more. A modern general agent, we argue, owes its reliability not to a stronger model but to \emph{stronger constraint mechanisms and more restrained design}: one model loop, one tool-dispatch path, default-deny permissions, explicit budgets, durable state, and the discipl…
+
+- **[Pro3D-Editor++: Proactive View Grounding for 3D Editing by Reframing Video Priors](https://arxiv.org/abs/2612.24289v1)**
+  - *Mengqi Huang, Zhendong Mao, Yang Zheng et al.*
+  - `2026-12-15`
+  - Text-guided 3D editing aims to modify a 3D object according to a user instruction while preserving editing-unrelated content and maintaining cross-view consistency. However, existing methods often apply editing guidance to pre-defined views without accounting for their relevance…
+
+- **[DataAmbigBench: Benchmarking Ambiguity-Aware Reasoning in Data Analytics](https://arxiv.org/abs/2612.24662v1)**
+  - *Ruyu Li, Qiuyuan Huang, Yifan Wang*
+  - `2026-12-15`
+  - Large language models (LLMs) increasingly serve as natural-language interfaces for data analytics, yet real-world queries are often underspecified. Different interpretations can change numerical values, reverse signs, alter rankings, or lead to contradictory business and scientif…
+
+- **[Koopman Estimation of Liang-Kleeman Information Flow for Nonlinear Stochastic Systems](https://arxiv.org/abs/2612.24083v1)**
+  - *Kewei Huang, X. San Liang*
+  - `2026-12-15`
+  - Quantifying causation and uncertainty transfer among variables plays a central role in the study of nonlinear dynamical systems, and the Liang-Kleeman information flow provides a rigorous formalism for these tasks. So far, closed-form formulas have been obtained, and data-based e…
+
+- **[EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback](https://arxiv.org/abs/2612.24603v1)**
+  - *Junyi Bian, Chenghao Yang, Haipang Wu et al.*
+  - `2026-12-15`
+  - Adapting large language models (LLMs) to contextual decision tasks such as recommendation faces two bottlenecks: scarce real user feedback (~1,000 labeled instances) and high serving costs for frontier LLMs. We present Evolve-Distill-Reinforce (EvoDRL), a three-stage framework th…
+
+- **[Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination](https://arxiv.org/abs/2612.23458v1)**
+  - *Liangqi Yuan, Jonah McFadden, Stanislav Ponomarev et al.*
+  - `2026-12-14`
+  - Teams of unmanned aerial vehicles (UAVs), ground robots, and autonomous vehicles increasingly undertake missions that no single agent can complete. Such teams traditionally follow plans built within expert-defined constraints and rely on communication to stay coordinated. In remo…
+
+- **[Agentic AI for Real-World Evidence-Driven Eligibility Optimization in Clinical Trials](https://arxiv.org/abs/2612.23428v1)**
+  - *Xiaodi Li, Sai Vuruma, Sunyang Fu et al.*
+  - `2026-12-14`
+  - Objective: To develop and evaluate an agentic AI framework for optimizing clinical trial eligibility by integrating protocol information, real-world feasibility, and treatment-outcome heterogeneity, using Alzheimer's disease trial NCT00428389 and Mayo Clinic data. Methods: We ada…
+
+- **[CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining](https://arxiv.org/abs/2612.23219v1)**
+  - *Gaochen Wu, Yuehan Jin, Junhui Liu et al.*
+  - `2026-12-14`
+  - Alpha mining aims to discover valuable predictive signals from financial markets, yet the high dimensionality, time-varying volatility, heavy-tailed, and low signal-to-noise ratio of markets make it challenging to find profitable alphas that remain effective beyond the period in…
+
+- **[Multi-Agent Differentiable Simulators](https://arxiv.org/abs/2612.22657v1)**
+  - *Matias Urzua, Anisoara Calinescu, Michael Wooldridge*
+  - `2026-12-14`
+  - Differentiable simulators let gradient methods fit dynamical systems to data, yet multi-agent systems have largely stayed outside this development. We define the multi-agent differentiable simulator (MADS) by six characteristics, namely differentiability through discrete decision…
+
+- **[Agentic Controller Design from Quantitative and Natural-Language Feedback](https://arxiv.org/abs/2612.22550v1)**
+  - *Davide Risi, Cristian Brugnara, Manas Mejari et al.*
+  - `2026-12-14`
+  - Desired closed-loop behaviours are often easier to describe in words than to encode in a scalar cost function. For example, a driver may want a vehicle to overtake earlier without making the manoeuvre too aggressive, while a drone operator may accept longer arrival times in excha…
+
+- **[Decentralized Coordination and Physics-Based Accountability of Grid-Forming Inverters through AI Agent Representations](https://arxiv.org/abs/2612.22353v1)**
+  - *Dan Mitrea, Tudor Cioara, Liana Toderean*
+  - `2026-12-14`
+  - The coordination of distributed grid-forming inverters is challenging because independently owned resources must achieve system-level stability and power-sharing objectives using decentralized and potentially malicious information about local capabilities and operating conditions…
 
 - **[Retrieve, Read, or Reason? Dynamic Action Trajectory Optimization for Multimodal Document Understanding](https://arxiv.org/abs/2612.21852v1)**
   - *Jiajun Pan, Qi Zhu, Xiaoling Gu et al.*
   - `2026-12-14`
   - Multimodal Document Understanding (MDU) requires grounding answers in documents spanning hundreds of pages with dense text and complex layouts. Current approaches, ranging from one-shot retrieval to iterative RAG, struggle to navigate this massive information space, often falling…
 
-- **[VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers](https://arxiv.org/abs/2612.21640v1)**
+- **[VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers](https://arxiv.org/abs/2612.21640v2)**
   - *Hong Kang, Eric Wang, Oguzhan Baser et al.*
   - `2026-12-14`
   - Large language model (LLM) agents increasingly turn natural-language requests into real-world actions, where a single hallucinated field can cause irreversible loss. We study this problem in decentralized finance (DeFi), a high-stakes domain where every transaction can be replaye…
@@ -2653,15 +2889,15 @@ Due to disintermediation, these marketplaces trade off increased privacy for hig
   - `2026-12-14`
   - Large language models (LLMs) have been adapted to sequential decision-making through prompting, reflection, and in-context learning, yet these mechanisms do not reliably produce the efficient exploration that RL demands. A recent algorithm-first approach implements Posterior Samp…
 
-- **[Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory](https://arxiv.org/abs/2612.21492v1)**
-  - *Muhammad Salman Al Farisi, Tian Huat Tan*
-  - `2026-12-14`
-  - Long-term memory is now standard for LLM agents, but current systems cannot reliably erase requested facts. Deleting records that explicitly state a target fact fails because memory stores redundant, inferentially connected information: removed values can still be deduced from le…
-
 - **[Swarms as Hot Molecules: A Thermodynamics of Agentic Communication](https://arxiv.org/abs/2612.21331v1)**
   - *Alán Aspuru-Guzik, Varinia Bernales*
   - `2026-12-14`
   - Agents that build software together must talk, and every word they exchange is paid for in tokens. Little is known about what their messages carry or what they cost. Here, in the second letter of our series on software thermodynamics, we extend the theory from one agent to a swar…
+
+- **[Hierarchical LLM-as-a-Judge for Enterprise Model Governance: Risk-Aware ML Release Decisions through Context Engineering](https://arxiv.org/abs/2612.22542v1)**
+  - *Sumit Wadhwa, Victor Caetano, Ehsan Davani et al.*
+  - `2026-12-14`
+  - Enterprise machine learning (ML) governance requires interpreting thousands of monitoring signals to assess release readiness. Although metric generation is increasingly automated, evidence interpretation, diagnosis, and release decisions remain largely dependent on human experti…
 
 - **[QuantModelBench: Can AI Agents Build Financial Models That Generalize?](https://arxiv.org/abs/2612.22068v1)**
   - *Jincen Luo, Rui Gao, Hao Liang et al.*
@@ -2673,6 +2909,11 @@ Due to disintermediation, these marketplaces trade off increased privacy for hig
   - `2026-12-14`
   - As AI agents increasingly interpret organizational requests and execute consequential actions through connected tools, socially persuasive information in such communications may lead to unauthorized operational behavior. This study introduces Agent-targeted Social Engineering as…
 
+- **[MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset](https://arxiv.org/abs/2612.22690v1)**
+  - *Nitya Narahari, Prerana Somarapu, Ayush Pandey*
+  - `2026-12-14`
+  - Testing autonomous driving systems in simulation depends on scenarios that reflect real traffic. But writing such scenarios by hand is slow and covers only a narrow range of situations. Here, we present an end-to-end pipeline that uses Multi-Agent Reasoning for CARLA Simulations…
+
 - **[A Neuro-Symbolic Architecture for Safe and Feasible Self-Recovery in Multi-Agent Manufacturing Systems](https://arxiv.org/abs/2612.21679v1)**
   - *Jonghan Lim, Shih-Jie Shih, Jiabao Zhao et al.*
   - `2026-12-14`
@@ -2683,13 +2924,23 @@ Due to disintermediation, these marketplaces trade off increased privacy for hig
   - `2026-12-14`
   - In personalized federated learning with intermittent client participation, dynamic class proportion shift affects current predictions and changes class contributions to shared backbone gradients. We propose FedPDS (Federated Proportion-Guided Dual-Path Supervision) for federated…
 
+- **[LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction](https://arxiv.org/abs/2612.23417v1)**
+  - *Namhyoung Kim, Jiwon Park, Yosep Na et al.*
+  - `2026-12-14`
+  - Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates. We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path…
+
 - **[Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days](https://arxiv.org/abs/2612.21344v1)**
   - *Hyunoh Yeo, Jaehoon Lee, Seunghan Lee et al.*
   - `2026-12-14`
   - Forecasting models work when test days look like training days. For the implied-volatility surface this usually holds, since the surface changes little from one day to the next. The exception arrives on a schedule. An earnings announcement is known in advance, yet the surface res…
 
-- **[Contrastive Representation Learning and Semantic State Substitution for Improved Out-of-Sample Performance and Explainability in Portfolio Reinforcement Learning](https://arxiv.org/abs/2612.21306v1)**
-  - *Jun-Hyeok Ha, Dongil Kim, Bogeon Kim et al.*
+- **[Can a Fund Deliver a Forecast?](https://arxiv.org/abs/2612.23261v1)**
+  - *Yiming Ma, Xinyu Chen*
+  - `2026-12-14`
+  - A manager who puts capital at risk can demonstrate trading skill. Investors who subscribe before the forecast also need to know whether the manager is right when they invest more. Separate records of calls and positions can leave that question open. In complete markets, a binary…
+
+- **[Contrastive Representation Learning and Semantic State Substitution for Improved Out-of-Sample Performance and Explainability in Portfolio Reinforcement Learning](https://arxiv.org/abs/2612.21306v2)**
+  - *Junhyeok Ha, Dongil Kim, Bogun Kim et al.*
   - `2026-12-14`
   - Reinforcement learning policies are optimized from finite experience, making reliable and consistent inference difficult in poorly covered states. We propose a novel inference framework combining contrastive representation learning with semantic state substitution and evaluate it…
 
@@ -2708,7 +2959,12 @@ Due to disintermediation, these marketplaces trade off increased privacy for hig
   - `2026-12-13`
   - An autonomous research agent should not only automate established workflows: it should also propose research ideas on its own. When one agent handles both ideation and implementation, should it write the ideas itself or direct separate calls to write them? We introduce El Agente…
 
-- **[Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding](https://arxiv.org/abs/2612.20811v1)**
+- **[FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure](https://arxiv.org/abs/2612.23083v1)**
+  - *Wonyong Jeong, Sowon Kim, Gunhee Kim*
+  - `2026-12-13`
+  - Multi-Agent Systems (MAS), widely studied with language-model agents, are increasingly extending to embodied agents that collaborate toward a shared goal. In these systems, agents hand off physical work, and each agent builds on the state left by its predecessors. Small errors in…
+
+- **[Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding](https://arxiv.org/abs/2612.20811v2)**
   - *Artem Pshenitsyn, Anton Andreychuk, Konstantin Yakovlev et al.*
   - `2026-12-13`
   - Multi-Agent Pathfinding (MAPF) is a fundamental coordination problem in which multiple agents must navigate to individual goals without collisions. Learning-based solvers shift much of the computation from online planning to offline training by learning decentralized policies fro…
@@ -2758,56 +3014,6 @@ Due to disintermediation, these marketplaces trade off increased privacy for hig
   - `2026-12-13`
   - Algorithm selection maps each optimization problem to the optimizer expected to perform best on it. For this mapping to generalize, a selector must be trained on a diverse set of landscape characteristics, but standard benchmark suites are not suited for this task: on many proble…
 
-- **[Which User Preferences Survive an Agent Migration? A Small Calibration Controller Between the Harness and a Frozen Foundation Model](https://arxiv.org/abs/2612.19988v1)**
-  - *Yaxiao Liu, Pengbo Liu, Jiaxing Song*
-  - `2026-12-12`
-  - An analyst asks an agent to lead a presentation with recommendations. Should the next presentation use the same ordering? The answer depends on the intended audience, the duration of the change and the permissions attached to its evidence. Even a correct answer can produce the wr…
-
-- **[Beyond News Sentiment: Decoupling Fact, Belief, and Price for Uncertainty-Aware LLM Trading](https://arxiv.org/abs/2612.19943v1)**
-  - *Xinyue Shen, HaoWen Deng, Xiaoling Hao*
-  - `2026-12-12`
-  - Large language model (LLM) trading agents increasingly process breaking news and social streams, yet text-mediated pipelines conflate claim veracity, echo-amplified crowd belief, and market pricing, causing costly hype chasing or panic selling. We observe that sustainable event-d…
-
-- **[Towards Physical Self-Augmentation in Agentic Robots: Artifact Creation for Everyday Interaction](https://arxiv.org/abs/2612.19868v1)**
-  - *Yate Ge, Yueran Qi, Weiwei Guo*
-  - `2026-12-12`
-  - Agentic robots are beginning to improve their own behaviors and even their hardware for predefined tasks, but the bodies of robots deployed in everyday settings stay as shipped, limiting how they adapt to the situations and personal needs of daily life. We introduce physical self…
-
-- **[Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack](https://arxiv.org/abs/2612.19864v1)**
-  - *Md Wasiul Haque, Sagar Dasgupta, Mizanur Rahman et al.*
-  - `2026-12-12`
-  - Fuzz testing relies on harnesses that connect generated inputs to the software under test. Large language models (LLMs) increasingly automate harness generation and compiler-guided repair, but successful compilation does not guarantee that the resulting harness exercises its inte…
-
-- **[Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation](https://arxiv.org/abs/2612.19711v1)**
-  - *Ximan Sun, Yanhui Ren, Zhipeng Cao*
-  - `2026-12-12`
-  - A limit order book simulator may need to support new order sizes after its no-action dynamics have been calibrated. We introduce Passive-Action Residual Flow Matching (PAR-FM), which generates a stochastic no-action trajectory and an action-dependent deviation from the same marke…
-
-- **[Multi-Period Portfolio Optimization via Spatio-Temporal Graph Attention Networks for Tactical Wealth Accumulation](https://arxiv.org/abs/2612.19974v1)**
-  - *Supriadi*
-  - `2026-12-12`
-  - Conventional graph-enhanced and hierarchical portfolio optimizers operate primarily in a myopic, single-period, self-financing setting that ignores ongoing investor cash inflows, remaining horizons, and trajectory-level wealth targets. Consequently, strategies tuned solely for ne…
-
-- **[The CDS-Bond Basis in Mature Markets and Implications for Russia](https://arxiv.org/abs/2612.20291v1)**
-  - *Egor S. Galkin*
-  - `2026-12-12`
-  - We study the CDS-bond basis, price discovery, news responses and hedging for US and European non-financial issuers over 2020--2026. The panel covers 51 issuers and 191 bonds; the main regression uses 31,187 bond-weeks. The sign of the basis depends on the benchmark curve: median…
-
-- **[Online Habit Compilation with Sublinear Epistemic Wakeups under Non-Stationary Dynamics](https://arxiv.org/abs/2612.20085v1)**
-  - *Shiqi Cao*
-  - `2026-12-12`
-  - Querying a large language model (LLM) at every embodied step incurs multi-second latency and linear token cost on repetitive routines, while frozen fast policies or single-signal deferral gates fail under unseen hazards or silent reward reversals. We present HabitController, a ze…
-
-- **[Autonomous Self-Optimization of a Variable-Loop Transformer](https://arxiv.org/abs/2612.19950v1)**
-  - *Canyon Grey Dell'Omo*
-  - `2026-12-12`
-  - A variable-loop transformer can run its shared middle layers more or fewer times on the same weights, trading compute for quality at inference. We ask whether such a model can use that dial on itself: spend idle compute at high depth on tasks it writes and checks itself, then fol…
-
-- **[Resource-Bounded Adaptive AI for Fraud Detection: Prevalence-Aware Retraining under Delayed Supervision](https://arxiv.org/abs/2612.19729v1)**
-  - *Balaji Kothandaraman*
-  - `2026-12-12`
-  - Resource-bounded adaptive AI systems must decide whether to retain or retrain deployed predictors using delayed and potentially misleading feedback. We study this decision with LightGBM in chronological replays of two synthetic fraud benchmarks: 1,000,000 Bank Account Fraud (BAF)…
-
 
 ---
-*Generated 2026-12-15 · Sources: HuggingFace Daily Papers, OpenReview, Semantic Scholar, arXiv*
+*Generated 2026-12-16 · Sources: HuggingFace Daily Papers, OpenReview, Semantic Scholar, arXiv*
