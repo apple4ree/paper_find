@@ -1,39 +1,54 @@
-# Daily Paper Digest — 2026-12-27 (Sunday)
+# Daily Paper Digest — 2026-12-28 (Monday)
 
 | Source | Topics |
 |--------|--------|
 | AAAI · NeurIPS · ICML · ICLR · CVPR · KDD · ACL · EMNLP · NAACL · IJCAI · HuggingFace · OpenReview | Agent · Harness · Finance |
 
-**238 unique papers** (300 topic-entries — cross-topic papers counted once per category)
+**228 unique papers** (292 topic-entries — cross-topic papers counted once per category)
 
 ---
 
-## Agent  (127)
+## Agent  (121)
 
 ### AAAI
 
-- **[D-GARA: A Dynamic Benchmarking Framework for GUI Agent Robustness in Real-World Anomalies](https://arxiv.org/abs/2511.16590)**
-  - *Sen Chen, Tong Zhao, Yi Bin et al.*
-  - **AAAI 2025** · `2025-11-20`
-  - Developing intelligent agents capable of operating a wide range of Graphical User Interfaces (GUIs) with human-level proficiency is a key milestone on the path toward Artificial General Intelligence. While most existing datasets and benchmarks for training and evaluating GUI agen…
+- **[LungNoduleAgent: A Collaborative Multi-Agent System for Precision Diagnosis of Lung Nodules](https://arxiv.org/abs/2511.21042)**
+  - *Cheng Yang, Hui Jin, Xin-Lei Yu et al.*
+  - **AAAI 2025** · `2025-11-26`
+  - Diagnosing lung cancer typically involves physicians identifying lung nodules in Computed tomography (CT) scans and generating diagnostic reports based on their morphological features and medical expertise. Although advancements have been made in using multimodal large language m…
+
+- **[Rethinking the Reliability of Multi-agent System: A Perspective from Byzantine Fault Tolerance](https://arxiv.org/abs/2511.10400)**
+  - *Li-Fan Zheng, Jiawei Chen, Qing-Hong Yin et al.*
+  - **AAAI 2025** · `2025-11-13`
+  - Ensuring the reliability of agent architectures and effectively identifying problematic agents when failures occur are crucial challenges in multi-agent systems (MAS). Advances in large language models (LLMs) have established LLM-based agents as a major branch of MAS, enabling ma…
+
+- **[Talk2Image: A Multi-Agent System for Multi-Turn Image Generation and Editing](https://arxiv.org/abs/2508.06916)**
+  - *Shichao Ma, Yun-He Guo, Jia-Hao Su et al.*
+  - **AAAI 2025** · `2025-08-09`
+  - Text-to-image generation tasks have driven remarkable advances in diverse media applications, yet most focus on single-turn scenarios and struggle with iterative, multi-turn creative tasks. Recent dialogue-based systems attempt to bridge this gap, but their single-agent, sequenti…
 
 
 ### NeurIPS
 
-- **[BTL-UI: Blink-Think-Link Reasoning Model for GUI Agent](https://arxiv.org/abs/2509.15566)**
-  - *Shao-Jie Zhang, Ruo-Ceng Zhang, Pei Fu et al.*
-  - **NeurIPS 2025** · `2025-09-19`
-  - In the field of AI-driven human-GUI interaction automation, while rapid advances in multimodal large language models and reinforcement fine-tuning techniques have yielded remarkable progress, a fundamental challenge persists: their interaction logic significantly deviates from na…
+- **[STRATUS: A Multi-agent System for Autonomous Reliability Engineering of Modern Clouds](https://arxiv.org/abs/2506.02009)**
+  - *Yin-Fang Chen, Jia-Qi Pan, Jackson Clark et al.*
+  - **NeurIPS 2025** · `2025-05-27`
+  - In cloud-scale systems, failures are the norm. A distributed computing cluster exhibits hundreds of machine failures and thousands of disk failures; software bugs and misconfigurations are reported to be more frequent. The demand for autonomous, AI-driven reliability engineering…
 
-- **[MobileUse: A Hierarchical Reflection-Driven GUI Agent for Autonomous Mobile Operation](https://proceedings.neurips.cc/paper_files/paper/2025/file/3994410d63ec68ce9a66011a34c9a2c4-Paper-Conference.pdf)**
-  - *Ning Li, Xiang-Mou Qu, Jia-Mu Zhou et al.*
-  - **NeurIPS 2025**
-  - Recent advances in Multimodal Large Language Models (MLLMs) have enabled the development of mobile agents that can understand visual inputs and follow user instructions, unlocking new possibilities for automating complex tasks on mobile devices. However, applying these models to…
+- **[AutoData: A Multi-Agent System for Open Web Data Collection](https://arxiv.org/abs/2505.15859)**
+  - *Tian-Yi Ma, Yi-Yue Qian, Zhe-Yuan Zhang et al.*
+  - **NeurIPS 2025** · `2025-05-21`
+  - The exponential growth of data-driven systems and AI technologies has intensified the demand for high-quality web-sourced datasets. While existing datasets have proven valuable, conventional web data collection approaches face significant limitations in terms of human effort and…
 
-- **[Enhancing GUI Agent with Uncertainty-Aware Self-Trained Evaluator](https://www.proceedings.com/content/085/085713-4752open.pdf)**
-  - *Gong-Wei Chen, Li-Rong Jie, Le-Xiao Zou et al.*
-  - **NeurIPS 2025**
-  - Benefiting from the availability of extensive navigation trajectories, both manually and automatically annotated, current graphical user interface (GUI) agents have achieved remarkable advancements in performance. However, these annotated datasets often contain substantial noise,…
+- **[MLZero: A Multi-Agent System for End-to-end Machine Learning Automation](https://arxiv.org/abs/2505.13941)**
+  - *Hao-Yang Fang, Boran Han, Nick Erickson et al.*
+  - **NeurIPS 2025** · `2025-05-20`
+  - Existing AutoML systems have advanced the automation of machine learning (ML); however, they still require substantial manual configuration and expert input, particularly when handling multimodal data. We introduce MLZero, a novel multi-agent framework powered by Large Language M…
+
+- **[Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657)**
+  - *Mert Cemri, Melissa Z. Pan, Shu-Yi Yang et al.*
+  - **NeurIPS 2025** · `2025-03-17`
+  - Despite enthusiasm for Multi-Agent LLM Systems (MAS), their performance gains on popular benchmarks are often minimal. This gap highlights a critical need for a principled understanding of why MAS fail. Addressing this question requires systematic identification and analysis of f…
 
 
 ### ICML
@@ -439,217 +454,167 @@ Furthermore…
 
 ### ICLR
 
-- **[M2-Miner: Multi-Agent Enhanced MCTS for Mobile GUI Agent Data Mining](https://arxiv.org/abs/2602.05429)**
-  - *Rui Lv, Juncheng Mo, Tian-Yi Chu et al.*
-  - **ICLR 2026** · `2026-02-05`
-  - Graphical User Interface (GUI) agent is pivotal to advancing intelligent human-computer interaction paradigms. Constructing powerful GUI agents necessitates the large-scale annotation of high-quality user-behavior trajectory data (i.e., intent-trajectory pairs) for training. Howe…
+- **[PixelCraft: A Multi-Agent System for High-Fidelity Visual Reasoning on Structured Images](https://arxiv.org/abs/2509.25185)**
+  - *Shuoshuo Zhang, Zi-Jian Li, Yi-Zhe Zhang et al.*
+  - **ICLR 2025** · `2025-09-29`
+  - Structured images (e.g., charts and geometric diagrams) remain challenging for multimodal large language models (MLLMs), as perceptual slips can cascade into erroneous conclusions. Intermediate visual cues can steer reasoning; however, existing cue-based methods are constrained w…
 
-- **[GTA1: GUI Test-time Scaling Agent](https://arxiv.org/abs/2507.05791)**
-  - *Yan Yang, Dongxu Li, Yu-Tong Dai et al.*
-  - **ICLR 2025** · `2025-07-08`
-  - Graphical user interface (GUI) agents autonomously complete tasks across platforms (\eg, Linux) by sequentially decomposing user instructions into action proposals that iteratively interact with visual elements in the evolving environment. However, two main challenges arise: i) p…
+- **[From What to Why: A Multi-Agent System for Evidence-based Chemical Reaction Condition Reasoning](https://arxiv.org/abs/2509.23768)**
+  - *Cheng Yang, Jia-Xuan Lu, Hai-Yuan Wan et al.*
+  - **ICLR 2025** · `2025-09-28`
+  - The chemical reaction recommendation is to select proper reaction condition parameters for chemical reactions, which is pivotal to accelerating chemical science. With the rapid development of large language models (LLMs), there is growing interest in leveraging their reasoning an…
 
-- **[ViMo: A Generative Visual GUI World Model for App Agent](https://arxiv.org/abs/2504.13936)**
-  - *De-Zhao Luo, Bo-Han Tang, Kang Li et al.*
-  - **ICLR 2025** · `2025-04-15`
-  - App agents, which autonomously operate mobile Apps through Graphical User Interfaces (GUIs), have gained significant interest in real-world applications. Yet, they often struggle with long-horizon planning, failing to find the optimal actions for complex tasks with longer steps.…
+- **[Visual Multi-Agent System: Mitigating Hallucination Snowballing via Visual Flow](https://arxiv.org/abs/2509.21789)**
+  - *Xin-Lei Yu, Cheng-Ming Xu, Gui-Min Zhang et al.*
+  - **ICLR 2025** · `2025-09-26`
+  - Multi-Agent System (MAS) powered by Visual Language Models (VLMs) enables challenging tasks but suffers from a novel failure term, multi-agent visual hallucination snowballing, where hallucinations are seeded in a single agent and amplified by following ones due to the over-relia…
+
+- **[CoAct-1: Computer-using Multi-agent System with Coding Actions](https://arxiv.org/abs/2508.03923)**
+  - *Linxin Song, Yu-Tong Dai, Viraj Prabhu et al.*
+  - **ICLR 2025** · `2025-08-05`
+  - Autonomous agents that operate computers via Graphical User Interfaces (GUIs) often struggle with efficiency and reliability on complex, long-horizon tasks. While augmenting these agents with planners can improve task decomposition, they remain constrained by the inherent limitat…
 
 
 ### CVPR
 
-- **[iSHIFT: Lightweight Slow-Fast GUI Agent with Adaptive Perception](https://arxiv.org/abs/2512.22009)**
-  - *Sarthak Mehrotra, Sairam V. C. Rebbapragada, Mani Hemanth Reddy Bonthu et al.*
-  - **CVPR 2025** · `2025-12-26`
-  - Multimodal Large Language Models (MLLMs) show strong potential for interpreting and interacting with complex, pixel-rich Graphical User Interface (GUI) environments. However, building agents that are both efficient for high-level tasks and precise for fine-grained interactions re…
+- **[Symphony: A Cognitively-Inspired Multi-Agent System for Long-Video Understanding](https://arxiv.org/abs/2603.17307)**
+  - *Hai-Yang Yan, Hong-Yu Zhou, Peng Xu et al.*
+  - **CVPR 2026** · `2026-03-18`
+  - Despite rapid developments and widespread applications of MLLM agents, they still struggle with long-form video understanding (LVU) tasks, which are characterized by high information density and extended temporal spans. Recent research on LVU agents demonstrates that simple task…
 
-- **[SpiritSight Agent: Advanced GUI Agent with One Look](https://arxiv.org/abs/2503.03196)**
-  - *Zhiyuan Huang, Zi-Ming Cheng, Jun-Ting Pan et al.*
-  - **CVPR 2025** · `2025-03-05`
-  - Graphical User Interface (GUI) agents demonstrate promising potential in assisting human-computer interaction, automating human user’s navigation on digital devices. An ideal GUI agent is expected to achieve high accuracy, low latency, and compatibility for different GUI platform…
+- **[Refer-Agent: A Collaborative Multi-Agent System with Reasoning and Reflection for Referring Video Object Segmentation](https://arxiv.org/abs/2602.03595)**
+  - *Hai-Chao Jiang, Tian-Ming Liang, Wei-Shi Zheng et al.*
+  - **CVPR 2026** · `2026-02-03`
+  - Referring Video Object Segmentation (RVOS) aims to segment objects in videos based on textual queries. Current methods mainly rely on large-scale supervised fine-tuning (SFT) of Multi-modal Large Language Models (MLLMs). However, this paradigm suffers from heavy data dependence a…
 
 
 ### KDD
 
-- **[GUI-Robust: A Comprehensive Dataset for Testing GUI Agent Robustness in Real-World Anomalies](https://arxiv.org/abs/2506.14477)**
-  - *Jingqin Yang, Zhi-Gang Song, Jia-Wei Chen et al.*
-  - **KDD 2025** · `2025-06-17`
-  - The development of high-quality datasets is crucial for benchmarking and advancing research in Graphical User Interface (GUI) agents. Despite their importance, existing datasets are often constructed under idealized conditions, overlooking the diverse anomalies frequently encount…
+- **[Adaptive Financial Sentiment Analysis for NIFTY 50 via Instruction-Tuned LLMs ,RAG and Reinforcement Learning Approaches](https://arxiv.org/abs/2512.20082)**
+  - *Chaithra Sadashiva Kotekar, B. Mohan, Kamesh Kadimisetty*
+  - **KDD 2025** · `2025-12-17`
+  - Financial sentiment analysis plays a crucial role in informing investment decisions, assessing market risk, and predicting stock price trends. Existing works in financial sentiment analysis have not adequately considered the impact of stock prices or market feedback on sentiment…
 
 
 ### ACL
 
-- **[PersonalAlign: Hierarchical Implicit Intent Alignment for Personalized GUI Agent with Long-Term User-Centric Records](https://arxiv.org/abs/2601.09636)**
-  - *Yibo Lyu, Gong-Wei Chen, Rui Shao et al.*
-  - **ACL 2026** · `2026-01-14`
-  - While GUI agents have shown strong performance under explicit and completion instructions, real-world deployment requires aligning with users'more complex implicit intents. In this work, we highlight Hierarchical Implicit Intent Alignment for Personalized GUI Agent (PersonalAlign…
+- **[AnnaAgent: Dynamic Evolution Agent System with Multi-Session Memory for Realistic Seeker Simulation](https://arxiv.org/abs/2506.00551)**
+  - *Ming Wang, Pei-Dong Wang, Lin Wu et al.*
+  - **ACL 2025** · `2025-05-31`
+  - Constrained by the cost and ethical concerns of involving real seekers in AI-driven mental health, researchers develop LLM-based conversational agents (CAs) with tailored configurations, such as profiles, symptoms, and scenarios, to simulate seekers. While these efforts advance A…
 
-- **[InfiniteWeb: Scalable Web Environment Synthesis for GUI Agent Training](https://arxiv.org/abs/2601.04126)**
-  - *Zi-Yun Zhang, Ze-Zhou Wang, Xiao-Yi Zhang et al.*
-  - **ACL 2026** · `2026-01-07`
-  - GUI agents that interact with graphical interfaces on behalf of users represent a promising direction for practical AI assistants. However, training such agents is hindered by the scarcity of suitable environments. We present InfiniteWeb, a system that automatically generates fun…
+- **[DocAgent: A Multi-Agent System for Automated Code Documentation Generation](https://arxiv.org/abs/2504.08725)**
+  - *Dayu Yang, Antoine Simoulin, Xin Qian et al.*
+  - **ACL 2025** · `2025-04-11`
+  - High-quality code documentation is crucial for software development especially in the era of AI. However, generating it automatically using Large Language Models (LLMs) remains challenging, as existing approaches often produce incomplete, unhelpful, or factually incorrect outputs…
 
-- **[DeepSynth-Eval: Objectively Evaluating Information Consolidation in Deep Survey Writing](https://arxiv.org/abs/2601.03540)**
-  - *Hong-Zhi Zhang, Yuan-Ze Hu, Tinghai Zhang et al.*
-  - **ACL 2026** · `2026-01-07`
-  - The evolution of Large Language Models (LLMs) towards autonomous agents has catalyzed progress in Deep Research. While retrieval capabilities are well-benchmarked, the post-retrieval synthesis stage--where agents must digest massive amounts of context and consolidate fragmented e…
-
-- **[Multi-Docker-Eval: A 'Shovel of the Gold Rush' Benchmark on Automatic Environment Building for Software Engineering](https://arxiv.org/abs/2512.06915)**
-  - *Kelin Fu, Tian-Yu Liu, Zeyu Shang et al.*
-  - **ACL 2025** · `2025-12-07`
-  - Automated environment configuration is a critical bottleneck in scaling software engineering (SWE) automation. To provide a reliable evaluation standard for this task, we present Multi-Docker-Eval benchmark. It includes 40 real-world repositories spanning 9 programming languages…
-
-- **[LPO: Towards Accurate GUI Agent Interaction via Location Preference Optimization](https://arxiv.org/abs/2506.09373)**
-  - *Jiaqi Tang, Yu Xia, Yi-Feng Wu et al.*
-  - **ACL 2025** · `2025-06-11`
-  - The advent of autonomous agents is transforming interactions with Graphical User Interfaces (GUIs) by employing natural language as a powerful intermediary. Despite the predominance of Supervised Fine-Tuning (SFT) methods in current GUI agents for achieving spatial localization,…
-
-- **[GUI-explorer: Autonomous Exploration and Mining of Transition-aware Knowledge for GUI Agent](https://arxiv.org/abs/2505.16827)**
-  - *Bin Xie, Rui Shao, Gong-Wei Chen et al.*
-  - **ACL 2025** · `2025-05-22`
-  - GUI automation faces critical challenges in dynamic environments. MLLMs suffer from two key issues: misinterpreting UI components and outdated knowledge. Traditional fine-tuning methods are costly for app-specific knowledge updates. We propose GUI-explorer, a training-free GUI ag…
-
-- **[Does Chain-of-Thought Reasoning Help Mobile GUI Agent? An Empirical Study](https://arxiv.org/abs/2503.16788)**
-  - *Li Zhang, Longxi Gao, Meng-Qi Xu*
-  - **ACL 2025** · `2025-03-21`
-  - Reasoning capabilities have significantly improved the performance of vision-language models (VLMs) in domains such as mathematical problem-solving, coding, and visual question-answering. However, their impact on real-world applications remains unclear. This paper presents the fi…
-
-- **[A3: Android Agent Arena for Mobile GUI Agents with Essential-State Procedural Evaluation](https://arxiv.org/abs/2501.01149)**
-  - *Yuxiang Chai, Shun-Ye Tang, Han Xiao et al.*
-  - **ACL 2025** · `2025-01-02`
-  - The advancement of Large Language Models (LLMs) and Multimodal Large Language Models (MLLMs) has catalyzed the development of mobile graphic user interface (GUI) AI agents, which is designed to autonomously perform tasks on mobile devices. However, a significant gap persists in m…
-
-- **[Ponder & Press: Advancing Visual GUI Agent towards General Computer Control](https://aclanthology.org/2025.findings-acl.76.pdf)**
-  - *Yi-Qin Wang, Hao-Ji Zhang, Jing-Qi Tian et al.*
+- **[NetSafe: Exploring the Topological Safety of Multi-agent System](https://aclanthology.org/2025.findings-acl.150.pdf)**
+  - *Miao Yu, Shi-Long Wang, Gui-Bin Zhang et al.*
   - **ACL 2025**
-
-- **[LearnAct: Few-Shot Mobile GUI Agent with a Unified Demonstration Benchmark](https://doi.org/10.18653/v1/2026.findings-acl.1491)**
-  - *Guang-Yi Liu, Peng-Xiang Zhao, Liang Liu et al.*
-  - **ACL 2026**
   - ,
 
 
 ### EMNLP
 
-- **[How Many Pixels Is a Digit Worth? Place-Aware Coordinate Entropy for GUI Agent Confidence Estimation](https://arxiv.org/abs/2609.24277)**
-  - *Yunxiang Li, Xi-Xin Wu, Helen M. Meng*
-  - **EMNLP 2026** · `2026-09-21`
-  - GUI agents predict click coordinates as digit-token sequences, while click correctness depends on whether the resulting coordinates fall within the target bounding box. This creates place-value asymmetry: uncertainty in higher-place digits often has a greater effect on click corr…
+- **[QuantAgents: Towards Multi-agent Financial System via Simulated Trading](https://arxiv.org/abs/2510.04643)**
+  - *Xiang-Yu Li, Ya-Wen Zeng, Xiao-Fen Xing et al.*
+  - **EMNLP 2025** · `2025-10-06`
+  - In this paper, our objective is to develop a multi-agent financial system that incorporates simulated trading, a technique extensively utilized by financial professionals. While current LLM-based agent models demonstrate competitive performance, they still exhibit significant dev…
 
-- **[MobileGym: A Verifiable and Highly Parallel Simulation Platform for Mobile GUI Agent Research](https://arxiv.org/abs/2605.26114)**
-  - *Di Wu, Ruitao Hao, Hai-Yang Wang et al.*
-  - **EMNLP 2026** · `2026-05-25`
-  - We present MobileGym, a browser-hosted, lightweight, fully controllable environment for everyday mobile use, targeting interaction fidelity without replicating proprietary backends. It enables two capabilities previously out of reach for everyday apps: verifiable outcome signals…
+- **[AMAS: Adaptively Determining Communication Topology for LLM-based Multi-Agent System](https://arxiv.org/abs/2510.01617)**
+  - *Hui Yi Leong, Yuheng Li, Yu-Qing Wu et al.*
+  - **EMNLP 2025** · `2025-10-02`
+  - Although large language models (LLMs) have revolutionized natural language processing capabilities, their practical implementation as autonomous multi-agent systems (MAS) for industrial problem-solving encounters persistent barriers. Conventional MAS architectures are fundamental…
 
-- **[SecAgent: Efficient Mobile GUI Agent with Semantic Context](https://arxiv.org/abs/2603.08533)**
-  - *Yiping Xie, Song Chen, Jingxuan Xing et al.*
-  - **EMNLP 2026** · `2026-03-09`
-  - Mobile Graphical User Interface (GUI) agents powered by multimodal large language models have demonstrated promising capabilities in automating complex smartphone tasks. However, existing approaches face two critical limitations: the scarcity of high-quality multilingual datasets…
+- **[Enhancing Multi-Agent Debate System Performance via Confidence Expression](https://arxiv.org/abs/2509.14034)**
+  - *Zijie Lin, Bryan Hooi*
+  - **EMNLP 2025** · `2025-09-17`
+  - Generative Large Language Models (LLMs) have demonstrated remarkable performance across a wide range of tasks. Recent research has introduced Multi-Agent Debate (MAD) systems, which leverage multiple LLMs to simulate human debate and thereby improve task performance. However, whi…
 
-- **[MobileDreamer: Generative Sketch World Model for GUI Agent](https://arxiv.org/abs/2601.04035)**
-  - *Yi-Lin Cao, Yu-Feng Zhong, Zhi-Xiong Zeng et al.*
-  - **EMNLP 2026** · `2026-01-07`
-  - Mobile GUI agents have shown strong potential in real-world automation and practical applications. However, most existing agents remain reactive, making decisions mainly from current screen, which limits their performance on long-horizon tasks. Building a world model from repeate…
-
-- **[KG-RAG: Enhancing GUI Agent Decision-Making via Knowledge Graph-Driven Retrieval-Augmented Generation](https://arxiv.org/abs/2509.00366)**
-  - *Zi-Yi Guan, Jason Chun Lok Li, Zhi-Jian Hou et al.*
-  - **EMNLP 2025** · `2025-08-30`
-  - Despite recent progress, Graphic User Interface (GUI) agents powered by Large Language Models (LLMs) struggle with complex mobile tasks due to limited app-specific knowledge. While UI Transition Graphs (UTGs) offer structured navigation representations, they are underutilized due…
-
-- **[Understanding GUI Agent Localization Biases through Logit Sharpness](https://arxiv.org/abs/2506.15425)**
-  - *Xing-Jian Tao, Yi-Wei Wang, Yu-Jun Cai et al.*
-  - **EMNLP 2025** · `2025-06-18`
-  - Multimodal large language models (MLLMs) have enabled GUI agents to interact with operating systems by grounding language into spatial actions. Despite their promising performance, these models frequently exhibit hallucinations-systematic localization errors that compromise relia…
-
-- **[BacktrackAgent: Enhancing GUI Agent with Error Detection and Backtracking Mechanism](https://arxiv.org/abs/2505.20660)**
-  - *Qinzhuo Wu, Peng-Zhi Gao, Wei Liu et al.*
+- **[MT-Mol:Multi Agent System with Tool-based Reasoning for Molecular Optimization](https://arxiv.org/abs/2505.20820)**
+  - *Hyo-Min Kim, Yun-Hui Jang, Sungsoo Ahn*
   - **EMNLP 2025** · `2025-05-27`
-  - Graphical User Interface (GUI) agents have gained substantial attention due to their impressive capabilities to complete tasks through multiple interactions within GUI environments. However, existing agents primarily focus on enhancing the accuracy of individual actions and often…
+  - Large language models (LLMs) have large potential for molecular optimization, as they can gather external chemistry tools and enable collaborative interactions to iteratively refine molecular candidates. However, this potential remains underexplored, particularly in the context o…
 
-- **[INREACT: An Inspire-Then-Reinforce Training Framework For Multimodal GUI Agent](https://aclanthology.org/2025.findings-emnlp.486.pdf)**
-  - *Yuan-Lei Wang, Liu-Zhou Zhang, Hao-Hao Luo et al.*
-  - **EMNLP 2025**
-  - ,
+- **[ReSo: A Reward-driven Self-organizing LLM-based Multi-Agent System for Reasoning Tasks](https://arxiv.org/abs/2503.02390)**
+  - *Heng Zhou, He-Jia Geng, Xiang-Yuan Xue et al.*
+  - **EMNLP 2025** · `2025-03-04`
+  - Multi-agent systems (MAS) have emerged as a promising approach for enhancing the reasoning capabilities of large language models in complex problem-solving; however, current MAS frameworks suffer from poor flexibility and scalability with underdeveloped optimization strategies. T…
 
 
-### IJCAI
+### NAACL
 
-- **[GUI-ReWalk: Massive Data Generation for GUI Agent via Stochastic Exploration and Intent-Aware Reasoning](https://arxiv.org/abs/2509.15738)**
-  - *Taoran Lu, Ming-Hao Liu, Mu Lin et al.*
-  - **IJCAI 2025** · `2025-09-19`
-  - Graphical User Interface (GUI) Agents, powered by large language and vision-language models, hold promise for enabling end-to-end automation in digital environments. However, their progress is fundamentally constrained by the scarcity of scalable, high-quality trajectory data. Ex…
+- **[Divergent Thoughts toward One Goal: LLM-based Multi-Agent Collaboration System for Electronic Design Automation](https://arxiv.org/abs/2502.10857)**
+  - *Haoyuan Wu, Haisheng Zheng, Zhuo-Lun He et al.*
+  - **NAACL 2025** · `2025-02-15`
+  - Recently, with the development of tool-calling capabilities in large language models (LLMs), these models have demonstrated significant potential for automating electronic design automation (EDA) flows by interacting with EDA tool APIs via EDA scripts. However, considering the li…
+
+- **[MASTER: A Multi-Agent System with LLM Specialized MCTS](https://arxiv.org/abs/2501.14304)**
+  - *Bing-Zheng Gan, Yu-Fan Zhao, Tian-Yi Zhang et al.*
+  - **NAACL 2025** · `2025-01-24`
+  - Large Language Models (LLM) are increasingly being explored for problem-solving tasks. However, their strategic planning capability is often viewed with skepticism. Recent studies have incorporated the Monte Carlo Tree Search (MCTS) algorithm to augment the planning capacity of L…
+
+- **[A Layered Debating Multi-Agent System for Similar Disease Diagnosis](https://aclanthology.org/2025.naacl-short.46.pdf)**
+  - *Yu-Tian Zhao, Hui-Min Wang, Ye-Feng Zheng et al.*
+  - **NAACL 2025**
+  - Distinguishing between extremely similar diseases is a critical and challenging aspect of clinical decision-making. Traditional classification, contrastive learning, and Large Language Models (LLMs) based methods fail to detect the subtle clues necessary for differentiation. This…
 
 
 ### Other / arXiv
 
-- **[3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://arxiv.org/abs/2612.41291)**
-  - *Yuanhang Xiao, Weijia Zhang, Qiyi Wang et al.*
+- **[BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests](https://arxiv.org/abs/2612.40707)**
+  - *Yixuan Tang, Yi Yang*
   - 🤗 Featured · `2026-12-24`
+
+- **[Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts](https://arxiv.org/abs/2612.40423)**
+  - *Shaocong Dong, Xiangjun Gao, Lihe Ding et al.*
+  - 🤗 Featured · `2026-12-24`
+
+- **[Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://arxiv.org/abs/2612.37610)**
+  - *Geyi Fan, Yuji Wang, Yi Su et al.*
+  - 🤗 Featured · `2026-12-23`
+
+- **[Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies](https://arxiv.org/abs/2612.39241)**
+  - *Debangshu Banerjee, Hrishi Sunder, Changming Xu et al.*
+  - 🤗 Featured · `2026-12-23`
+
+- **[UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation](https://arxiv.org/abs/2612.37753)**
+  - *Minghui Guo, Linghao Liu, Meng Luo et al.*
+  - 🤗 Featured · `2026-12-22`
 
 - **[RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450)**
   - *Yuxuan Zhang, Haoxiang Cao, Weicheng Gu et al.*
-  - 🤗 Featured · `2026-12-24`
-
-- **[Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/abs/2612.31967)**
-  - *Cheng Yang, Youjin Wang, Kun Liu et al.*
-  - 🤗 Featured · `2026-12-24`
+  - 🤗 · `2026-12-24`
 
 - **[RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368)**
   - *Yingxin Li, Mingqiao Liu, Kaiyu Jiang et al.*
-  - 🤗 Featured · `2026-12-24`
-
-- **[State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs](https://arxiv.org/abs/2612.40097)**
-  - *Yiheng Sun, Huifei Wang, Yancheng Zhu et al.*
-  - 🤗 Featured · `2026-12-24`
+  - 🤗 · `2026-12-24`
 
 - **[CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332)**
   - *Yuchi Wang, Xinyu Fang, Rongyao Fang et al.*
-  - 🤗 Featured · `2026-12-24`
-
-- **[Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work](https://arxiv.org/abs/2612.39025)**
-  - *Xilin Xia, Qianzhen Chen, Tianfu Wang et al.*
-  - 🤗 Featured · `2026-12-23`
-
-- **[Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.37946)**
-  - *Marlena Flüh, Tolga Erdönmez, Johannes Lohmöller et al.*
-  - 🤗 Featured · `2026-12-22`
-
-- **[MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?](https://arxiv.org/abs/2612.35130)**
-  - *Yi Ren, Zhihang Yuan, Chenhao Xue et al.*
-  - 🤗 Featured · `2026-12-22`
-
-- **[Omni-Agent: Harnessing Agents for Any Modality](https://arxiv.org/abs/2612.35524)**
-  - *Hao Fei, Mingyang Hao, Tianjie Ju et al.*
-  - 🤗 Featured · `2026-12-21`
+  - 🤗 · `2026-12-24`
 
 - **[GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents](https://arxiv.org/abs/2612.41331)**
   - *Yuanshuai Li, Yuping Yan, Yunqi Zhao et al.*
   - 🤗 · `2026-12-24`
 
-- **[DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma](https://arxiv.org/abs/2612.40388)**
-  - *Xiangyu Wen, Ruizhe Chen, Hengrui Gu et al.*
+- **[3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://arxiv.org/abs/2612.41291)**
+  - *Yuanhang Xiao, Weijia Zhang, Qiyi Wang et al.*
   - 🤗 · `2026-12-24`
 
-- **[AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents](https://arxiv.org/abs/2612.40235)**
-  - *The Hieu Pham, Phuc Huynh, Long Quan Ton et al.*
+- **[Calibrated Refusal Optimization for Multimodal Tool-Use Agents](https://arxiv.org/abs/2612.40753)**
+  - *Hyemin Boo, Yeongeun Byeon, Jiyoung Lee*
   - 🤗 · `2026-12-24`
 
 
-## Harness  (65)
-
-### AAAI
-
-- **[D-GARA: A Dynamic Benchmarking Framework for GUI Agent Robustness in Real-World Anomalies](https://arxiv.org/abs/2511.16590)**
-  - *Sen Chen, Tong Zhao, Yi Bin et al.*
-  - **AAAI 2025** · `2025-11-20`
-  - Developing intelligent agents capable of operating a wide range of Graphical User Interfaces (GUIs) with human-level proficiency is a key milestone on the path toward Artificial General Intelligence. While most existing datasets and benchmarks for training and evaluating GUI agen…
-
+## Harness  (60)
 
 ### NeurIPS
 
-- **[MVU-Eval: Towards Multi-Video Understanding Evaluation for Multimodal LLMs](https://arxiv.org/abs/2511.07250)**
-  - *Tian-Hao Peng, Hao-Cheng Wang, Yuan-Xing Zhang et al.*
-  - **NeurIPS 2025** · `2025-11-10`
-  - The advent of Multimodal Large Language Models (MLLMs) has expanded AI capabilities to visual modalities, yet existing evaluation benchmarks remain limited to single-video understanding, overlooking the critical need for multi-video understanding in real-world scenarios (e.g., sp…
+- **[STRATUS: A Multi-agent System for Autonomous Reliability Engineering of Modern Clouds](https://arxiv.org/abs/2506.02009)**
+  - *Yin-Fang Chen, Jia-Qi Pan, Jackson Clark et al.*
+  - **NeurIPS 2025** · `2025-05-27`
+  - In cloud-scale systems, failures are the norm. A distributed computing cluster exhibits hundreds of machine failures and thousands of disk failures; software bugs and misconfigurations are reported to be more frequent. The demand for autonomous, AI-driven reliability engineering…
 
 
 ### ICML
@@ -897,68 +862,56 @@ Evaluating these routing systems is important yet inherently challenging due…
   - Multimodal Large Language Models (MLLMs) have shown impressive abilities in interacting with visual content with myriad potential downstream tasks. However, even though a list of benchmarks has been proposed, the capabilities and limitations of MLLMs are still not comprehensively…
 
 
-### ICLR
-
-- **[K-Sort Eval: Efficient Preference Evaluation for Visual Generation via Corrected VLM-as-a-Judge](https://arxiv.org/abs/2602.09411)**
-  - *Zhi-Kai Li, Jia-Tong Li, Xue-Wen Liu et al.*
-  - **ICLR 2026** · `2026-02-10`
-  - The rapid development of visual generative models raises the need for more scalable and human-aligned evaluation methods. While the crowdsourced Arena platforms offer human preference assessments by collecting human votes, they are costly and time-consuming, inherently limiting t…
-
-
 ### ACL
 
-- **[Semantic-Eval : A Semantic Comprehension Evaluation Framework for Large Language Models Generation without Training](https://aclanthology.org/2025.acl-long.477.pdf)**
-  - *Shu-Sheng Li, Jiale Li, Yi-Fei Qu et al.*
-  - **ACL 2025**
-  - With the increasing prominence of large language models (LLMs), evaluating their text-generation capabilities has become an essential research challenge. Although LLM-based evaluation methods exhibit robust performance, the inherent stochastic nature of the LLM generation process…
-
-
-### EMNLP
-
-- **[MobileDreamer: Generative Sketch World Model for GUI Agent](https://arxiv.org/abs/2601.04035)**
-  - *Yi-Lin Cao, Yu-Feng Zhong, Zhi-Xiong Zeng et al.*
-  - **EMNLP 2026** · `2026-01-07`
-  - Mobile GUI agents have shown strong potential in real-world automation and practical applications. However, most existing agents remain reactive, making decisions mainly from current screen, which limits their performance on long-horizon tasks. Building a world model from repeate…
-
-- **[Understanding GUI Agent Localization Biases through Logit Sharpness](https://arxiv.org/abs/2506.15425)**
-  - *Xing-Jian Tao, Yi-Wei Wang, Yu-Jun Cai et al.*
-  - **EMNLP 2025** · `2025-06-18`
-  - Multimodal large language models (MLLMs) have enabled GUI agents to interact with operating systems by grounding language into spatial actions. Despite their promising performance, these models frequently exhibit hallucinations-systematic localization errors that compromise relia…
-
-- **[Tau-Eval: A Unified Evaluation Framework for Useful and Private Text Anonymization](https://arxiv.org/abs/2506.05979)**
-  - *Gabriel Loiseau, Damien Sileo, Damien Riquet et al.*
-  - **EMNLP 2025** · `2025-06-06`
-  - Text anonymization is the process of removing or obfuscating information from textual data to protect the privacy of individuals. This process inherently involves a complex trade-off between privacy protection and information preservation, where stringent anonymization methods ca…
-
-- **[MUG-Eval: A Proxy Evaluation Framework for Multilingual Generation Capabilities in Any Language](https://arxiv.org/abs/2505.14395)**
-  - *Seyoung Song, Seogyeong Jeong, Eun-Su Kim et al.*
-  - **EMNLP 2025** · `2025-05-20`
-  - Evaluating text generation capabilities of large language models (LLMs) is challenging, particularly for low-resource languages where methods for direct assessment are scarce. We propose MUG-Eval, a novel framework that evaluates LLMs'multilingual generation capabilities by trans…
+- **[DocAgent: A Multi-Agent System for Automated Code Documentation Generation](https://arxiv.org/abs/2504.08725)**
+  - *Dayu Yang, Antoine Simoulin, Xin Qian et al.*
+  - **ACL 2025** · `2025-04-11`
+  - High-quality code documentation is crucial for software development especially in the era of AI. However, generating it automatically using Large Language Models (LLMs) remains challenging, as existing approaches often produce incomplete, unhelpful, or factually incorrect outputs…
 
 
 ### Other / arXiv
 
+- **[Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://arxiv.org/abs/2612.37610)**
+  - *Geyi Fan, Yuji Wang, Yi Su et al.*
+  - 🤗 Featured · `2026-12-23`
+
+- **[UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation](https://arxiv.org/abs/2612.37753)**
+  - *Minghui Guo, Linghao Liu, Meng Luo et al.*
+  - 🤗 Featured · `2026-12-22`
+
 - **[RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450)**
   - *Yuxuan Zhang, Haoxiang Cao, Weicheng Gu et al.*
-  - 🤗 Featured · `2026-12-24`
+  - 🤗 · `2026-12-24`
 
 - **[RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368)**
   - *Yingxin Li, Mingqiao Liu, Kaiyu Jiang et al.*
-  - 🤗 Featured · `2026-12-24`
-
-- **[Omni-Agent: Harnessing Agents for Any Modality](https://arxiv.org/abs/2612.35524)**
-  - *Hao Fei, Mingyang Hao, Tianjie Ju et al.*
-  - 🤗 Featured · `2026-12-21`
+  - 🤗 · `2026-12-24`
 
 
-## Finance  (108)
+## Finance  (111)
 
 ### AAAI
 
-- **[D-GARA: A Dynamic Benchmarking Framework for GUI Agent Robustness in Real-World Anomalies](https://arxiv.org/abs/2511.16590)**
-  - *Sen Chen, Tong Zhao, Yi Bin et al.*
-  - **AAAI 2025** · `2025-11-20`
-  - Developing intelligent agents capable of operating a wide range of Graphical User Interfaces (GUIs) with human-level proficiency is a key milestone on the path toward Artificial General Intelligence. While most existing datasets and benchmarks for training and evaluating GUI agen…
+- **[LungNoduleAgent: A Collaborative Multi-Agent System for Precision Diagnosis of Lung Nodules](https://arxiv.org/abs/2511.21042)**
+  - *Cheng Yang, Hui Jin, Xin-Lei Yu et al.*
+  - **AAAI 2025** · `2025-11-26`
+  - Diagnosing lung cancer typically involves physicians identifying lung nodules in Computed tomography (CT) scans and generating diagnostic reports based on their morphological features and medical expertise. Although advancements have been made in using multimodal large language m…
+
+
+### NeurIPS
+
+- **[Financial Fraud Detection using Jump-Attentive Graph Neural Networks](https://openreview.net/forum?id=9w3R5lfhZB)**
+  - *Prashank Kadam*
+  - **NeurIPS 2026** · OpenReview · `2025-02-07`
+  - As the availability of financial services online continues to grow, the incidence of fraud has surged correspondingly. Fraudsters continually seek new and innovative ways
+to circumvent the detection algorithms in place. Traditionally,
+fraud detection relied on rule-based methods,…
+
+- **[AutoData: A Multi-Agent System for Open Web Data Collection](https://arxiv.org/abs/2505.15859)**
+  - *Tian-Yi Ma, Yi-Yue Qian, Zhe-Yuan Zhang et al.*
+  - **NeurIPS 2025** · `2025-05-21`
+  - The exponential growth of data-driven systems and AI technologies has intensified the demand for high-quality web-sourced datasets. While existing datasets have proven valuable, conventional web data collection approaches face significant limitations in terms of human effort and…
 
 
 ### ICML
@@ -1478,27 +1431,32 @@ Due to disintermediation, these marketplaces trade off increased privacy for hig
 
 ### KDD
 
-- **[Progressive Dependency Representation Learning for Stock Ranking in Uncertain Risk Contrasting](https://www.semanticscholar.org/paper/55881a648fae1fc3748022a08e5b1a0f52a98925)**
-  - *Li Huang, Yan-Zhe Xie, Qiang Gao et al.*
-  - **KDD 2025** · `2025-07-20`
-  - The practice of ranking a list of stocks to facilitate investment decisions has garnered a lot of attention in the fintech field, aiming at minimizing investment risk while maximizing profitable returns. With recent developments in deep representation learning such as temporal/re…
+- **[Adaptive Financial Sentiment Analysis for NIFTY 50 via Instruction-Tuned LLMs ,RAG and Reinforcement Learning Approaches](https://arxiv.org/abs/2512.20082)**
+  - *Chaithra Sadashiva Kotekar, B. Mohan, Kamesh Kadimisetty*
+  - **KDD 2025** · `2025-12-17`
+  - Financial sentiment analysis plays a crucial role in informing investment decisions, assessing market risk, and predicting stock price trends. Existing works in financial sentiment analysis have not adequately considered the impact of stock prices or market feedback on sentiment…
 
 
 ### ACL
 
-- **[A3: Android Agent Arena for Mobile GUI Agents with Essential-State Procedural Evaluation](https://arxiv.org/abs/2501.01149)**
-  - *Yuxiang Chai, Shun-Ye Tang, Han Xiao et al.*
-  - **ACL 2025** · `2025-01-02`
-  - The advancement of Large Language Models (LLMs) and Multimodal Large Language Models (MLLMs) has catalyzed the development of mobile graphic user interface (GUI) AI agents, which is designed to autonomously perform tasks on mobile devices. However, a significant gap persists in m…
+- **[EFSA-CLC: Enhancing Zero-shot Entity-level Financial Sentiment Analysis with Cross-lingual Collaboration](https://aclanthology.org/2025.ijcnlp-long.160.pdf)**
+  - *Sen-Bin Zhu, Hong-De Liu, Chen-Yuan He et al.*
+  - **ACL 2025**
+  - Entity-level sentiment analysis is becoming increasingly important in the context of diverse financial texts, and large language models demonstrate significant potential under zero-shot settings. While it is well recognized that different languages embody distinct cognitive patte…
 
 
 ### EMNLP
 
-- **[MobileGym: A Verifiable and Highly Parallel Simulation Platform for Mobile GUI Agent Research](https://arxiv.org/abs/2605.26114)**
-  - *Di Wu, Ruitao Hao, Hai-Yang Wang et al.*
-  - **EMNLP 2026** · `2026-05-25`
-  - We present MobileGym, a browser-hosted, lightweight, fully controllable environment for everyday mobile use, targeting interaction fidelity without replicating proprietary backends. It enables two capabilities previously out of reach for everyday apps: verifiable outcome signals…
+- **[QuantAgents: Towards Multi-agent Financial System via Simulated Trading](https://arxiv.org/abs/2510.04643)**
+  - *Xiang-Yu Li, Ya-Wen Zeng, Xiao-Fen Xing et al.*
+  - **EMNLP 2025** · `2025-10-06`
+  - In this paper, our objective is to develop a multi-agent financial system that incorporates simulated trading, a technique extensively utilized by financial professionals. While current LLM-based agent models demonstrate competitive performance, they still exhibit significant dev…
+
+- **[AMAS: Adaptively Determining Communication Topology for LLM-based Multi-Agent System](https://arxiv.org/abs/2510.01617)**
+  - *Hui Yi Leong, Yuheng Li, Yu-Qing Wu et al.*
+  - **EMNLP 2025** · `2025-10-02`
+  - Although large language models (LLMs) have revolutionized natural language processing capabilities, their practical implementation as autonomous multi-agent systems (MAS) for industrial problem-solving encounters persistent barriers. Conventional MAS architectures are fundamental…
 
 
 ---
-*Generated 2026-12-27 · Sources: HuggingFace Daily Papers, OpenReview, Semantic Scholar, arXiv*
+*Generated 2026-12-28 · Sources: HuggingFace Daily Papers, OpenReview, Semantic Scholar, arXiv*
